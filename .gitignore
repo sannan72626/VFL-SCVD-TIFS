@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Experiment outputs — regenerate by running the batch/shell scripts
+outputs/
+
+# Model checkpoints (large binary files)
+*.pt
+
+# Downloaded SmartBugs Wild contracts (1.1 GB — regenerate via data/label_wild.py)
+data/smartbugs_wild/
+
+# pytest cache
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

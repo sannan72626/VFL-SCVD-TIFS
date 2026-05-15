@@ -1,0 +1,6 @@
+[submodule "data/smartbugs_curated"]
+	path = data/smartbugs_curated
+	url = https://github.com/smartbugs/smartbugs-curated.git
+[submodule "data/smartbugs_repo"]
+	path = data/smartbugs_repo
+	url = https://github.com/smartbugs/smartbugs.git

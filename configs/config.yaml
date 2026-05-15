@@ -1,0 +1,54 @@
+seed: 42
+experiment_name: baseline
+
+dataset:
+  num_classes: 4
+  class_names: [clean, reentrancy, integer_overflow, timestamp_dependence]
+  vocab_size: 256
+  max_seq_len: 64
+  samples_per_client: 400
+  test_samples: 800
+
+clients:
+  num_clients: 5
+  participation_rate: 1.0
+  data_split: iid           # iid | non_iid
+
+model:
+  embedding_dim: 64
+  num_layers: 2
+  num_heads: 4
+  ffn_dim: 128
+  dropout: 0.1
+
+federated:
+  rounds: 10
+  local_epochs: 2
+  batch_size: 32
+  learning_rate: 0.001
+
+privacy:
+  dp_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.01
+
+attack:
+  client_attack_enabled: false
+  malicious_ratio: 0.0
+  attack_type: sign_flip      # random | noise | sign_flip | label_flip
+  aggregator_dishonest: false # if true, aggregator posts a corrupted global hash
+
+blockchain:
+  num_validators: 4           # 3f+1 with f=1 → at least 3 must agree
+  quorum: 3                   # 2f+1
+  chain_dir: outputs/results
+  ledger_filename: chain_ledger.json
+  backend: purechain          # mock | purechain
+  network: testnet            # purechainlib network name (purechain backend only)
+  private_key: ""             # always empty — key comes from PURECHAIN_PRIVATE_KEY env var
+  force_redeploy: false       # set true to deploy fresh contracts even if registry exists
+
+outputs:
+  results_dir: outputs/results
+  figures_dir: outputs/figures
+  logs_dir: outputs/logs

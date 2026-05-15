@@ -1,0 +1,55 @@
+seed: 42
+experiment_name: bilstm_baseline
+
+dataset:
+  loader: smartbugs
+  num_classes: 4
+  class_names: [clean, reentrancy, arithmetic, time_manipulation]
+  vocab_size: 3007
+  max_seq_len: 128
+  samples_per_client: 0
+  test_samples: 0
+
+clients:
+  num_clients: 5
+  participation_rate: 1.0
+  data_split: iid
+
+model:
+  architecture: bilstm
+  embedding_dim: 256
+  hidden_size: 512
+  num_layers: 2
+  dropout: 0.3
+
+federated:
+  rounds: 15
+  local_epochs: 3
+  batch_size: 32
+  learning_rate: 0.0005
+
+privacy:
+  dp_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.01
+
+attack:
+  client_attack_enabled: false
+  malicious_ratio: 0.0
+  attack_type: sign_flip
+  aggregator_dishonest: false
+
+blockchain:
+  num_validators: 4
+  quorum: 3
+  chain_dir: outputs/results
+  ledger_filename: chain_ledger.json
+  backend: mock
+  network: testnet
+  private_key: ""
+  force_redeploy: false
+
+outputs:
+  results_dir: outputs/results
+  figures_dir: outputs/figures
+  logs_dir: outputs/logs
