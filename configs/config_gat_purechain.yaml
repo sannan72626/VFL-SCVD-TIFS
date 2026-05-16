@@ -1,5 +1,5 @@
 seed: 42
-experiment_name: gat_baseline
+experiment_name: pc_gat_baseline
 
 dataset:
   loader: smartbugs_graph
@@ -27,20 +27,26 @@ federated:
 
 privacy:
   dp_enabled: false
+  secagg_enabled: false
   clip_norm: 1.0
   noise_sigma: 0.01
+
+aggregation:
+  rule: fedavg
+  f: 1
 
 attack:
   client_attack_enabled: false
   malicious_ratio: 0.0
   attack_type: sign_flip
   aggregator_dishonest: false
+  dishonest_evidence: false
 
 blockchain:
   num_validators: 4
   quorum: 3
   chain_dir: outputs/results
-  ledger_filename: chain_ledger_gat.json
+  ledger_filename: chain_ledger_pc_gat.json
   backend: purechain
   network: testnet
   private_key: ""

@@ -91,6 +91,8 @@ def _apply_cli_overrides(cfg: dict[str, Any], args: argparse.Namespace) -> dict[
         cfg.setdefault("aggregation", {})["rule"] = args.aggregation_rule
     if args.secagg_enabled is not None:
         cfg["privacy"]["secagg_enabled"] = _str_to_bool(args.secagg_enabled)
+    if args.dishonest_evidence is not None:
+        cfg["attack"]["dishonest_evidence"] = _str_to_bool(args.dishonest_evidence)
     return cfg
 
 
@@ -360,18 +362,26 @@ def run(cfg: dict[str, Any]) -> None:
             update = client.train_one_round(global_state, local_model, round_idx)
             chain_commit_total += client.commit_to_chain(update, chain)
             tag = "*MAL*" if client.is_malicious else "     "
-            print(f"  {tag} {client.client_id}  update_hash={update.update_hash[:12]}…  "
+            print(f"  {tag} {client.client_id}  update_hash={update.update_hash[:12]}  "
                   f"n={update.num_samples}", flush=True)
             client_updates.append(update)
 
         # 2) Aggregator commits global model.
         agg_result = aggregator.aggregate(client_updates, round_idx, global_state=global_state)
+        # C3: corrupt only the evidence_hash posted to ModelRegistry (model hash unchanged).
+        if cfg["attack"].get("dishonest_evidence", False):
+            agg_result.evidence_hash = hashlib.sha256(
+                f"fake_evidence_{round_idx}".encode()
+            ).hexdigest()
         chain_commit_total += aggregator.commit_to_chain(agg_result, chain)
         if cfg["attack"]["aggregator_dishonest"]:
-            print(f"  AGG  posted_hash={agg_result.posted_hash[:12]}…  "
-                  f"actual_hash={agg_result.actual_hash[:12]}…  [DISHONEST]", flush=True)
+            print(f"  AGG  posted_hash={agg_result.posted_hash[:12]}  "
+                  f"actual_hash={agg_result.actual_hash[:12]}  [DISHONEST]", flush=True)
+        elif cfg["attack"].get("dishonest_evidence", False):
+            print(f"  AGG  global_hash={agg_result.posted_hash[:12]}  "
+                  f"evidence_hash=FAKE  [DISHONEST_EVIDENCE]", flush=True)
         else:
-            print(f"  AGG  global_hash={agg_result.posted_hash[:12]}…", flush=True)
+            print(f"  AGG  global_hash={agg_result.posted_hash[:12]}", flush=True)
 
         # 3) Validator committee verifies.
         ok_count = 0
@@ -581,6 +591,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--aggregator-dishonest", default=None)
     p.add_argument("--aggregation-rule", choices=["fedavg", "fltrust", "krum"], default=None)
     p.add_argument("--secagg-enabled", default=None)
+    p.add_argument("--dishonest-evidence", default=None,
+                   help="Corrupt only the evidence_hash in ModelRegistry (C3 experiment)")
     return p.parse_args()
 
 

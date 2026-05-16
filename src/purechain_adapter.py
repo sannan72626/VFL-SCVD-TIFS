@@ -51,7 +51,7 @@ class PureChainAdapter:
         _sa.SecurityAuditor._auto_install_tools = lambda _self: None
         self.pc = PureChain(network)
         if private_key:
-            self.pc.connect(private_key)
+            self.pc.connect(private_key.strip())
             self._install_pending_nonce_middleware()
         self.contracts: dict = {}       # name -> Contract object
         self.ledger = Ledger()

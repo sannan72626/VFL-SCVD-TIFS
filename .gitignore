@@ -17,6 +17,18 @@ outputs/
 # Downloaded SmartBugs Wild contracts (1.1 GB — regenerate via data/label_wild.py)
 data/smartbugs_wild/
 
+# SolidiFI raw contracts (441 MB — regenerate via data/build_solidifi_dataset.py)
+data/solidifi_repo/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.pdf
+paper/missfont.log
+
 # pytest cache
 .pytest_cache/
 
