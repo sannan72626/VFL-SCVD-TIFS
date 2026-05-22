@@ -1,16 +1,23 @@
-"""Centralized GAT baseline for SCVD (Paper 1).
+"""Centralized GAT training for SCVD.
 
-Trains EvidenceAwareGAT on the full SmartBugs graph dataset without
-any federated split. Reports accuracy, F1-macro, and MCC on the test set.
+Supports both EvidenceAwareGAT (2-layer) and DeepEvidenceGAT (3-layer, enhanced).
 
 Key features:
-  - Focal loss  (better than class-weighted CE for extreme imbalance)
-  - Minority oversampling (duplicate classes below --oversample-min)
+  - Focal loss with class weights (extreme imbalance handling)
+  - Minority oversampling + WeightedRandomSampler (combined strategy)
+  - Graph augmentation: random edge dropout + node feature masking
+  - Label smoothing in focal loss
+  - 3-layer DeepEvidenceGAT with residuals, BN, mean+max pooling
   - Best-checkpoint tracking (saves and restores best val_acc weights)
-  - Cosine LR schedule
+  - Cosine LR schedule with warm restarts
 
 Usage:
-    python scripts/train_centralized_gat.py --hidden-dim 256 --epochs 50
+    # Enhanced model (recommended):
+    python scripts/train_centralized_gat.py --arch deep_gat --hidden-dim 256 --epochs 100
+
+    # Original model:
+    python scripts/train_centralized_gat.py --arch gat --hidden-dim 128 --epochs 50
+
 Saves results to outputs/paper1/centralized_gat.json.
 """
 
@@ -32,12 +39,12 @@ from sklearn.metrics import f1_score, matthews_corrcoef
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
-from src.gat_model import EvidenceAwareGAT
+from src.gat_model import EvidenceAwareGAT, DeepEvidenceGAT
 from src.graph_data import SmartBugsGraphDataset, make_graph_loader
 
 MANIFEST_FILE  = ROOT / "data" / "graph_manifest.json"
-OUT_FILE       = ROOT / "outputs" / "paper1" / "centralized_gat.json"
-CHECKPOINT_FILE = ROOT / "outputs" / "paper1" / "best_gat.pt"
+OUT_FILE       = ROOT / "outputs" / "paper1" / "centralized_gat.json"  # overridden per arch below
+CHECKPOINT_FILE = ROOT / "outputs" / "paper1" / "best_gat.pt"   # overridden in main() for deep_gat
 
 
 # ------------------------------------------------------------------
@@ -45,23 +52,47 @@ CHECKPOINT_FILE = ROOT / "outputs" / "paper1" / "best_gat.pt"
 # ------------------------------------------------------------------
 
 class FocalLoss(nn.Module):
-    """Focal loss for multi-class imbalanced classification.
+    """Focal loss with optional label smoothing for multi-class imbalanced classification."""
 
-    FL(p_t) = -(1 - p_t)^gamma * log(p_t)
-    alpha weights down-scale the easy-majority and up-scale the rare classes
-    exactly like class-weighted CE, then gamma further down-weights
-    easy examples so the model focuses on hard/minority ones.
-    """
-
-    def __init__(self, alpha: torch.Tensor | None = None, gamma: float = 2.0):
+    def __init__(self, alpha: torch.Tensor | None = None, gamma: float = 2.0,
+                 smoothing: float = 0.05):
         super().__init__()
-        self.alpha = alpha   # [num_classes] class weights, on correct device
+        self.alpha = alpha
         self.gamma = gamma
+        self.smoothing = smoothing
 
     def forward(self, inputs: torch.Tensor, targets: torch.Tensor) -> torch.Tensor:
-        ce = F.cross_entropy(inputs, targets, weight=self.alpha, reduction="none")
-        pt = torch.exp(-ce)
-        return ((1.0 - pt) ** self.gamma * ce).mean()
+        n_cls = inputs.size(1)
+        # Label smoothing
+        with torch.no_grad():
+            smooth_targets = torch.full_like(inputs, self.smoothing / (n_cls - 1))
+            smooth_targets.scatter_(1, targets.unsqueeze(1), 1.0 - self.smoothing)
+        log_probs = F.log_softmax(inputs, dim=1)
+        ce_smooth = -(smooth_targets * log_probs).sum(dim=1)
+        # Focal weight based on hard-label probabilities
+        probs = torch.softmax(inputs, dim=1)
+        pt = probs.gather(1, targets.unsqueeze(1)).squeeze(1)
+        focal_weight = (1.0 - pt) ** self.gamma
+        if self.alpha is not None:
+            alpha_t = self.alpha.to(inputs.device).gather(0, targets)
+            focal_weight = focal_weight * alpha_t
+        return (focal_weight * ce_smooth).mean()
+
+
+# ------------------------------------------------------------------
+# Graph augmentation
+# ------------------------------------------------------------------
+
+def augment_graph(batch, edge_drop_p: float = 0.1, feat_mask_p: float = 0.1):
+    """In-place graph augmentation: random edge dropout + feature masking."""
+    if edge_drop_p > 0:
+        num_edges = batch.edge_index.size(1)
+        keep_mask = torch.rand(num_edges, device=batch.edge_index.device) > edge_drop_p
+        batch.edge_index = batch.edge_index[:, keep_mask]
+    if feat_mask_p > 0:
+        mask = torch.rand_like(batch.x) > feat_mask_p
+        batch.x = batch.x * mask.float()
+    return batch
 
 
 # ------------------------------------------------------------------
@@ -129,17 +160,27 @@ def evaluate(model: EvidenceAwareGAT, loader, device: torch.device) -> dict:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
-    p.add_argument("--epochs",          type=int,   default=50)
+    p.add_argument("--arch",            choices=["gat", "deep_gat"], default="deep_gat",
+                   help="Model architecture (deep_gat = 3-layer enhanced)")
+    p.add_argument("--epochs",          type=int,   default=100)
     p.add_argument("--batch-size",      type=int,   default=32)
     p.add_argument("--lr",              type=float, default=0.001)
     p.add_argument("--hidden-dim",      type=int,   default=256)
-    p.add_argument("--num-heads",       type=int,   default=4)
-    p.add_argument("--dropout",         type=float, default=0.1)
+    p.add_argument("--num-heads",       type=int,   default=8)
+    p.add_argument("--dropout",         type=float, default=0.3)
     p.add_argument("--seed",            type=int,   default=42)
     p.add_argument("--gamma",           type=float, default=2.0,
                    help="Focal loss gamma (0 = standard CE)")
+    p.add_argument("--smoothing",       type=float, default=0.05,
+                   help="Label smoothing epsilon")
     p.add_argument("--oversample-min",  type=int,   default=400,
                    help="Oversample minority classes to this count (0 = off)")
+    p.add_argument("--edge-drop",       type=float, default=0.1,
+                   help="Graph augmentation: edge dropout probability (0 = off)")
+    p.add_argument("--feat-mask",       type=float, default=0.1,
+                   help="Graph augmentation: feature masking probability (0 = off)")
+    p.add_argument("--weighted-sampler", action="store_true", default=False,
+                   help="Use WeightedRandomSampler for balanced mini-batches (unstable on small datasets)")
     return p.parse_args()
 
 
@@ -185,8 +226,8 @@ def main():
     # Focal loss with class weights
     class_weights = compute_class_weights(train_entries).to(device)
     print(f"Class weights: {[round(w, 4) for w in class_weights.tolist()]}")
-    criterion = FocalLoss(alpha=class_weights, gamma=args.gamma)
-    print(f"Loss: FocalLoss(gamma={args.gamma})")
+    criterion = FocalLoss(alpha=class_weights, gamma=args.gamma, smoothing=args.smoothing)
+    print(f"Loss: FocalLoss(gamma={args.gamma}, smoothing={args.smoothing})")
     sys.stdout.flush()
 
     # Preload all graphs into RAM
@@ -197,21 +238,44 @@ def main():
     print(f"Preload done. Train: {len(train_ds)}  Test: {len(test_ds)}")
     sys.stdout.flush()
 
-    train_loader = make_graph_loader(train_ds, batch_size=args.batch_size, shuffle=True)
-    test_loader  = make_graph_loader(test_ds,  batch_size=args.batch_size, shuffle=False)
+    # WeightedRandomSampler: inverse-frequency weights per sample
+    if args.weighted_sampler:
+        from torch.utils.data import WeightedRandomSampler
+        from torch_geometric.loader import DataLoader as PyGDataLoader
+        label_counts = Counter(e["label"] for e in train_entries)
+        total = sum(label_counts.values())
+        sample_weights = torch.tensor(
+            [total / (4 * label_counts[e["label"]]) for e in train_entries], dtype=torch.float
+        )
+        sampler = WeightedRandomSampler(sample_weights, num_samples=len(train_entries), replacement=True)
+        train_loader = PyGDataLoader(train_ds, batch_size=args.batch_size, sampler=sampler)
+        print(f"WeightedRandomSampler enabled (replacement=True)")
+    else:
+        train_loader = make_graph_loader(train_ds, batch_size=args.batch_size, shuffle=True)
+    test_loader = make_graph_loader(test_ds, batch_size=args.batch_size, shuffle=False)
 
     # Model
-    model = EvidenceAwareGAT(
-        node_feature_dim=33,
-        num_classes=4,
-        hidden_dim=args.hidden_dim,
-        num_heads=args.num_heads,
-        dropout=args.dropout,
-    ).to(device)
+    if args.arch == "deep_gat":
+        model = DeepEvidenceGAT(
+            node_feature_dim=33,
+            num_classes=4,
+            hidden_dim=args.hidden_dim,
+            num_heads=args.num_heads,
+            dropout=args.dropout,
+        ).to(device)
+    else:
+        model = EvidenceAwareGAT(
+            node_feature_dim=33,
+            num_classes=4,
+            hidden_dim=args.hidden_dim,
+            num_heads=args.num_heads,
+            dropout=args.dropout,
+        ).to(device)
+    print(f"Architecture: {args.arch}")
     total_params = sum(p.numel() for p in model.parameters())
     print(f"Model parameters: {total_params:,}")
 
-    optimizer = torch.optim.Adam(model.parameters(), lr=args.lr)
+    optimizer = torch.optim.Adam(model.parameters(), lr=args.lr, weight_decay=1e-4)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(
         optimizer, T_max=args.epochs, eta_min=args.lr * 0.01
     )
@@ -233,6 +297,8 @@ def main():
         n_batches  = 0
         for batch in train_loader:
             batch = batch.to(device)
+            if args.edge_drop > 0 or args.feat_mask > 0:
+                batch = augment_graph(batch, args.edge_drop, args.feat_mask)
             optimizer.zero_grad()
             logits, _ = model(batch.x, batch.edge_index, batch.batch)
             loss = criterion(logits, batch.y)
@@ -286,10 +352,11 @@ def main():
     print(f"Training time: {elapsed:.1f}s")
     sys.stdout.flush()
 
-    # Save checkpoint and results
+    # Save checkpoint and results — deep_gat gets its own file to avoid clobbering baseline
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    torch.save(best_state, str(CHECKPOINT_FILE))
-    print(f"Best model saved: {CHECKPOINT_FILE}")
+    ckpt_file = ROOT / "outputs" / "paper1" / f"best_{args.arch}.pt"
+    torch.save(best_state, str(ckpt_file))
+    print(f"Best model saved: {ckpt_file}")
 
     results = {
         "model":             "EvidenceAwareGAT",
@@ -306,9 +373,10 @@ def main():
         "training_time_s":   round(elapsed,              1),
         "epoch_log":         epoch_log,
     }
-    with open(OUT_FILE, "w") as f:
+    out_json = ROOT / "outputs" / "paper1" / f"centralized_{args.arch}.json"
+    with open(out_json, "w") as f:
         json.dump(results, f, indent=2)
-    print(f"Results saved: {OUT_FILE}")
+    print(f"Results saved: {out_json}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,2452 @@
+[
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_1.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_10.pt",
+    "label": 2,
+    "num_nodes": 946,
+    "num_edges": 945,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_11.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_12.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_13.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_14.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_15.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_16.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_17.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_18.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_19.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_2.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_20.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_21.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_22.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_23.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_24.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_25.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_26.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_27.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_28.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_29.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_3.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_30.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_31.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_32.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_33.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_34.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_35.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_36.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_37.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_38.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_39.pt",
+    "label": 2,
+    "num_nodes": 1355,
+    "num_edges": 1354,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_4.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_40.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_41.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_42.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_43.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_44.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_45.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_46.pt",
+    "label": 2,
+    "num_nodes": 1720,
+    "num_edges": 1719,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_47.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_48.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_49.pt",
+    "label": 2,
+    "num_nodes": 1355,
+    "num_edges": 1354,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_5.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_50.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_6.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_7.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_8.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\2\\overflow_underflow_buggy_9.pt",
+    "label": 2,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_1.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_10.pt",
+    "label": 1,
+    "num_nodes": 1282,
+    "num_edges": 1281,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_11.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_12.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_13.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_14.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_15.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_16.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_17.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_18.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_19.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_2.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_20.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_21.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_22.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_23.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_24.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_25.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_26.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_27.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_28.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_29.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_3.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_30.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_31.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_32.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_33.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_34.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_35.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_36.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_37.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_38.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_39.pt",
+    "label": 1,
+    "num_nodes": 1687,
+    "num_edges": 1686,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_4.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_40.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_41.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_42.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_43.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_44.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_45.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_46.pt",
+    "label": 1,
+    "num_nodes": 1984,
+    "num_edges": 1983,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_47.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_48.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_49.pt",
+    "label": 1,
+    "num_nodes": 1687,
+    "num_edges": 1686,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_5.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_50.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_6.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_7.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_8.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\1\\re_entrancy_buggy_9.pt",
+    "label": 1,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_1.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_10.pt",
+    "label": 3,
+    "num_nodes": 770,
+    "num_edges": 769,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_11.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_12.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_13.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_14.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_15.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_16.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_17.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_18.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_19.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_2.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_20.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_21.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_22.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_23.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_24.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_25.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_26.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_27.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_28.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_29.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_3.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_30.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_31.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_32.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_33.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_34.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_35.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_36.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_37.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_38.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_39.pt",
+    "label": 3,
+    "num_nodes": 1104,
+    "num_edges": 1103,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_4.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_40.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_41.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_42.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_43.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_44.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_45.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_46.pt",
+    "label": 3,
+    "num_nodes": 1467,
+    "num_edges": 1466,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_47.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_48.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_49.pt",
+    "label": 3,
+    "num_nodes": 1104,
+    "num_edges": 1103,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_5.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_50.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_6.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_7.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_8.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\3\\timestamp_dependency_buggy_9.pt",
+    "label": 3,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_1.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_10.pt",
+    "label": 0,
+    "num_nodes": 1544,
+    "num_edges": 1543,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_11.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_12.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_13.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_14.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_15.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_16.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_17.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_18.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_19.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_2.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_20.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_21.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_22.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_23.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_24.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_25.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_26.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_27.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_28.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_29.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_3.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_30.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_31.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_32.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_33.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_34.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_35.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_36.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_37.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_38.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_39.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_4.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_40.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_41.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_42.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_43.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_44.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_45.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_46.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_47.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_48.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_49.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_5.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_50.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_6.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_7.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_8.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tod_buggy_9.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_1.pt",
+    "label": 0,
+    "num_nodes": 1913,
+    "num_edges": 1912,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_10.pt",
+    "label": 0,
+    "num_nodes": 942,
+    "num_edges": 941,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_11.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_12.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_13.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_14.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_15.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_16.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_17.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_18.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_19.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_2.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_20.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_21.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_22.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_23.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_24.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_25.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_26.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_27.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_28.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_29.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_3.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_30.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_31.pt",
+    "label": 0,
+    "num_nodes": 1992,
+    "num_edges": 1991,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_32.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_33.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_34.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_35.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_36.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_37.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_38.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_39.pt",
+    "label": 0,
+    "num_nodes": 1242,
+    "num_edges": 1241,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_4.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_40.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_41.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_42.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_43.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_44.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_45.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_46.pt",
+    "label": 0,
+    "num_nodes": 1687,
+    "num_edges": 1686,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_47.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_48.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_49.pt",
+    "label": 0,
+    "num_nodes": 1242,
+    "num_edges": 1241,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_5.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_50.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_6.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_7.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_8.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\tx.origin_buggy_9.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_1.pt",
+    "label": 0,
+    "num_nodes": 1503,
+    "num_edges": 1502,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_10.pt",
+    "label": 0,
+    "num_nodes": 746,
+    "num_edges": 745,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_11.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_12.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_13.pt",
+    "label": 0,
+    "num_nodes": 1759,
+    "num_edges": 1758,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_14.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_15.pt",
+    "label": 0,
+    "num_nodes": 1756,
+    "num_edges": 1755,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_16.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_17.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_18.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_19.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_2.pt",
+    "label": 0,
+    "num_nodes": 1942,
+    "num_edges": 1941,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_20.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_21.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_22.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_23.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_24.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_25.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_26.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_27.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_28.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_29.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_3.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_30.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_31.pt",
+    "label": 0,
+    "num_nodes": 1621,
+    "num_edges": 1620,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_32.pt",
+    "label": 0,
+    "num_nodes": 1802,
+    "num_edges": 1801,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_33.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_34.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_35.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_36.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_37.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_38.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_39.pt",
+    "label": 0,
+    "num_nodes": 974,
+    "num_edges": 973,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_4.pt",
+    "label": 0,
+    "num_nodes": 1741,
+    "num_edges": 1740,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_40.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_41.pt",
+    "label": 0,
+    "num_nodes": 1760,
+    "num_edges": 1759,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_42.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_43.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_44.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_45.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_46.pt",
+    "label": 0,
+    "num_nodes": 1524,
+    "num_edges": 1523,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_47.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_48.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_49.pt",
+    "label": 0,
+    "num_nodes": 974,
+    "num_edges": 973,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_5.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_50.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_6.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_7.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_8.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unchecked_send_buggy_9.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_1.pt",
+    "label": 0,
+    "num_nodes": 1868,
+    "num_edges": 1867,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_10.pt",
+    "label": 0,
+    "num_nodes": 915,
+    "num_edges": 914,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_11.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_12.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_13.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_14.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_15.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_16.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_17.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_18.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_19.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_2.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_20.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_21.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_22.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_23.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_24.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_25.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_26.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_27.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_28.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_29.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_3.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_30.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_31.pt",
+    "label": 0,
+    "num_nodes": 1932,
+    "num_edges": 1931,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_32.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_33.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_34.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_35.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_36.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_37.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_38.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_39.pt",
+    "label": 0,
+    "num_nodes": 1209,
+    "num_edges": 1208,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_4.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_40.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_41.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_42.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_43.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_44.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_45.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_46.pt",
+    "label": 0,
+    "num_nodes": 1690,
+    "num_edges": 1689,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_47.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_48.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_49.pt",
+    "label": 0,
+    "num_nodes": 1209,
+    "num_edges": 1208,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_5.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_50.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_6.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_7.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_8.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  },
+  {
+    "path": "C:\\Users\\engrs\\Downloads\\files_extracted\\slice_a_vfl_scvd\\data\\solidifi_graph_dataset\\0\\unhandled_exceptions_buggy_9.pt",
+    "label": 0,
+    "num_nodes": 2000,
+    "num_edges": 1999,
+    "parse_ok": true
+  }
+]

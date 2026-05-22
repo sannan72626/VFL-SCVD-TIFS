@@ -1,190 +1,210 @@
-# Slice A — Verifiable Federated Learning for Smart Contract Vulnerability Detection on PureChain
+# VFL-SCVD: Verifiable Federated Learning for Smart Contract Vulnerability Detection
 
-A self-contained, runnable simulation for the conference paper artifact.
+**IEEE Transactions on Information Forensics and Security (T-IFS) — submission artifact**
 
-This project implements a federated learning system for smart contract vulnerability detection (SCVD) where:
+This repository contains the complete implementation, experiment configurations, and paper source for *VFL-SCVD*, a system that combines:
 
-- N organizations train a local SCVD classifier on their private Solidity datasets.
-- Updates are aggregated off-chain using weighted FedAvg.
-- Each round's update hashes, global model hash, and aggregation weights are committed to a mock PureChain (PoA²) ledger.
-- An independent validator committee re-fetches the artifacts, recomputes the aggregation, and writes a verdict back on-chain.
-- The system detects when an aggregator submits an inconsistent global model hash.
-
-The point of this slice is **not** novel SCVD accuracy — it is **verifiable, auditable federated training** on a permissioned ledger. Trust-aware aggregation and vulnerability lifecycle tracking are deferred to the journal version.
+- **FunctionGAT**: a 4-layer JK-Net GAT operating on function-level Solidity AST graphs with 41-dimensional node features (AST structure + Slither security heuristics), achieving **95.97% centralised** and **95.86% federated** accuracy on SolidiFI (4-class)
+- **Per-batch DP-SGD** with Poisson subsampling amplification: ε = 2.27 (δ = 10⁻⁵) at σ = 2.0, while accuracy *rises* to **96.50 ± 0.33%** (3-seed confirmed)
+- **FLTrust** Byzantine-robust aggregation: fully recovers to 96.11% under 40% sign-flip attackers
+- **PureChain** on-chain verifiability: every round's model hash and validator verdicts committed to a permissioned PoA ledger
 
 ---
 
-## Directory layout
+## Results at a glance
+
+| Condition | Acc (%) | F1 | ε |
+|---|---|---|---|
+| Centralised FunctionGAT (epoch 11) | 95.97 | — | — |
+| FL IID, 5 clients (3-seed) | 95.86 ± 0.39 | 0.9251 | ∞ |
+| FL Non-IID α=0.5 (3-seed) | 95.86 ± 0.78 | 0.9275 | ∞ |
+| DP-SGD σ=1.0 (3-seed) | **96.68 ± 0.31** | 0.9427 | 6.60 |
+| DP-SGD σ=2.0 (3-seed) | **96.50 ± 0.33** | 0.9392 | 2.27 |
+| FLTrust + 40% sign-flip | 96.11 | 0.9238 | ∞ |
+| FedAvg + 40% sign-flip | 44.65 | 0.154 | ∞ |
+
+Full results with per-class breakdowns are in [`outputs/paper_results_snapshot.json`](outputs/paper_results_snapshot.json).
+
+---
+
+## Repository layout
 
 ```
-slice_a_vfl_scvd/
-├── README.md                    # this file
-├── requirements.txt
-├── configs/
-│   └── config.yaml              # all knobs in one place
-├── src/
-│   ├── data.py                  # synthetic Solidity-token dataset + IID/non-IID split
-│   ├── model.py                 # lightweight Transformer SCVD classifier
-│   ├── dp.py                    # gradient clipping + Gaussian noise
-│   ├── hashing.py               # SHA-256 commitments over model state dicts
-│   ├── mock_chain.py            # JSON-backed mock PureChain with three registries
-│   ├── client.py                # local training + DP + commit
-│   ├── aggregator.py            # weighted FedAvg + dishonest-aggregator simulation
-│   ├── validator.py             # recompute, compare, vote
-│   ├── attacks.py               # sign-flip / random / noise client attacks
-│   ├── metrics.py               # accuracy, precision, recall, macro-F1, MCC
-│   ├── plots.py                 # matplotlib figures from the run logs
-│   └── fl_loop.py               # entry point — runs the whole simulation
-├── scripts/
-│   ├── run_baseline.sh          # plain FedAvg, no DP, no attack
-│   ├── run_dp.sh                # FedAvg + differential privacy
-│   ├── run_verify_attack.sh     # dishonest aggregator simulation
-│   └── run_all.sh               # all four configurations back-to-back
+VFL-SCVD-TIFS/
+├── src/                          # core implementation
+│   ├── fl_loop.py                # experiment entry point
+│   ├── gat_model.py              # FunctionGAT (4-layer JK-Net GAT, 41-dim features)
+│   ├── ast_parser.py             # Solidity → function-level AST graphs + Slither features
+│   ├── client.py                 # local training + DP-SGD
+│   ├── aggregator.py             # FedAvg / FLTrust aggregation
+│   ├── validator.py              # hash-commitment validator committee
+│   ├── purechain_adapter.py      # PureChain web3 adapter
+│   ├── dp.py                     # DP-SGD with autodp SubsampleGaussianMechanism
+│   ├── attacks.py                # sign-flip and noise attacks
+│   └── ...
+├── configs/                      # YAML experiment configs (one per paper result)
+│   ├── config_fn_gat_dpsgd_s10.yaml      # DP-SGD σ=1.0, seed 42
+│   ├── config_fn_gat_dpsgd_s20.yaml      # DP-SGD σ=2.0, seed 42
+│   ├── config_fn_gat_fltrust_signflip40.yaml
+│   ├── config_fn_gat_10clients.yaml
+│   └── ...
+├── contracts/                    # Solidity smart contracts + ABIs
+│   ├── UpdateRegistry.sol
+│   ├── ModelRegistry.sol
+│   ├── VerificationLog.sol
+│   └── abi/
+├── data/                         # dataset build scripts
+│   ├── build_function_dataset.py # builds function-level graph tensors from SolidiFI
+│   ├── build_solidifi_dataset.py
+│   ├── annotate_slither.py       # runs Slither to extract security features
+│   └── function_manifest_slither.json
+├── scripts/                      # experiment run scripts
+│   ├── run_dpsgd_experiments.sh
+│   ├── run_dpsgd_3seed.sh
+│   ├── run_final_experiments.sh
+│   └── ...
+├── paper/
+│   ├── main.tex                  # IEEE T-IFS manuscript
+│   ├── references.bib
+│   ├── figures/
+│   └── main.pdf                  # compiled preprint
 ├── tests/
-│   ├── test_hashing.py
-│   ├── test_aggregator.py
-│   └── test_validator.py
-└── outputs/                     # auto-populated at runtime
-    ├── results/
-    │   ├── round_metrics.csv    # appended in real time, one row per round
-    │   ├── final_metrics.json
-    │   ├── chain_ledger.json    # the mock PureChain state
-    │   └── verification_log.json
-    ├── figures/
-    │   ├── accuracy_curve.png
-    │   ├── loss_curve.png
-    │   └── verification_outcomes.png
-    └── logs/
-        └── simulation.log
+├── outputs/
+│   └── paper_results_snapshot.json   # all experimental results (82 keys)
+├── requirements.txt
+└── .env.example                  # environment variable template
 ```
 
 ---
 
-## Install
+## Setup
 
-The project is CPU-friendly. No GPU required.
+### 1. Install dependencies
 
 ```bash
-cd slice_a_vfl_scvd
 python -m venv .venv
-source .venv/bin/activate           # on Windows: .venv\Scripts\activate
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Tested with Python 3.10–3.12.
+Requires Python 3.10–3.12, CUDA-capable GPU recommended (experiments run in ~45s/round on an RTX-class GPU).
+
+### 2. Set environment variables
+
+```bash
+cp .env.example .env
+# Edit .env and fill in your PureChain private key
+```
+
+The private key is read exclusively from the `PURECHAIN_PRIVATE_KEY` environment variable — it is never stored in YAML configs.
+
+### 3. Build the dataset
+
+The graph tensor files (~2 GB) are not included in the repository. Rebuild them from the SolidiFI corpus:
+
+```bash
+# Clone SolidiFI (provides the raw Solidity contracts)
+git clone https://github.com/smartbugs/SolidiFI data/solidifi_repo
+
+# Build function-level graphs with Slither annotations
+python data/build_function_dataset.py
+python data/annotate_slither.py
+```
+
+Requires `solc` (v0.8.19) and `slither-analyzer` installed. See `requirements.txt` for exact versions.
+
+### 4. Download the pre-trained checkpoint (optional)
+
+The warm-start checkpoint (`outputs/paper1/best_slither_function_gat.pt`, 5.7 MB) is available as a [GitHub Release](../../releases). Download it to `outputs/paper1/` to skip the centralised pre-training step.
 
 ---
 
-## Run
+## Running experiments
 
-### Quickest possible smoke test
+All experiments are launched via `python -m src.fl_loop --config <config>` from the repo root. The YAML config controls all hyperparameters.
 
-```bash
-python -m src.fl_loop --config configs/config.yaml
-```
-
-Default config: 5 clients, 10 rounds, 2 local epochs, IID split, no DP, no attack. Should finish in well under a minute on a laptop CPU.
-
-### Real-time monitoring
-
-While the simulation is running, open a second terminal and tail the per-round CSV:
+### Paper experiments (reproduce Table III–VII)
 
 ```bash
-tail -f outputs/results/round_metrics.csv
+# FL IID baseline (seed 42)
+python -m src.fl_loop --config configs/config_function_gat_slither.yaml
+
+# DP-SGD σ=1.0, ε=6.60
+python -m src.fl_loop --config configs/config_fn_gat_dpsgd_s10.yaml
+
+# DP-SGD σ=2.0, ε=2.27
+python -m src.fl_loop --config configs/config_fn_gat_dpsgd_s20.yaml
+
+# FLTrust + 40% sign-flip attack
+python -m src.fl_loop --config configs/config_fn_gat_fltrust_signflip40.yaml
+
+# 10-client scalability
+python -m src.fl_loop --config configs/config_fn_gat_10clients.yaml
 ```
 
-You will see rows appended as each round commits — accuracy, loss, hash digests, verifier verdicts, and on-chain commit latency.
-
-The mock chain ledger is also written incrementally to `outputs/results/chain_ledger.json` and you can `cat` it between rounds to inspect what got anchored.
-
-### The four headline experiments
+### 3-seed statistical validation
 
 ```bash
-bash scripts/run_baseline.sh        # FedAvg, IID, honest aggregator
-bash scripts/run_dp.sh              # FedAvg + DP-SGD
-bash scripts/run_verify_attack.sh   # honest training, dishonest aggregator
-bash scripts/run_all.sh             # all of the above + non-IID variant
+bash scripts/run_dpsgd_3seed.sh        # DP-SGD seeds 123 and 7
+bash scripts/run_seeded_experiments.sh  # IID/Non-IID seeds 123 and 7
 ```
 
-Each script overrides specific config keys via CLI flags. Outputs land in `outputs/<experiment_name>/`.
+### Using the mock chain (no PureChain node required)
 
-### Generating plots
-
-Plots are produced automatically at the end of every run. To regenerate from existing CSVs without re-training:
-
-```bash
-python -m src.plots --results-dir outputs/results --figures-dir outputs/figures
-```
+Set `blockchain.backend: mock` in any config to run fully offline with the JSON-backed mock chain. All accuracy results are identical; chain latency is omitted.
 
 ---
 
-## What the verification protocol actually does
+## PureChain deployment
 
-In each round:
+The paper experiments use a private PoA testnet (chainId = 900520900520, gasPrice = 0). The three registry contracts are already deployed at:
 
-1. Each client trains locally, optionally adds DP noise, and computes `update_hash = SHA-256(state_dict_bytes)`.
-2. Client posts `{client_id, round, update_hash}` to the on-chain `UpdateRegistry` and uploads the full update artifact to off-chain storage (here: the local filesystem).
-3. The aggregator pulls all updates, runs weighted FedAvg, and posts `{round, global_model_hash, weights, client_update_hashes}` to the on-chain `ModelRegistry`.
-4. Every validator independently:
-   - Fetches client artifacts from off-chain storage.
-   - Verifies each client's posted `update_hash` matches the artifact it just downloaded.
-   - Recomputes the weighted aggregation using the weights from `ModelRegistry`.
-   - Hashes the recomputed global model.
-   - Compares against the aggregator-submitted hash.
-5. Validators vote. With 2f+1 matching `OK` verdicts out of 3f+1 validators, the round is finalized; otherwise the round is rejected and the previous global model is retained.
-6. The verdict is written to the `VerificationLog` contract.
-
-The dishonest-aggregator experiment (`run_verify_attack.sh`) corrupts the `global_model_hash` posted on-chain so it no longer matches what the aggregator actually distributed. The validator committee detects the mismatch and rejects the round. This is the failure case that anchors the verifiability claim in the paper.
-
----
-
-## What is *simulated* vs. *implemented*
-
-Honest framing for the paper. The simulation:
-
-| Component | Status |
+| Contract | Address |
 |---|---|
-| Local SCVD model training | Implemented (PyTorch) |
-| Differential privacy (DP-SGD) | Implemented |
-| Weighted FedAvg | Implemented |
-| Hash-commitment verification | Implemented (real SHA-256) |
-| Validator committee + voting | Implemented |
-| Mock PureChain ledger | Implemented (JSON-backed, with PoA²-style validator quorum) |
-| **Cryptographic secure aggregation (Bonawitz-style)** | **Not implemented — use the journal version's masking simulation** |
-| Real PureChain RPC calls | Stubbed; mock-chain mode by default. A real `web3.py` adapter is left as a TODO with the interface in `src/mock_chain.py`. |
+| UpdateRegistry | `0x17e22A5baDBaCf3CeCC6f7D31b692F67FFe98236` |
+| ModelRegistry | `0x59D58da5fe5b4C87eE6C60A7FA9DB01FA7dF8Ac0` |
+| VerificationLog | `0x44DD0CB713cB924BB9D2cc6F666e34758dED4294` |
 
-The paper should be precise about which parts are cryptographic and which are simulated. The verifiable-aggregation contribution is real: SHA-256 hashes are computed and compared on real bytes.
+These are testnet addresses. Set `blockchain.force_redeploy: false` to reuse them (default).
 
 ---
 
-## Synthetic dataset
+## Verification protocol
 
-To keep the artifact self-contained and reproducible without third-party downloads, `src/data.py` generates a synthetic Solidity-token corpus with four labels: `clean`, `reentrancy`, `integer_overflow`, `timestamp_dependence`. Each label has characteristic token co-occurrence patterns (e.g., `call.value` + state-write-after-call for reentrancy) so the classifier can actually learn signal.
+Each FL round proceeds as follows:
 
-To swap in a real dataset (SmartBugs-Wild, ESC, or your own tokenized corpus), implement a `Dataset` subclass with the same `(input_ids, attention_mask, label)` interface and update the `dataset.loader` key in `configs/config.yaml`. The rest of the system is dataset-agnostic.
+1. Each client trains locally, computes `update_hash = SHA-256(state_dict_bytes)`, and posts the hash to `UpdateRegistry` on-chain.
+2. The aggregator runs FedAvg (or FLTrust), computes `global_model_hash`, and posts to `ModelRegistry`.
+3. Each validator independently re-downloads client updates, recomputes the aggregation, hashes the result, and compares against the on-chain hash.
+4. With ≥ 3/4 validator `OK` votes, the round is **finalized**; otherwise the previous global model is retained and the event is logged in `VerificationLog`.
 
----
-
-## Reproducibility
-
-- `seed: 42` is set in `configs/config.yaml` and propagates to NumPy, PyTorch, and the dataset splitter.
-- All runtime configs are dumped to `outputs/<experiment_name>/config_used.yaml`.
-- The mock chain ledger is byte-for-byte deterministic given a fixed seed.
+The dishonest-aggregator experiment confirms detection: 0/15 rounds finalized when the aggregator posts a corrupted hash.
 
 ---
 
-## Testing
+## Tests
 
 ```bash
 pytest tests/ -v
 ```
 
-The unit tests cover hash determinism, aggregator weight correctness, and validator detection of a tampered global hash.
+Covers hash determinism, aggregator correctness, and validator tamper detection.
 
 ---
 
-## Citation hooks
+## Citation
 
-Section 4 of the paper should reference the four headline experiments listed above. Each produces a separate JSON in `outputs/<experiment>/results/final_metrics.json` that is ready to drop into a LaTeX table.
+```bibtex
+@article{vflscvd2026,
+  title   = {Verifiable Federated Learning for Smart Contract Vulnerability Detection},
+  author  = {[authors]},
+  journal = {IEEE Transactions on Information Forensics and Security},
+  year    = {2026}
+}
+```
 
-For the related-work section, the closest prior systems and the gap this slice fills are summarized in the conversation that produced this artifact — see the introduction draft in the journal's writing folder.
+---
+
+## License
+
+MIT

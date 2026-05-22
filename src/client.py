@@ -74,6 +74,7 @@ class FederatedClient:
         self.model_type = model_type
         self.secagg_enabled = secagg_enabled
         self.num_clients = num_clients
+        self.fedprox_mu = 0.0  # set externally if FedProx is enabled
         self._client_idx = int(client_id.split("_")[1])
         if secagg_enabled:
             from .secure_aggregation import SimulatedSecAgg
@@ -104,18 +105,15 @@ class FederatedClient:
         else:
             loader = make_loader(self.dataset, batch_size=self.batch_size, shuffle=True)
 
+        global_params = {k: v.to(self.device).detach() for k, v in global_state.items()} \
+            if self.fedprox_mu > 0 else None
         for _ in range(self.local_epochs):
-            self._train_one_epoch(model, loader, optimizer, criterion)
+            self._train_one_epoch(model, loader, optimizer, criterion, global_params)
 
         local_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
 
-        # Optional DP applied to the delta (state - global).
-        if self.dp_enabled:
-            delta = {k: local_state[k] - global_state[k].cpu() for k in local_state}
-            delta = dp_mod.clip_and_noise(
-                delta, clip_norm=self.dp_clip_norm, noise_sigma=self.dp_noise_sigma
-            )
-            local_state = {k: global_state[k].cpu() + delta[k] for k in local_state}
+        # DP is now applied per-gradient-step in _train_one_epoch via
+        # dp_mod.clip_and_noise_grads() — no post-training delta perturbation.
 
         # Malicious tampering applied last so it cannot be DP-canceled.
         if self.is_malicious and self.attack_type in {"random", "noise", "sign_flip"}:
@@ -162,12 +160,21 @@ class FederatedClient:
 
     # ---- internals --------------------------------------------------------
 
+    def _fedprox_penalty(self, model: nn.Module, global_params: dict) -> torch.Tensor:
+        """FedProx proximal term: (mu/2) * ||w_local - w_global||^2."""
+        penalty = torch.tensor(0.0, device=self.device)
+        for name, param in model.named_parameters():
+            if name in global_params:
+                penalty = penalty + ((param - global_params[name]) ** 2).sum()
+        return (self.fedprox_mu / 2.0) * penalty
+
     def _train_one_epoch(
         self,
         model: nn.Module,
         loader,
         optimizer: optim.Optimizer,
         criterion: nn.Module,
+        global_params: dict | None = None,
     ) -> None:
         if self.model_type == "gat":
             for batch in loader:
@@ -178,8 +185,17 @@ class FederatedClient:
                 optimizer.zero_grad()
                 logits, _ = model(batch.x, batch.edge_index, batch.batch)
                 loss = criterion(logits, labels)
+                if global_params is not None:
+                    loss = loss + self._fedprox_penalty(model, global_params)
                 loss.backward()
-                torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
+                if self.dp_enabled:
+                    dp_mod.clip_and_noise_grads(
+                        model.parameters(),
+                        clip_norm=self.dp_clip_norm,
+                        noise_sigma=self.dp_noise_sigma,
+                    )
+                else:
+                    torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
                 optimizer.step()
         else:
             for input_ids, attention_mask, labels in loader:
@@ -187,14 +203,21 @@ class FederatedClient:
                 attention_mask = attention_mask.to(self.device)
                 labels = labels.to(self.device)
 
-                # Label-flip attack: corrupt labels at training time.
                 if self.is_malicious and self.attack_type == "label_flip":
                     labels = (labels + 1) % 4
 
                 optimizer.zero_grad()
                 logits = model(input_ids, attention_mask)
                 loss = criterion(logits, labels)
+                if global_params is not None:
+                    loss = loss + self._fedprox_penalty(model, global_params)
                 loss.backward()
+                if self.dp_enabled:
+                    dp_mod.clip_and_noise_grads(
+                        model.parameters(),
+                        clip_norm=self.dp_clip_norm,
+                        noise_sigma=self.dp_noise_sigma,
+                    )
                 optimizer.step()
 
     def _collect_evidence_summary(self, model: nn.Module, loader) -> dict:

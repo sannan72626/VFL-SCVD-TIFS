@@ -1,0 +1,53 @@
+dataset:
+  loader: smartbugs_function_graph
+  num_classes: 4
+  class_names:
+  - clean
+  - reentrancy
+  - integer_overflow
+  - timestamp_dependence
+model:
+  architecture: function_gat
+  node_feature_dim: 41
+  hidden_dim: 256
+  num_heads: 8
+  dropout: 0.3
+clients:
+  num_clients: 5
+  participation_rate: 1.0
+  data_split: iid
+  dirichlet_alpha: 0.5
+federated:
+  rounds: 15
+  local_epochs: 3
+  batch_size: 64
+  learning_rate: 0.001
+  init_checkpoint: outputs/paper1/best_slither_function_gat.pt
+privacy:
+  dp_enabled: true
+  secagg_enabled: false
+  clip_norm: 10.0
+  noise_sigma: 0.5
+aggregation:
+  rule: fedavg
+  f: 1
+attack:
+  client_attack_enabled: false
+  malicious_ratio: 0.0
+  attack_type: sign_flip
+  aggregator_dishonest: false
+blockchain:
+  num_validators: 4
+  quorum: 3
+  chain_dir: outputs/results
+  ledger_filename: chain_ledger_fn_gat_slither.json
+  backend: purechain
+  network: testnet
+  private_key: ''
+  force_redeploy: false
+outputs:
+  results_dir: outputs/results
+  figures_dir: outputs/figures
+  logs_dir: outputs/logs
+seed: 123
+experiment_name: fn_gat_slither_dp_s05_s123

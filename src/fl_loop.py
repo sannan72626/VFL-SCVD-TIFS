@@ -93,6 +93,16 @@ def _apply_cli_overrides(cfg: dict[str, Any], args: argparse.Namespace) -> dict[
         cfg["privacy"]["secagg_enabled"] = _str_to_bool(args.secagg_enabled)
     if args.dishonest_evidence is not None:
         cfg["attack"]["dishonest_evidence"] = _str_to_bool(args.dishonest_evidence)
+    if hasattr(args, "fedprox_mu") and args.fedprox_mu is not None:
+        cfg.setdefault("federated", {})["fedprox_mu"] = args.fedprox_mu
+    if hasattr(args, "clip_norm") and args.clip_norm is not None:
+        cfg.setdefault("privacy", {})["clip_norm"] = args.clip_norm
+    if hasattr(args, "noise_sigma") and args.noise_sigma is not None:
+        cfg.setdefault("privacy", {})["noise_sigma"] = args.noise_sigma
+    if hasattr(args, "dirichlet_alpha") and args.dirichlet_alpha is not None:
+        cfg.setdefault("clients", {})["dirichlet_alpha"] = args.dirichlet_alpha
+    if hasattr(args, "blockchain_backend") and args.blockchain_backend is not None:
+        cfg.setdefault("blockchain", {})["backend"] = args.blockchain_backend
     return cfg
 
 
@@ -191,11 +201,26 @@ def run(cfg: dict[str, Any]) -> None:
             num_clients=cfg["clients"]["num_clients"],
             split=cfg["clients"]["data_split"],
             seed=cfg["seed"],
+            alpha=cfg["clients"].get("dirichlet_alpha", 0.1),
         )
         test_loader = make_graph_loader(
             test_dataset, batch_size=cfg["federated"]["batch_size"], shuffle=False
         )
         cw = None
+        model_type = "gat"
+    elif loader_type == "smartbugs_function_graph":
+        from .graph_data import build_function_graph_federated_datasets, make_graph_loader
+        client_datasets, test_dataset = build_function_graph_federated_datasets(
+            num_clients=cfg["clients"]["num_clients"],
+            split=cfg["clients"]["data_split"],
+            seed=cfg["seed"],
+            alpha=cfg["clients"].get("dirichlet_alpha", 0.5),
+        )
+        test_loader = make_graph_loader(
+            test_dataset, batch_size=cfg["federated"]["batch_size"], shuffle=False
+        )
+        # Class weights matching centralized FunctionGAT training
+        cw = torch.tensor([0.585, 3.304, 0.6042, 3.0036], dtype=torch.float32)
         model_type = "gat"
     elif loader_type == "smartbugs":
         client_datasets, test_dataset = build_federated_datasets_smartbugs(
@@ -259,9 +284,15 @@ def run(cfg: dict[str, Any]) -> None:
                 secagg_seed=cfg.get("seed", 42),
             )
         )
+        clients[-1].fedprox_mu = cfg.get("federated", {}).get("fedprox_mu", 0.0)
 
     # ---- model + aggregator + validators + chain --------------------------
     global_model = build_model_from_config(cfg).to(device)
+    init_ckpt = cfg.get("federated", {}).get("init_checkpoint", None)
+    if init_ckpt:
+        ckpt = torch.load(init_ckpt, weights_only=True)
+        global_model.load_state_dict(ckpt)
+        logger.info("Loaded init checkpoint: %s", init_ckpt)
     global_state = {k: v.detach().cpu().clone() for k, v in global_model.state_dict().items()}
     last_finalized_state = copy.deepcopy(global_state)
 
@@ -295,6 +326,26 @@ def run(cfg: dict[str, Any]) -> None:
         chain.deploy(force_redeploy=cfg["blockchain"].get("force_redeploy", False))
         logger.info(
             "PureChain adapter deployed. Contracts: %s",
+            {k: v.address for k, v in chain.contracts.items()},
+        )
+    elif backend == "ethereum_local":
+        from .ethereum_adapter import EthereumAdapter
+        chain = EthereumAdapter(quorum=cfg["blockchain"]["quorum"])
+        chain.deploy()
+        logger.info(
+            "Ethereum local (PyEVM) adapter deployed. Contracts: %s",
+            {k: v.address for k, v in chain.contracts.items()},
+        )
+    elif backend == "sepolia":
+        from .sepolia_adapter import SepoliaAdapter
+        chain = SepoliaAdapter(
+            private_key=cfg["blockchain"].get("private_key", ""),
+            quorum=cfg["blockchain"]["quorum"],
+            rpc_url=cfg["blockchain"].get("rpc_url"),
+        )
+        chain.deploy(force_redeploy=cfg["blockchain"].get("force_redeploy", False))
+        logger.info(
+            "Sepolia adapter deployed. Contracts: %s",
             {k: v.address for k, v in chain.contracts.items()},
         )
     else:
@@ -529,6 +580,10 @@ def run(cfg: dict[str, Any]) -> None:
             ])
 
     # ---- summary + plots --------------------------------------------------
+    # Save the exact global state used during training so eval scripts can
+    # load it directly instead of reconstructing from client checkpoints.
+    torch.save(global_state, os.path.join(artifact_dir, "global_model_final.pt"))
+
     final_eval = _evaluate(global_model, test_loader, device, model_type)
     final = {
         "experiment_name": experiment_name,
@@ -593,6 +648,16 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--secagg-enabled", default=None)
     p.add_argument("--dishonest-evidence", default=None,
                    help="Corrupt only the evidence_hash in ModelRegistry (C3 experiment)")
+    p.add_argument("--fedprox-mu", type=float, default=None,
+                   help="FedProx proximal coefficient (0 = disabled, 0.01 recommended for non-IID)")
+    p.add_argument("--clip-norm", type=float, default=None,
+                   help="DP gradient clipping norm")
+    p.add_argument("--noise-sigma", type=float, default=None,
+                   help="DP noise multiplier (noise L2 = sigma * clip_norm)")
+    p.add_argument("--blockchain-backend", choices=["mock", "purechain", "ethereum_local", "sepolia"], default=None,
+                   help="Override blockchain backend (use mock to skip PureChain)")
+    p.add_argument("--dirichlet-alpha", type=float, default=None,
+                   help="Dirichlet alpha for non-IID split (lower = more heterogeneous)")
     return p.parse_args()
 
 

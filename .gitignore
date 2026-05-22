@@ -1,24 +1,32 @@
-# Virtual environment
-.venv/
-
-# Python cache
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
 *.egg-info/
+.venv/
+venv/
+env/
 
-# Experiment outputs — regenerate by running the batch/shell scripts
-outputs/
+# Secrets — never commit the private key
+.env
+*.env
 
-# Model checkpoints (large binary files)
-*.pt
+# Graph dataset tensors (~2 GB total — rebuild with data/build_function_dataset.py)
+data/function_graph_dataset/
+data/graph_dataset/
+data/solidifi_graph_dataset/
 
-# Downloaded SmartBugs Wild contracts (1.1 GB — regenerate via data/label_wild.py)
+# Third-party repos cloned during dataset build
+data/smartbugs_repo/
+data/solidifi_repo/
 data/smartbugs_wild/
 
-# SolidiFI raw contracts (441 MB — regenerate via data/build_solidifi_dataset.py)
-data/solidifi_repo/
+# Experiment outputs and run logs (results captured in outputs/paper_results_snapshot.json)
+outputs/*
+!outputs/paper_results_snapshot.json
+logs/
+
+# Model checkpoints — download from GitHub Releases (see README)
+*.pt
 
 # LaTeX build artifacts
 paper/*.aux
@@ -26,16 +34,16 @@ paper/*.bbl
 paper/*.blg
 paper/*.log
 paper/*.out
-paper/*.pdf
 paper/missfont.log
+paper/results_report/
 
-# pytest cache
+# Internal / review documents
+VFL_SCVD_Mentor_Review.md
+VFL_SCVD_Results.pdf
+
+# pytest / OS / IDE
 .pytest_cache/
-
-# OS
 .DS_Store
 Thumbs.db
-
-# IDE
 .vscode/
 .idea/

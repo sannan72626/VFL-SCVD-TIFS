@@ -116,7 +116,7 @@ class BiLSTMAttentionClassifier(nn.Module):
 def build_model_from_config(cfg: dict) -> nn.Module:
     arch = cfg["model"].get("architecture", "transformer")
 
-    if arch == "gat":
+    if arch in {"gat", "deep_gat", "function_gat"}:
         from src.gat_model import build_gat_from_config
         return build_gat_from_config(cfg)
 

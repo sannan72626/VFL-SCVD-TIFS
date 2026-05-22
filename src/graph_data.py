@@ -22,7 +22,8 @@ import torch
 from torch.utils.data import Dataset
 
 ROOT = Path(__file__).parent.parent
-MANIFEST_FILE = ROOT / "data" / "graph_manifest.json"
+MANIFEST_FILE         = ROOT / "data" / "graph_manifest.json"
+MANIFEST_SLITHER_FILE = ROOT / "data" / "function_manifest_slither.json"
 
 
 # ------------------------------------------------------------------
@@ -43,8 +44,15 @@ class SmartBugsGraphDataset(Dataset):
         self._cache: list | None = None
         if preload:
             self._cache = [
-                torch.load(e["path"], weights_only=False) for e in entries
+                self._load(i) for i in range(len(entries))
             ]
+
+    def _load(self, idx: int):
+        e = self.entries[idx]
+        data = torch.load(e["path"], weights_only=False)
+        # Always override y with the manifest label (handles relabeled manifests)
+        data.y = torch.tensor([e["label"]], dtype=torch.long)
+        return data
 
     def __len__(self) -> int:
         return len(self.entries)
@@ -52,7 +60,7 @@ class SmartBugsGraphDataset(Dataset):
     def __getitem__(self, idx: int):
         if self._cache is not None:
             return self._cache[idx]
-        return torch.load(self.entries[idx]["path"], weights_only=False)
+        return self._load(idx)
 
     # PyG Dataset interface aliases (used by some PyG internals)
     def len(self) -> int:
@@ -107,6 +115,46 @@ def build_graph_federated_datasets(
 
     # 80/20 train/test split
     n_test = max(1, int(0.2 * len(entries)))
+    test_entries = entries[:n_test]
+    train_entries = entries[n_test:]
+
+    test_dataset = SmartBugsGraphDataset(test_entries)
+
+    if split == "iid":
+        client_datasets = _iid_split(train_entries, num_clients)
+    elif split == "non_iid":
+        client_datasets = _non_iid_split(train_entries, num_clients, alpha, rng)
+    else:
+        raise ValueError(f"Unknown split mode: {split!r}")
+
+    return client_datasets, test_dataset
+
+
+def build_function_graph_federated_datasets(
+    num_clients: int,
+    split: str = "iid",
+    seed: int = 42,
+    alpha: float = 0.5,
+) -> tuple[list["SmartBugsGraphDataset"], "SmartBugsGraphDataset"]:
+    """Load function_manifest_slither.json and split into per-client train + global test.
+
+    Uses 15% test split (matching centralized FunctionGAT training ratio).
+    Returns (client_datasets, test_dataset) — same interface as build_graph_federated_datasets.
+    """
+    if not MANIFEST_SLITHER_FILE.exists():
+        raise FileNotFoundError(
+            f"Manifest not found: {MANIFEST_SLITHER_FILE}\n"
+            "Run data/build_slither_manifest.py first."
+        )
+
+    with open(MANIFEST_SLITHER_FILE) as f:
+        all_entries: list[dict] = [e for e in json.load(f) if e.get("parse_ok", True)]
+
+    rng = np.random.default_rng(seed)
+    idx_perm = rng.permutation(len(all_entries)).tolist()
+    entries = [all_entries[i] for i in idx_perm]
+
+    n_test = max(1, int(0.15 * len(entries)))
     test_entries = entries[:n_test]
     train_entries = entries[n_test:]
 
