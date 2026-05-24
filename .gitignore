@@ -28,14 +28,8 @@ logs/
 # Model checkpoints — download from GitHub Releases (see README)
 *.pt
 
-# LaTeX build artifacts
-paper/*.aux
-paper/*.bbl
-paper/*.blg
-paper/*.log
-paper/*.out
-paper/missfont.log
-paper/results_report/
+# Paper folder (kept local only)
+paper/
 
 # Internal / review documents
 VFL_SCVD_Mentor_Review.md
