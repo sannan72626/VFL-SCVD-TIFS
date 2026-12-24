@@ -1,0 +1,97 @@
+{
+ "generated_by": "scripts/iotj_build_cv_folds.py",
+ "fold": 0,
+ "num_folds": 5,
+ "fold_seed": 20261208,
+ "protocol": "iotj_experiments/PROTOCOL.md",
+ "readiness": {
+  "confirmatory_eligible": false,
+  "status": "exploratory_only",
+  "blockers": [
+   "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+  ]
+ },
+ "test_families": [
+  "fam:smartbugs_access_control_mapping_write",
+  "fam:smartbugs_access_control_phishable",
+  "fam:smartbugs_access_control_unprotected0",
+  "fam:smartbugs_arithmetic_insecure_transfer",
+  "fam:smartbugs_arithmetic_integer_overflow_1",
+  "fam:smartbugs_arithmetic_integer_overflow_add",
+  "fam:smartbugs_arithmetic_integer_overflow_benign_1",
+  "fam:smartbugs_arithmetic_integer_overflow_mapping_sym_1",
+  "fam:smartbugs_arithmetic_integer_overflow_minimal",
+  "fam:smartbugs_arithmetic_integer_overflow_mul",
+  "fam:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible",
+  "fam:smartbugs_arithmetic_overflow_simple_add",
+  "fam:smartbugs_arithmetic_overflow_single_tx",
+  "fam:smartbugs_front_running_FindThisHash",
+  "fam:smartbugs_other_crypto_roulette",
+  "fam:smartbugs_reentrancy_modifier_reentrancy",
+  "fam:smartbugs_reentrancy_reentrance",
+  "fam:smartbugs_reentrancy_reentrancy_bonus",
+  "fam:smartbugs_reentrancy_reentrancy_cross_function",
+  "fam:smartbugs_reentrancy_reentrancy_insecure",
+  "fam:smartbugs_reentrancy_reentrancy_simple",
+  "fam:smartbugs_time_manipulation_lottopollo",
+  "fam:smartbugs_time_manipulation_timed_crowdsale",
+  "fam:smartbugs_unchecked_low_level_calls_0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2",
+  "fam:smartbugs_unchecked_low_level_calls_0x52d2e0f9b01101a59b38a3d05c80b7618aeed984",
+  "fam:smartbugs_unchecked_low_level_calls_0x663e4229142a27f00bafb5d087e1e730648314c3",
+  "fam:smartbugs_unchecked_low_level_calls_0x89c1b3807d4c67df034fffb62f3509561218d30b",
+  "fam:smartbugs_unchecked_low_level_calls_0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77",
+  "fam:smartbugs_unchecked_low_level_calls_0xb620cee6b52f96f3c6b253e6eea556aa2d214a99",
+  "fam:smartbugs_unchecked_low_level_calls_0xec329ffc97d75fe03428ae155fc7793431487f63",
+  "fam:smartbugs_unchecked_low_level_calls_etherpot_lotto",
+  "fam:solidifi_base_28",
+  "fam:solidifi_base_37",
+  "fam:solidifi_base_45",
+  "fam:solidifi_base_47",
+  "fam:solidifi_base_5"
+ ],
+ "test_units": [
+  "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible",
+  "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible",
+  "unit:sb:smartbugs_arithmetic_timelock",
+  "unit:sb:smartbugs_reentrancy_reentrancy_cross_function",
+  "unit:sb:smartbugs_reentrancy_spank_chain_payment",
+  "unit:tmpl:1:0ba53ed891c56c59",
+  "unit:tmpl:1:36ccae89f47971f4",
+  "unit:tmpl:3:74e8aa722fe8bdd0"
+ ],
+ "rows": {
+  "train": 9773,
+  "test_before_dedup": 2173,
+  "test": 208,
+  "unused_positive_family_in_fold": 508
+ },
+ "class_distribution": {
+  "train": {
+   "no_known_bug": 7489,
+   "reentrancy": 853,
+   "arithmetic": 677,
+   "timestamp": 754
+  },
+  "test": {
+   "no_known_bug": 195,
+   "reentrancy": 8,
+   "arithmetic": 4,
+   "timestamp": 1
+  }
+ },
+ "test_exclusions": {
+  "isomorphic_input_in_train": 784,
+  "duplicate_isomorphic_input_within_test": 847,
+  "function_text_in_train": 14,
+  "duplicate_function_text_within_test": 320
+ },
+ "test_positive_strictly_family_disjoint": {
+  "arithmetic": 1,
+  "reentrancy": 1
+ },
+ "test_positive_units": {
+  "reentrancy": 4,
+  "arithmetic": 3,
+  "timestamp": 1
+ }
+}

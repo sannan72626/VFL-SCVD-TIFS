@@ -1,0 +1,83 @@
+{
+ "label": "docker_cpus1_mem1g",
+ "threads": 1,
+ "repeats": 1,
+ "limits": {
+  "cpu_max": "100000 100000",
+  "memory_max": "1073741824"
+ },
+ "cpu_count_visible": 12,
+ "environment": {
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "torch": "2.7.1+cu118",
+  "processor": ""
+ },
+ "run_dir": "iotj_experiments/runs/cv/iotj_cv_f0_s20261124_fedavg",
+ "model_state_sha256": "1f8f3032dbbf9f261581551177fe696a82143c15cbe5f4b42d937ed7dac87ca0",
+ "sample_n": 200,
+ "model_input_hash_mismatches": 0,
+ "import_sec": 2.6828574540122645,
+ "model_load_sec": 0.1720540410024114,
+ "per_function": {
+  "read": {
+   "n": 200,
+   "median_ms": 0.06900598964421079,
+   "p95_ms": 0.530021699523786,
+   "mean_ms": 0.1749322246905649,
+   "max_ms": 2.4007760075619444
+  },
+  "parse": {
+   "n": 200,
+   "median_ms": 7.038823503535241,
+   "p95_ms": 75.20659800502472,
+   "mean_ms": 12.997759045319981,
+   "max_ms": 86.35223899909761
+  },
+  "graph": {
+   "n": 200,
+   "median_ms": 1.2781860059476458,
+   "p95_ms": 2.511786707327699,
+   "mean_ms": 1.4914339444658253,
+   "max_ms": 7.153104001190513
+  },
+  "infer_bound": {
+   "n": 200,
+   "median_ms": 28.40174949960783,
+   "p95_ms": 35.681495143217035,
+   "mean_ms": 29.266866165708052,
+   "max_ms": 44.37345299811568
+  },
+  "record": {
+   "n": 200,
+   "median_ms": 0.17094650684157386,
+   "p95_ms": 0.26318370146327635,
+   "mean_ms": 0.1769276545383036,
+   "max_ms": 0.4132329922867939
+  },
+  "total": {
+   "n": 200,
+   "median_ms": 38.75350899761543,
+   "p95_ms": 106.75547199498396,
+   "mean_ms": 44.10791903472273,
+   "max_ms": 126.13957600842696
+  }
+ },
+ "throughput_fn_per_sec": 22.6716658115922,
+ "replay": {
+  "round": 5,
+  "n": 5,
+  "median_ms": 61.281436996068805,
+  "p95_ms": 77.84237339801619,
+  "mean_ms": 64.61997739970684,
+  "max_ms": 81.6005859960569,
+  "verdicts": [
+   "OK:hash_match"
+  ]
+ },
+ "peak_rss_mb": 546.1484375,
+ "rss_after_load_mb": 507.2890625,
+ "records_sha256": "eb7edbe496f85e441fc5efceec816f9be816f7a8ea39d3ebd96c51bcbf241113",
+ "timestamp_utc": "2026-12-08T09:54:57Z"
+}

@@ -1,0 +1,7 @@
+# E9 arm A: the versions used in E6 (x86 host and Docker runs).
+torch==2.7.1
+torch_geometric==2.6.1
+numpy==2.2.6
+PyYAML==6.0.2
+tree-sitter==0.25.2
+tree-sitter-solidity==1.2.13

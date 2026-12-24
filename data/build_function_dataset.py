@@ -27,6 +27,7 @@ ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
 from src.ast_parser import SolidityASTParser
+from src.source_registry import UnresolvedSource, resolve_stem
 
 CONTRACT_MANIFEST  = ROOT / "data" / "graph_manifest.json"
 SOLIDIFI_MANIFEST  = ROOT / "data" / "solidifi_manifest.json"
@@ -39,13 +40,12 @@ _SOLIDIFI_REPO_CANDIDATES = [
     Path("/mnt/c/Users/engrs/Downloads/files_extracted/slice_a_vfl_scvd/data/solidifi_repo/buggy_contracts"),
 ]
 
-# SolidiFI: label → directory name mapping (must match actual directory names)
-_SOLIDIFI_LABEL_TO_DIR = {
-    1: "Re-entrancy",
-    2: "Overflow-Underflow",
-    3: "Timestamp-Dependency",
-    0: None,   # label-0 categories (TOD, Unchecked-Send, etc.) — search all dirs
-}
+# SolidiFI and SmartBugs curated stems are resolved by exact category identity
+# (src/source_registry.resolve_stem). The previous resolver tried the
+# label-mapped directory and then every directory, so the label-0 categories
+# (TOD, Unchecked-Send, Unhandled-Exceptions, tx.origin) parsed
+# Overflow-Underflow/buggy_<N>.sol, and curated stems whose category contains
+# "_" (access_control, time_manipulation, ...) were silently dropped.
 
 def _find_solidifi_repo() -> Path | None:
     for p in _SOLIDIFI_REPO_CANDIDATES:
@@ -85,6 +85,12 @@ def load_contract_manifest(json_path: Path) -> list[dict]:
     return [e for e in entries if e.get("parse_ok", True)]
 
 
+def _stem_of(path_str: str) -> str:
+    """File stem of a manifest path written on either Windows or POSIX."""
+    name = path_str.replace("\\", "/").rsplit("/", 1)[-1]
+    return name[:-3] if name.endswith(".pt") else Path(name).stem
+
+
 def resolve_sol_path(entry: dict, solidifi_repo: Path | None = None) -> Path | None:
     """Try to get the source .sol file from a manifest entry."""
     # solidifi_manifest has "sol_path"
@@ -92,27 +98,15 @@ def resolve_sol_path(entry: dict, solidifi_repo: Path | None = None) -> Path | N
         p = _resolve(entry["sol_path"])
         return p if p.exists() else None
 
-    pt_path = Path(entry.get("path", ""))
-    stem    = pt_path.stem
+    stem    = _stem_of(entry.get("path", ""))
     label   = entry.get("label", 0)
 
-    # SolidiFI: stem like "overflow_underflow_buggy_1"
+    # SolidiFI: stem like "overflow_underflow_buggy_1" -> Overflow-Underflow/buggy_1.sol only
     if solidifi_repo is not None and "buggy_" in stem:
-        # Extract the filename part after last "buggy_"
-        # stem e.g.: "reentrancy_buggy_1" or "overflow_underflow_buggy_1"
-        fn_part = stem[stem.rfind("buggy_"):]  # "buggy_1"
-        # Try the label-mapped directory first, then search all
-        vuln_dir = _SOLIDIFI_LABEL_TO_DIR.get(label)
-        candidates = []
-        if vuln_dir:
-            candidates.append(solidifi_repo / vuln_dir / f"{fn_part}.sol")
-        for sub in solidifi_repo.iterdir():
-            if sub.is_dir():
-                candidates.append(sub / f"{fn_part}.sol")
-        for cand in candidates:
-            if cand.exists():
-                return cand
-        return None
+        try:
+            return resolve_stem(f"solidifi_{stem}").abspath
+        except UnresolvedSource:
+            return None
 
     # Wild: original path in wild_labels.json
     if stem.startswith("wild_"):
@@ -127,20 +121,11 @@ def resolve_sol_path(entry: dict, solidifi_repo: Path | None = None) -> Path | N
                     return p if p.exists() else None
         return None
 
-    # Curated: stem = "{category}_{filename}"
-    parts = stem.split("_", 1)
-    if len(parts) == 2:
-        category, filename = parts
-        curated_dir = ROOT / "data" / "smartbugs_curated" / "dataset"
-        sol_path = curated_dir / category / f"{filename}.sol"
-        if sol_path.exists():
-            return sol_path
-        for cat_dir in curated_dir.iterdir():
-            p = cat_dir / f"{filename}.sol"
-            if p.exists():
-                return p
-
-    return None
+    # Curated: stem = "{category}_{filename}", category may itself contain "_"
+    try:
+        return resolve_stem(stem).abspath
+    except UnresolvedSource:
+        return None
 
 
 def build(limit: int = 0, solidifi_only: bool = False):
@@ -153,6 +138,7 @@ def build(limit: int = 0, solidifi_only: bool = False):
 
     # Collect source entries
     sources: list[tuple[Path, int, str]] = []  # (sol_path, label, base_stem)
+    unresolved: list[str] = []
 
     solidifi_repo = _find_solidifi_repo()
     if solidifi_repo:
@@ -166,8 +152,9 @@ def build(limit: int = 0, solidifi_only: bool = False):
         for e in entries:
             sol_path = resolve_sol_path(e)
             if sol_path is None:
+                unresolved.append(e.get("path", ""))
                 continue
-            stem = Path(e.get("path", "")).stem or sol_path.stem
+            stem = _stem_of(e.get("path", "")) or sol_path.stem
             sources.append((sol_path, e["label"], stem))
 
     if SOLIDIFI_MANIFEST.exists() and solidifi_repo is not None:
@@ -176,8 +163,9 @@ def build(limit: int = 0, solidifi_only: bool = False):
         for e in sf_entries:
             sol_path = resolve_sol_path(e, solidifi_repo)
             if sol_path is None:
+                unresolved.append(e.get("path", ""))
                 continue
-            stem = Path(e.get("path", "")).stem or sol_path.stem
+            stem = _stem_of(e.get("path", "")) or sol_path.stem
             sources.append((sol_path, e["label"], f"solidifi_{stem}"))
     elif not SOLIDIFI_MANIFEST.exists():
         print("SolidiFI manifest not found — skipping")
@@ -185,6 +173,9 @@ def build(limit: int = 0, solidifi_only: bool = False):
     if limit > 0:
         sources = sources[:limit]
 
+    print(f"\nUnresolved manifest entries (skipped, not substituted): {len(unresolved)}")
+    for u in unresolved[:20]:
+        print(f"  {u}")
     print(f"\nTotal source contracts to process: {len(sources)}")
     print("Building function-level graphs ...\n")
     sys.stdout.flush()

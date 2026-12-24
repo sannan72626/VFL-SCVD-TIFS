@@ -1,0 +1,161 @@
+{
+ "reference": "/home/sannan/VFL-SCVD-TIFS/iotj_experiments/e9/reference/x86_host_cpu_t1_records.json",
+ "tolerance": 0.0001,
+ "runs": [
+  {
+   "file": "iotj_experiments/e9/results/jetson_gpu_extract/results_e9/jetson_orin_nano_super/cpu_t1.json",
+   "label": "jetson_orin_nano_super_cpu_t1",
+   "device": "cpu",
+   "threads": 1,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 106.69285908807069,
+   "p95_ms": 297.57385038537905,
+   "infer_bound_median_ms": 80.09793446399271,
+   "throughput_fn_per_sec": 8.225079410648567,
+   "model_load_sec": 0.4241554019972682,
+   "peak_rss_mb": 376.2265625,
+   "replay_median_ms": 171.83912894688547,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": null
+  },
+  {
+   "file": "iotj_experiments/e9/results/jetson_gpu_extract/results_e9/jetson_orin_nano_super/cpu_t2.json",
+   "label": "jetson_orin_nano_super_cpu_t2",
+   "device": "cpu",
+   "threads": 2,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 121.78626889362931,
+   "p95_ms": 310.81620287150145,
+   "infer_bound_median_ms": 94.08864553552121,
+   "throughput_fn_per_sec": 7.347089279710784,
+   "model_load_sec": 0.436156241921708,
+   "peak_rss_mb": 374.078125,
+   "replay_median_ms": 183.1501282285899,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": null
+  },
+  {
+   "file": "iotj_experiments/e9/results/jetson_gpu_extract/results_e9/jetson_orin_nano_super/cpu_t4.json",
+   "label": "jetson_orin_nano_super_cpu_t4",
+   "device": "cpu",
+   "threads": 4,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 112.704110564664,
+   "p95_ms": 303.16239739768207,
+   "infer_bound_median_ms": 85.67986346315593,
+   "throughput_fn_per_sec": 7.852541963322691,
+   "model_load_sec": 0.42813201411627233,
+   "peak_rss_mb": 374.05078125,
+   "replay_median_ms": 178.92986489459872,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": null
+  },
+  {
+   "file": "iotj_experiments/e9/results/jetson_gpu_extract/results_e9/jetson_orin_nano_super/cpu_t6.json",
+   "label": "jetson_orin_nano_super_cpu_t6",
+   "device": "cpu",
+   "threads": 6,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 110.8368809800595,
+   "p95_ms": 296.9824530533515,
+   "infer_bound_median_ms": 83.7834004778415,
+   "throughput_fn_per_sec": 7.845761629479731,
+   "model_load_sec": 0.4194781391415745,
+   "peak_rss_mb": 371.828125,
+   "replay_median_ms": 176.31860100664198,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": null
+  },
+  {
+   "file": "iotj_experiments/e9/results/jetson_gpu_extract/results_e9/jetson_orin_nano_super/gpu_t6.json",
+   "label": "jetson_orin_nano_super_gpu_t6",
+   "device": "cuda",
+   "threads": 6,
+   "machine": "aarch64",
+   "torch": "2.8.0",
+   "python": "3.10.12",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 217.29549556039274,
+   "p95_ms": 380.8324422920123,
+   "infer_bound_median_ms": 185.8455070760101,
+   "throughput_fn_per_sec": 4.3249873628278,
+   "model_load_sec": 0.6154181829188019,
+   "peak_rss_mb": 963.7578125,
+   "replay_median_ms": 218.1944448966533,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": null
+  }
+ ]
+}

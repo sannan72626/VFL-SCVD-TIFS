@@ -1,0 +1,825 @@
+{
+ "generated_by": "scripts/build_split_manifests_v3.py",
+ "git_head": "a0b55b8053d0710565cd2a60fa3e26f458836a94",
+ "python": "3.12.3",
+ "torch": "2.7.1+cu118",
+ "args": {
+  "v3": "data/function_graphs_v3",
+  "out": "data/splits/fgat_v3",
+  "split_seed": 20261023,
+  "candidates": 5000,
+  "train": 0.7,
+  "val": 0.15,
+  "clone_jaccard": 0.7
+ },
+ "inputs_sha256": {
+  "functions.json": "cbc9f5f52611e5a9c4fa90006c9f354112f6c335e5f1d7c6e8c06d669e349ff4",
+  "label_ledger.json": "0adf28d0970677e95ac01fb1b70d1cb9b4c6b342911aa19df3d7a65a48beddd0",
+  "build_info.json": "91c24de11216d4a408130ef881b0a8a4a862e8e8ce45c240804bb8a55da8ee01"
+ },
+ "readiness": {
+  "confirmatory_eligible": false,
+  "status": "exploratory_only",
+  "blockers": [
+   "test has 3 distinct reentrancy inputs from 3 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives",
+   "test has 2 distinct arithmetic inputs from 2 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives",
+   "test has 1 distinct timestamp inputs from 1 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives",
+   "negative class is 'no known bug in the benchmark records', not verified secure; SolidiFI base functions recur in all seven variants of each family",
+   "all positives are SolidiFI template injections or SmartBugs-curated annotations; no independent (non-benchmark) evidence source exists in the repository"
+  ]
+ },
+ "population": {
+  "ledger_rows": 19783,
+  "supervised": 12454,
+  "withheld": {
+   "withheld_role": 7086,
+   "requires_compiler_version": 241,
+   "input_label_conflict": 2
+  }
+ },
+ "eligibility": {
+  "without_version_ambiguous": {
+   "no_known_bug": {
+    "rows": 8834,
+    "distinct_isomorphic_inputs": 1092,
+    "distinct_function_texts": 1334,
+    "known_families": 159,
+    "templates": 0,
+    "sources": 452
+   },
+   "reentrancy": {
+    "rows": 1373,
+    "distinct_isomorphic_inputs": 52,
+    "distinct_function_texts": 32,
+    "known_families": 80,
+    "templates": 23,
+    "sources": 79
+   },
+   "arithmetic": {
+    "rows": 1110,
+    "distinct_isomorphic_inputs": 22,
+    "distinct_function_texts": 26,
+    "known_families": 57,
+    "templates": 10,
+    "sources": 57
+   },
+   "timestamp": {
+    "rows": 1137,
+    "distinct_isomorphic_inputs": 17,
+    "distinct_function_texts": 10,
+    "known_families": 55,
+    "templates": 8,
+    "sources": 54
+   }
+  },
+  "with_version_ambiguous_as_arithmetic": {
+   "no_known_bug": {
+    "rows": 8834,
+    "distinct_isomorphic_inputs": 1092,
+    "distinct_function_texts": 1334,
+    "known_families": 159,
+    "templates": 0,
+    "sources": 452
+   },
+   "reentrancy": {
+    "rows": 1373,
+    "distinct_isomorphic_inputs": 52,
+    "distinct_function_texts": 32,
+    "known_families": 80,
+    "templates": 23,
+    "sources": 79
+   },
+   "arithmetic": {
+    "rows": 1351,
+    "distinct_isomorphic_inputs": 26,
+    "distinct_function_texts": 26,
+    "known_families": 65,
+    "templates": 11,
+    "sources": 64
+   },
+   "timestamp": {
+    "rows": 1137,
+    "distinct_isomorphic_inputs": 17,
+    "distinct_function_texts": 10,
+    "known_families": 55,
+    "templates": 8,
+    "sources": 54
+   }
+  },
+  "version_ambiguous_rows": 241,
+  "version_ambiguous_input_conflicts": []
+ },
+ "families": {
+  "clone_jaccard_threshold": 0.7,
+  "known_families": 193,
+  "families": 143
+ },
+ "family_merges": 96,
+ "units": {
+  "reentrancy": {
+   "units": 27,
+   "distinct_inputs": 52,
+   "by_split": {
+    "train": 19,
+    "val": 4,
+    "test": 4
+   }
+  },
+  "arithmetic": {
+   "units": 12,
+   "distinct_inputs": 22,
+   "by_split": {
+    "train": 8,
+    "val": 2,
+    "test": 2
+   }
+  },
+  "timestamp": {
+   "units": 8,
+   "distinct_inputs": 17,
+   "by_split": {
+    "train": 6,
+    "val": 1,
+    "test": 1
+   }
+  }
+ },
+ "split_search": {
+  "candidate": 3687,
+  "cost": 0.734762,
+  "candidates": 5000,
+  "seed": 20261023,
+  "targets": {
+   "train": 0.7,
+   "val": 0.15,
+   "test": 0.15
+  }
+ },
+ "assigned_families": {
+  "train": 88,
+  "val": 13,
+  "test": 26
+ },
+ "before_eval_dedup": {
+  "train": {
+   "no_known_bug": {
+    "rows": 6243,
+    "distinct_isomorphic_inputs": 760,
+    "families": 79,
+    "units": 0,
+    "truncated": 0
+   },
+   "reentrancy": {
+    "rows": 588,
+    "distinct_isomorphic_inputs": 32,
+    "families": 36,
+    "units": 15,
+    "truncated": 0
+   },
+   "arithmetic": {
+    "rows": 208,
+    "distinct_isomorphic_inputs": 12,
+    "families": 33,
+    "units": 8,
+    "truncated": 0
+   },
+   "timestamp": {
+    "rows": 337,
+    "distinct_isomorphic_inputs": 8,
+    "families": 29,
+    "units": 4,
+    "truncated": 0
+   }
+  },
+  "val": {
+   "no_known_bug": {
+    "rows": 1304,
+    "distinct_isomorphic_inputs": 185,
+    "families": 12,
+    "units": 0,
+    "truncated": 0
+   },
+   "reentrancy": {
+    "rows": 45,
+    "distinct_isomorphic_inputs": 2,
+    "families": 6,
+    "units": 2,
+    "truncated": 0
+   },
+   "arithmetic": {
+    "rows": 49,
+    "distinct_isomorphic_inputs": 1,
+    "families": 6,
+    "units": 1,
+    "truncated": 0
+   },
+   "timestamp": {
+    "rows": 64,
+    "distinct_isomorphic_inputs": 1,
+    "families": 6,
+    "units": 1,
+    "truncated": 0
+   }
+  },
+  "test": {
+   "no_known_bug": {
+    "rows": 1287,
+    "distinct_isomorphic_inputs": 255,
+    "families": 20,
+    "units": 0,
+    "truncated": 0
+   },
+   "reentrancy": {
+    "rows": 36,
+    "distinct_isomorphic_inputs": 7,
+    "families": 7,
+    "units": 3,
+    "truncated": 0
+   },
+   "arithmetic": {
+    "rows": 52,
+    "distinct_isomorphic_inputs": 4,
+    "families": 4,
+    "units": 2,
+    "truncated": 0
+   },
+   "timestamp": {
+    "rows": 41,
+    "distinct_isomorphic_inputs": 3,
+    "families": 6,
+    "units": 1,
+    "truncated": 0
+   }
+  }
+ },
+ "splits": {
+  "train": {
+   "no_known_bug": {
+    "rows": 6243,
+    "distinct_isomorphic_inputs": 760,
+    "families": 79,
+    "units": 0,
+    "truncated": 0
+   },
+   "reentrancy": {
+    "rows": 588,
+    "distinct_isomorphic_inputs": 32,
+    "families": 36,
+    "units": 15,
+    "truncated": 0
+   },
+   "arithmetic": {
+    "rows": 208,
+    "distinct_isomorphic_inputs": 12,
+    "families": 33,
+    "units": 8,
+    "truncated": 0
+   },
+   "timestamp": {
+    "rows": 337,
+    "distinct_isomorphic_inputs": 8,
+    "families": 29,
+    "units": 4,
+    "truncated": 0
+   },
+   "manifest_sha256": "a2163f871002cd089dd1ec821c9c10a7e4bb983a80b65337b6e29fd7e8a2269d"
+  },
+  "val": {
+   "no_known_bug": {
+    "rows": 135,
+    "distinct_isomorphic_inputs": 135,
+    "families": 12,
+    "units": 0,
+    "truncated": 0
+   },
+   "reentrancy": {
+    "rows": 2,
+    "distinct_isomorphic_inputs": 2,
+    "families": 1,
+    "units": 2,
+    "truncated": 0
+   },
+   "arithmetic": {
+    "rows": 1,
+    "distinct_isomorphic_inputs": 1,
+    "families": 1,
+    "units": 1,
+    "truncated": 0
+   },
+   "timestamp": {
+    "rows": 1,
+    "distinct_isomorphic_inputs": 1,
+    "families": 1,
+    "units": 1,
+    "truncated": 0
+   },
+   "manifest_sha256": "43ea59946ee4206ac6a445aadb915169551ee4d8b207b0aaaa8a1dc16a83337a"
+  },
+  "test": {
+   "no_known_bug": {
+    "rows": 195,
+    "distinct_isomorphic_inputs": 195,
+    "families": 16,
+    "units": 0,
+    "truncated": 0
+   },
+   "reentrancy": {
+    "rows": 3,
+    "distinct_isomorphic_inputs": 3,
+    "families": 2,
+    "units": 3,
+    "truncated": 0
+   },
+   "arithmetic": {
+    "rows": 2,
+    "distinct_isomorphic_inputs": 2,
+    "families": 1,
+    "units": 2,
+    "truncated": 0
+   },
+   "timestamp": {
+    "rows": 1,
+    "distinct_isomorphic_inputs": 1,
+    "families": 1,
+    "units": 1,
+    "truncated": 0
+   },
+   "manifest_sha256": "891e5ee055f4d90e2600da77f3192498a87c276a4290b75aee15c4da4c90593e"
+  }
+ },
+ "exclusions": {
+  "None:ledger_withheld:input_label_conflict:{1: 1, 0: 1}": {
+   "withheld": 2
+  },
+  "None:ledger_withheld:requires_compiler_version": {
+   "withheld": 241
+  },
+  "None:ledger_withheld:withheld_role:context_uncertain": {
+   "withheld": 3
+  },
+  "None:ledger_withheld:withheld_role:out_of_task": {
+   "withheld": 6740
+  },
+  "None:ledger_withheld:withheld_role:span_member": {
+   "withheld": 304
+  },
+  "None:ledger_withheld:withheld_role:supporting_member": {
+   "withheld": 5
+  },
+  "None:ledger_withheld:withheld_role:unresolved": {
+   "withheld": 34
+  },
+  "test:duplicate_function_text_within_split": {
+   "arithmetic": 14,
+   "reentrancy": 22,
+   "timestamp": 25
+  },
+  "test:duplicate_isomorphic_input_within_split": {
+   "no_known_bug": 608,
+   "arithmetic": 36,
+   "reentrancy": 11,
+   "timestamp": 15
+  },
+  "test:function_text_in_train": {
+   "no_known_bug": 21
+  },
+  "test:isomorphic_input_in_train": {
+   "no_known_bug": 451
+  },
+  "test:isomorphic_input_in_val": {
+   "no_known_bug": 12
+  },
+  "test:unit_assigned_to_train": {
+   "arithmetic": 31,
+   "reentrancy": 120,
+   "timestamp": 67
+  },
+  "test:unit_assigned_to_val": {
+   "arithmetic": 18,
+   "reentrancy": 37,
+   "timestamp": 51
+  },
+  "train:unit_assigned_to_test": {
+   "arithmetic": 407,
+   "reentrancy": 177,
+   "timestamp": 196
+  },
+  "train:unit_assigned_to_val": {
+   "arithmetic": 165,
+   "reentrancy": 178,
+   "timestamp": 247
+  },
+  "val:duplicate_isomorphic_input_within_split": {
+   "no_known_bug": 596,
+   "arithmetic": 48,
+   "reentrancy": 43,
+   "timestamp": 63
+  },
+  "val:isomorphic_input_in_train": {
+   "no_known_bug": 573
+  },
+  "val:unit_assigned_to_test": {
+   "arithmetic": 123,
+   "reentrancy": 45,
+   "timestamp": 50
+  },
+  "val:unit_assigned_to_train": {
+   "arithmetic": 57,
+   "reentrancy": 147,
+   "timestamp": 84
+  }
+ },
+ "overlap_checks": {
+  "train|val": {
+   "family_id": 0,
+   "family": 0,
+   "source_sha256": 0,
+   "unit": 0,
+   "template": 0,
+   "exact_input_sha256": 0,
+   "model_input_sha256": 0,
+   "isomorphic_input": 0,
+   "typed_wl_sha256": 0,
+   "function_text": 0,
+   "function_text_sha256": 0
+  },
+  "train|test": {
+   "family_id": 0,
+   "family": 0,
+   "source_sha256": 0,
+   "unit": 0,
+   "template": 0,
+   "exact_input_sha256": 0,
+   "model_input_sha256": 0,
+   "isomorphic_input": 0,
+   "typed_wl_sha256": 0,
+   "function_text": 0,
+   "function_text_sha256": 0
+  },
+  "val|test": {
+   "family_id": 0,
+   "family": 0,
+   "source_sha256": 0,
+   "unit": 0,
+   "template": 0,
+   "exact_input_sha256": 0,
+   "model_input_sha256": 0,
+   "isomorphic_input": 0,
+   "typed_wl_sha256": 0,
+   "function_text": 0,
+   "function_text_sha256": 0
+  }
+ },
+ "overlap_notes": [
+  "family, family_id, source_sha256, unit, template, exact/model/isomorphic input and function_text overlaps are enforced to 0.",
+  "typed_wl_sha256 equality coincides with VF2 isomorphism on this corpus; near-duplicates below isomorphism are in near_duplicates.json (not enforced)."
+ ],
+ "near_duplicates": {
+  "val": {
+   "no_known_bug": {
+    "inputs": 135,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 6,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.0414,
+     0.2697,
+     0.5581,
+     0.7596
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.0414,
+     0.2697,
+     0.5581,
+     0.7596
+    ]
+   },
+   "reentrancy": {
+    "inputs": 2,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 1,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.309,
+     0.3896,
+     0.4541,
+     0.4703
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.2647,
+     0.2868,
+     0.3046,
+     0.309
+    ]
+   },
+   "arithmetic": {
+    "inputs": 1,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 1,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.3623,
+     0.3623,
+     0.3623,
+     0.3623
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.1891,
+     0.1891,
+     0.1891,
+     0.1891
+    ]
+   },
+   "timestamp": {
+    "inputs": 1,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 0,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "test": {
+   "no_known_bug": {
+    "inputs": 195,
+    "nearest_train_ge_0.8": 1,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 1,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 2,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.0774,
+     0.2581,
+     0.5484,
+     0.8764
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.0774,
+     0.2581,
+     0.5484,
+     0.8764
+    ]
+   },
+   "reentrancy": {
+    "inputs": 3,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 2,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.318,
+     0.3978,
+     0.4367,
+     0.4464
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.2749,
+     0.3617,
+     0.4295,
+     0.4464
+    ]
+   },
+   "arithmetic": {
+    "inputs": 2,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 1,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.2558,
+     0.2708,
+     0.2827,
+     0.2857
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.2558,
+     0.2687,
+     0.279,
+     0.2816
+    ]
+   },
+   "timestamp": {
+    "inputs": 1,
+    "nearest_train_ge_0.8": 0,
+    "nearest_train_ge_0.9": 0,
+    "nearest_same_class_ge_0.8": 0,
+    "nearest_same_class_ge_0.9": 0,
+    "nearest_is_other_class": 1,
+    "nearest_train_quantiles_min_med_p90_max": [
+     0.1579,
+     0.1579,
+     0.1579,
+     0.1579
+    ],
+    "nearest_same_class_quantiles_min_med_p90_max": [
+     0.1439,
+     0.1439,
+     0.1439,
+     0.1439
+    ]
+   }
+  }
+ },
+ "sensitivity_with_version_ambiguous": {
+  "note": "same policy and seed with the requires_compiler_version sinks labelled arithmetic as if compiled pre-0.8; no manifest written",
+  "units": {
+   "reentrancy": {
+    "units": 27,
+    "distinct_inputs": 52,
+    "by_split": {
+     "train": 19,
+     "val": 4,
+     "test": 4
+    }
+   },
+   "arithmetic": {
+    "units": 11,
+    "distinct_inputs": 26,
+    "by_split": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   "timestamp": {
+    "units": 8,
+    "distinct_inputs": 17,
+    "by_split": {
+     "train": 6,
+     "val": 1,
+     "test": 1
+    }
+   }
+  },
+  "search": {
+   "candidate": 2542,
+   "cost": 0.790933,
+   "candidates": 5000,
+   "seed": 20261023
+  },
+  "splits": {
+   "train": {
+    "no_known_bug": {
+     "rows": 5978,
+     "distinct_isomorphic_inputs": 846,
+     "families": 83,
+     "units": 0,
+     "truncated": 0
+    },
+    "reentrancy": {
+     "rows": 657,
+     "distinct_isomorphic_inputs": 34,
+     "families": 36,
+     "units": 17,
+     "truncated": 0
+    },
+    "arithmetic": {
+     "rows": 423,
+     "distinct_isomorphic_inputs": 16,
+     "families": 34,
+     "units": 5,
+     "truncated": 0
+    },
+    "timestamp": {
+     "rows": 318,
+     "distinct_isomorphic_inputs": 9,
+     "families": 31,
+     "units": 5,
+     "truncated": 0
+    }
+   },
+   "val": {
+    "no_known_bug": {
+     "rows": 113,
+     "distinct_isomorphic_inputs": 113,
+     "families": 12,
+     "units": 0,
+     "truncated": 0
+    },
+    "reentrancy": {
+     "rows": 2,
+     "distinct_isomorphic_inputs": 2,
+     "families": 1,
+     "units": 2,
+     "truncated": 0
+    },
+    "arithmetic": {
+     "rows": 1,
+     "distinct_isomorphic_inputs": 1,
+     "families": 1,
+     "units": 1,
+     "truncated": 0
+    },
+    "timestamp": {
+     "rows": 1,
+     "distinct_isomorphic_inputs": 1,
+     "families": 1,
+     "units": 1,
+     "truncated": 0
+    }
+   },
+   "test": {
+    "no_known_bug": {
+     "rows": 107,
+     "distinct_isomorphic_inputs": 107,
+     "families": 15,
+     "units": 0,
+     "truncated": 0
+    },
+    "reentrancy": {
+     "rows": 3,
+     "distinct_isomorphic_inputs": 3,
+     "families": 2,
+     "units": 2,
+     "truncated": 0
+    },
+    "arithmetic": {
+     "rows": 2,
+     "distinct_isomorphic_inputs": 2,
+     "families": 2,
+     "units": 1,
+     "truncated": 0
+    },
+    "timestamp": {
+     "rows": 1,
+     "distinct_isomorphic_inputs": 1,
+     "families": 1,
+     "units": 1,
+     "truncated": 0
+    }
+   }
+  },
+  "overlap_checks": {
+   "train|val": {
+    "family_id": 0,
+    "family": 0,
+    "source_sha256": 0,
+    "unit": 0,
+    "template": 0,
+    "exact_input_sha256": 0,
+    "model_input_sha256": 0,
+    "isomorphic_input": 0,
+    "typed_wl_sha256": 0,
+    "function_text": 0,
+    "function_text_sha256": 0
+   },
+   "train|test": {
+    "family_id": 0,
+    "family": 0,
+    "source_sha256": 0,
+    "unit": 0,
+    "template": 0,
+    "exact_input_sha256": 0,
+    "model_input_sha256": 0,
+    "isomorphic_input": 0,
+    "typed_wl_sha256": 0,
+    "function_text": 0,
+    "function_text_sha256": 0
+   },
+   "val|test": {
+    "family_id": 0,
+    "family": 0,
+    "source_sha256": 0,
+    "unit": 0,
+    "template": 0,
+    "exact_input_sha256": 0,
+    "model_input_sha256": 0,
+    "isomorphic_input": 0,
+    "typed_wl_sha256": 0,
+    "function_text": 0,
+    "function_text_sha256": 0
+   }
+  },
+  "blockers": [
+   "test has 3 distinct reentrancy inputs from 2 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives",
+   "test has 2 distinct arithmetic inputs from 1 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives",
+   "test has 1 distinct timestamp inputs from 1 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives"
+  ]
+ },
+ "required_additional_data": {
+  "ci_half_width": 0.1,
+  "test_fraction": 0.15,
+  "independent_test_positives_per_class": 97,
+  "independent_positives_per_class_total": 647
+ }
+}

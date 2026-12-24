@@ -1,0 +1,26 @@
+{
+ "session": "9b0accfdf979e91b896e6ef184499f1d",
+ "coordinator_pid": 419343,
+ "validators": {
+  "validator_00": {
+   "pid": 419370,
+   "port": 43043,
+   "public_key": "58fde5633d6e3d9efbf891afc2c2168f87ae1d26917171a1ec530283f67c3def"
+  },
+  "validator_01": {
+   "pid": 419394,
+   "port": 38819,
+   "public_key": "86364500ec4e7e79261d0796ac71cdf8088c427772b4d87f52dc4d959decd977"
+  },
+  "validator_02": {
+   "pid": 419420,
+   "port": 34155,
+   "public_key": "b6bedc2fb568418587ea26c5593ea4bd22a35277b1b6493871a7e83cf035a828"
+  },
+  "validator_03": {
+   "pid": 419440,
+   "port": 42229,
+   "public_key": "531aab1cdfd5deb22822e76b31e7c9bee6825fd788e120e8d5e95d460bfaf9d3"
+  }
+ }
+}

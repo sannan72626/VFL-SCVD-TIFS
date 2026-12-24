@@ -1,0 +1,70 @@
+# IoT-J E11 (exploratory): fedavg, attack none, fold 1, seed 20261124, 6 clients
+seed: 20261124
+experiment_name: iotj_e11_f1_fedavg_none
+output_root: iotj_experiments/runs/e11
+dataset:
+  loader: function_graph_manifest_v3
+  split_dir: iotj_experiments/splits/cv5_fold1
+  num_classes: 4
+  class_names:
+  - clean
+  - reentrancy
+  - arithmetic
+  - timestamp
+  class_weights:
+  - 0.32778895249883955
+  - 2.751298701298701
+  - 3.7101576182136604
+  - 3.1619402985074627
+  selection_split: null
+  evaluate_test: false
+  population: full_training_v1
+  ownership: source_family
+  allocation_clients: 6
+  allocation_seed: 20261126
+  assignment_sha256: 9836c953ebbc244d0548919f7682dc6d1b8c4ad2a2156ac86e33bd21b0392c6a
+  training_view: all_clients
+model:
+  architecture: function_gat_v3
+  representation: fgat-v3.0
+  node_feature_dim: 281
+  num_relations: 16
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 4
+  dropout: 0.2
+  norm: groupnorm
+  norm_groups: 8
+clients:
+  num_clients: 6
+  participation_rate: 1.0
+  data_split: source_family
+federated:
+  rounds: 5
+  local_epochs: 1
+  batch_size: 16
+  learning_rate: 0.001
+  max_steps_per_round: 530
+  fedprox_mu: 0.0
+  init_checkpoint: null
+  allow_unverified_init_checkpoint: false
+privacy:
+  dp_enabled: false
+  secagg_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.0
+aggregation:
+  rule: fedavg
+  f: 1
+attack:
+  client_attack_enabled: false
+  malicious_ratio: 0.0
+  attack_type: sign_flip
+  aggregator_dishonest: false
+  dishonest_evidence: false
+blockchain:
+  num_validators: 4
+  quorum: 3
+  backend: mock
+  ledger_filename: chain_ledger.json
+  private_key: ''

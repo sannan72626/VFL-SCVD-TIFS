@@ -1,0 +1,205 @@
+{
+ "protocol": "iotj_experiments/PROTOCOL_E8.md sections 3, 5, 6",
+ "chain_id": 900520900520,
+ "rpc": "https://purechainnode.com:8547",
+ "contract_source_sha256": "f93bf37d98356d4b0e6a2ff549953b0fbe5366bff5468c80428d56e92fadab27",
+ "owner": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+ "coordinator_pid": 434960,
+ "threads": 2,
+ "validator_processes": [
+  {
+   "validator_id": "validator_00",
+   "pid": 434989
+  },
+  {
+   "validator_id": "validator_01",
+   "pid": 435001
+  },
+  {
+   "validator_id": "validator_02",
+   "pid": 435011
+  },
+  {
+   "validator_id": "validator_03",
+   "pid": 435020
+  }
+ ],
+ "config": "iotj_experiments/configs/live/s20261201_fedavg_live.yaml",
+ "config_sha256": "ba6fa01b2acda082e11edd4a4be6692a8b55d040057adee182b693ea3dc768db",
+ "contract": "0xff984d3A3eA9940d3Cd3316cbE3fe92317E00109",
+ "deploy_tx": "a56a5f134beda47a1d91e5372995891b62e951122dd8358adbda058be73bf76f",
+ "deploy_block": 2006976,
+ "roles": {
+  "owner": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+  "aggregator": "0x0652A973c625696640F61E2B186662E27d475673",
+  "gateway": "0x2Be480bb3288793542FE5AC42B1312Ce13A1dd32",
+  "clients": [
+   "0xbb3D5FA4E271D06b389aADe515733C5d950c726f",
+   "0x6d0895E5479c59BB04aE624D7b882454FbF23513",
+   "0xE1D2DbF48F9Fa0A5e4D3F023f1E29e7091d72181"
+  ],
+  "client_ids": {
+   "0xbb3D5FA4E271D06b389aADe515733C5d950c726f": "client_00",
+   "0x6d0895E5479c59BB04aE624D7b882454FbF23513": "client_01",
+   "0xE1D2DbF48F9Fa0A5e4D3F023f1E29e7091d72181": "client_02"
+  },
+  "validators": [
+   "0x55f40AB87f6A722D08dF093DDE68827a6bf0c08f",
+   "0xDcdB88A8a4Cc9ef8b1b035555B7732060E8BEB0E",
+   "0x15d013cD493c22ea98B1FFbf53aBf1Bb172E3b14",
+   "0xB534a80FFb2Bb412231eC146504E44713238C6E3"
+  ],
+  "quorum": 3,
+  "sealed": true
+ },
+ "transactions": [
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "deploy",
+   "tx_hash": "a56a5f134beda47a1d91e5372995891b62e951122dd8358adbda058be73bf76f",
+   "status": 1,
+   "gas_used": 2542096,
+   "gas_limit": 3224298,
+   "gas_estimated": true,
+   "block": 2006976,
+   "latency_sec": 1.9293266699969536,
+   "effective_gas_price": 0,
+   "contract_address": "0xff984d3A3eA9940d3Cd3316cbE3fe92317E00109"
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "b64d86a07efe977d4cd08c743df6808f68aacb3e265fd7316f9600eabaa40258",
+   "status": 1,
+   "gas_used": 91940,
+   "gas_limit": 136110,
+   "gas_estimated": true,
+   "block": 2006978,
+   "latency_sec": 1.2687790319905616,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "b455b99a138bc80f23c7c369b6c8ef618c8d58097a90fbb061c76600e2e7355f",
+   "status": 1,
+   "gas_used": 74840,
+   "gas_limit": 114650,
+   "gas_estimated": true,
+   "block": 2006980,
+   "latency_sec": 1.9435839939978905,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "8fa591484ed9a4bf8f9417aebc1c3765c63169eb800858e3e48a4288f049b8c6",
+   "status": 1,
+   "gas_used": 74840,
+   "gas_limit": 114650,
+   "gas_estimated": true,
+   "block": 2006982,
+   "latency_sec": 1.8254425250052009,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "ede8f8091179e606fa74d1860d739e477ce29609b167cea92d53a3c8a874616f",
+   "status": 1,
+   "gas_used": 90666,
+   "gas_limit": 134511,
+   "gas_estimated": true,
+   "block": 2006983,
+   "latency_sec": 0.9298479549906915,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "d2c41fffcb008c2d609334b99a0d75dc23529c6c7f61f8d440a23a919fc02859",
+   "status": 1,
+   "gas_used": 73566,
+   "gas_limit": 113051,
+   "gas_estimated": true,
+   "block": 2006985,
+   "latency_sec": 2.052327379002236,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "dba7bc2e87870174c12bda93b25092754f10f55d8f5b229a3150e06d36525911",
+   "status": 1,
+   "gas_used": 73566,
+   "gas_limit": 113051,
+   "gas_estimated": true,
+   "block": 2006987,
+   "latency_sec": 1.9419565290008904,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "c07ed2500751feff9a8ab01cb342050da644b6b098e93816b01206fd949bbe95",
+   "status": 1,
+   "gas_used": 73566,
+   "gas_limit": 113051,
+   "gas_estimated": true,
+   "block": 2006989,
+   "latency_sec": 1.8447516540036304,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "set_aggregator",
+   "tx_hash": "16904830b7ee8866b469cb94c56ade9a5fd38b498564e02839839e9acc4e9551",
+   "status": 1,
+   "gas_used": 44190,
+   "gas_limit": 75710,
+   "gas_estimated": true,
+   "block": 2006991,
+   "latency_sec": 1.9333654320071219,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "set_gateway",
+   "tx_hash": "97d59bc76089c821a9ae127adcdda693744b89c640208a06ba590ad7b835bab4",
+   "status": 1,
+   "gas_used": 46181,
+   "gas_limit": 78203,
+   "gas_estimated": true,
+   "block": 2006993,
+   "latency_sec": 1.9513773450016743,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "seal",
+   "tx_hash": "8c8bfbe1b8f09adfa41e6e130cb623f475945073703d7daaa4d8aa37ca2840c6",
+   "status": 1,
+   "gas_used": 35118,
+   "gas_limit": 64347,
+   "gas_estimated": true,
+   "block": 2006995,
+   "latency_sec": 1.9403813109965995,
+   "effective_gas_price": 0
+  }
+ ],
+ "expected_initial_state": {
+  "state_digest": "9fae3eac032f7183e395fef3ac5a4d15fd61663a4b080e5ac21e16d011beecde",
+  "raw_state_sha256": "3f9dbf898fb1783643094b13d68811a909ba446ce95b56c7269aa44a9b2fdf8b"
+ }
+}

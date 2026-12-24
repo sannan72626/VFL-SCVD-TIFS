@@ -1,0 +1,26 @@
+{
+ "validator_00": {
+  "host": "192.168.64.149",
+  "port": 47110,
+  "public_key": "05fd2c6aedeba9a73b6113361c7238a07d461654f4a61f68abc31d94168982aa",
+  "label": "pi5"
+ },
+ "validator_01": {
+  "host": "192.168.64.141",
+  "port": 47110,
+  "public_key": "e0589e08fbd4038df30157afeeb1e869da30934a0721ce6762fb314d71c3092e",
+  "label": "jetson"
+ },
+ "validator_02": {
+  "host": "192.168.68.131",
+  "port": 47110,
+  "public_key": "d342be0a77d66f116e434d5fdf184426304064fc9891f44a273142932eeed176",
+  "label": "server"
+ },
+ "validator_03": {
+  "host": "127.0.0.1",
+  "port": 47113,
+  "public_key": "91116cc2b049c15cd53b0f58922ee1544fe7e8e424fab1dbb9969c05077585a3",
+  "label": "desktop"
+ }
+}

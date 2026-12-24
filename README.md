@@ -1,209 +1,177 @@
-# VFL-SCVD: Verifiable Federated Learning for Smart Contract Vulnerability Detection
+# VFL-SCVD: Federated Graph Learning with Aggregation Verification and Forensic Provenance for Smart Contract Vulnerability Assessment
 
-**IEEE Transactions on Information Forensics and Security (T-IFS) — submission artifact**
+Code, configurations, split manifests, pre-registered protocols and result records for the
+manuscript of the same title, submitted to the **IEEE Internet of Things Journal (IoT-J)**.
 
-This repository contains the complete implementation, experiment configurations, and paper source for *VFL-SCVD*, a system that combines:
+VFL-SCVD lets organizations that operate IoT smart contracts (device registries,
+access-control policies, energy trading) train a vulnerability detector jointly without
+pooling source code, while keeping every result auditable:
 
-- **FunctionGAT**: a 4-layer JK-Net GAT operating on function-level Solidity AST graphs with 41-dimensional node features (AST structure + Slither security heuristics), achieving **95.97% centralised** and **95.86% federated** accuracy on SolidiFI (4-class)
-- **Per-batch DP-SGD** with Poisson subsampling amplification: ε = 2.27 (δ = 10⁻⁵) at σ = 2.0, while accuracy *rises* to **96.50 ± 0.33%** (3-seed confirmed)
-- **FLTrust** Byzantine-robust aggregation: fully recovers to 96.11% under 40% sign-flip attackers
-- **PureChain** on-chain verifiability: every round's model hash and validator verdicts committed to a permissioned PoA ledger
+- **Replay-verified aggregation.** Separately keyed validators recompute each federated
+  aggregate from the committed client updates. A candidate model is installed only after a
+  validator quorum approves it.
+- **On-chain roles, quorum and finding lifecycle.** The `FLAuditRegistry` contract on
+  PureChain, a permissioned proof-of-authority network, enforces them.
+- **Forensic provenance.** Every finding is bound to its source function and to the
+  accepted model that produced it.
 
----
+The detector is FunctionGATv3, a relation-typed graph attention network over function-level
+Solidity AST graphs.
 
-## Results at a glance
+## Main results (from the manuscript)
 
-| Condition | Acc (%) | F1 | ε |
-|---|---|---|---|
-| Centralised FunctionGAT (epoch 11) | 95.97 | — | — |
-| FL IID, 5 clients (3-seed) | 95.86 ± 0.39 | 0.9251 | ∞ |
-| FL Non-IID α=0.5 (3-seed) | 95.86 ± 0.78 | 0.9275 | ∞ |
-| DP-SGD σ=1.0 (3-seed) | **96.68 ± 0.31** | 0.9427 | 6.60 |
-| DP-SGD σ=2.0 (3-seed) | **96.50 ± 0.33** | 0.9392 | 2.27 |
-| FLTrust + 40% sign-flip | 96.11 | 0.9238 | ∞ |
-| FedAvg + 40% sign-flip | 44.65 | 0.154 | ∞ |
-
-Full results with per-class breakdowns are in [`outputs/paper_results_snapshot.json`](outputs/paper_results_snapshot.json).
-
----
+| Question | Result |
+|---|---|
+| Federated vs. centralized, grouped 5-fold CV (19,783 function graphs, 61 vulnerable test functions, 3 seeds) | 3-client FedAvg macro-F1 **0.725** vs. centralized **0.720**; FedAvg beat each client trained alone |
+| Baselines on the same folds | GCN/GIN/GraphSAGE and anonymized CodeBERT performed similarly. Raw-source CodeBERT reached 0.948 through identifier leakage. Slither and zero-shot LLMs flagged 13–64% of clean functions, vs. 1–2% for FunctionGATv3 |
+| Independent validators | Validators on one host and on four machines of two architectures returned identical verdicts. They rejected tampered, forged and replayed inputs, in a median 234 ms per round on one host and 0.63–1.08 s across machines |
+| Live PureChain test network | Five training rounds were finalized with the offline digests. 16/16 adversarial scenarios behaved as specified. A keyless auditor detected substituted artifacts |
+| Poisoning client | Replay accepted every poisoned FedAvg round, since replay verifies integrity and attribution, not robustness. Multi-Krum, recomputed by the validators, excluded the attacker in 72 of 75 rounds |
+| Gateway-class hardware | About 40 ms per function under 1 CPU / 1 GB limits, 88 ms on a Raspberry Pi 5, and 107 ms (≈1 J) on a Jetson Orin Nano |
+| Contracts from 22 IoT repositories (580 functions) | **Negative result:** the model labelled clean all 20 functions that Slither flagged, so IoT-specific training data are needed |
 
 ## Repository layout
 
 ```
-VFL-SCVD-TIFS/
-├── src/                          # core implementation
-│   ├── fl_loop.py                # experiment entry point
-│   ├── gat_model.py              # FunctionGAT (4-layer JK-Net GAT, 41-dim features)
-│   ├── ast_parser.py             # Solidity → function-level AST graphs + Slither features
-│   ├── client.py                 # local training + DP-SGD
-│   ├── aggregator.py             # FedAvg / FLTrust aggregation
-│   ├── validator.py              # hash-commitment validator committee
-│   ├── purechain_adapter.py      # PureChain web3 adapter
-│   ├── dp.py                     # DP-SGD with autodp SubsampleGaussianMechanism
-│   ├── attacks.py                # sign-flip and noise attacks
-│   └── ...
-├── configs/                      # YAML experiment configs (one per paper result)
-│   ├── config_fn_gat_dpsgd_s10.yaml      # DP-SGD σ=1.0, seed 42
-│   ├── config_fn_gat_dpsgd_s20.yaml      # DP-SGD σ=2.0, seed 42
-│   ├── config_fn_gat_fltrust_signflip40.yaml
-│   ├── config_fn_gat_10clients.yaml
-│   └── ...
-├── contracts/                    # Solidity smart contracts + ABIs
-│   ├── UpdateRegistry.sol
-│   ├── ModelRegistry.sol
-│   ├── VerificationLog.sol
-│   └── abi/
-├── data/                         # dataset build scripts
-│   ├── build_function_dataset.py # builds function-level graph tensors from SolidiFI
-│   ├── build_solidifi_dataset.py
-│   ├── annotate_slither.py       # runs Slither to extract security features
-│   └── function_manifest_slither.json
-├── scripts/                      # experiment run scripts
-│   ├── run_dpsgd_experiments.sh
-│   ├── run_dpsgd_3seed.sh
-│   ├── run_final_experiments.sh
-│   └── ...
-├── paper/
-│   ├── main.tex                  # IEEE T-IFS manuscript
-│   ├── references.bib
-│   ├── figures/
-│   └── main.pdf                  # compiled preprint
-├── tests/
-├── outputs/
-│   └── paper_results_snapshot.json   # all experimental results (82 keys)
-├── requirements.txt
-└── .env.example                  # environment variable template
+src/                       core implementation (unchanged by the IoT-J experiments)
+  graph_v3.py              Solidity -> function-level relation-typed AST graphs (tree-sitter)
+  gat_model_v3.py          FunctionGATv3
+  fgat_v3_federated.py     federated training of FunctionGATv3
+  fl_loop.py               experiment entry point (FedAvg, Multi-Krum, FLTrust, DP-SGD)
+  validator.py             replay validator
+  lifecycle.py             finding lifecycle and provenance binding
+  model_binding.py, provenance.py, splits.py, modes.py, ...
+scripts/iotj_*.py          IoT-J experiments: fold building, configs, training, evaluation,
+                           statistics, validators, edge benchmark, live chain, E11, E12
+scripts/build_function_graphs_v3.py, scripts/build_split_manifests_v3.py
+                           dataset and split builders
+tests/                     pytest suite
+data/function_graphs_v3/   function index, label ledger, sources, build info
+                           (graph tensors are rebuilt, see below)
+data/splits/fgat_v3/       frozen train/val/test split manifests
+iotj_experiments/
+  PROTOCOL.md (+ .sha256)  pre-registered protocol for E1-E7
+  PROTOCOL_E8.md           live end-to-end PureChain deployment
+  e9/ e10/ e11/ e12/       protocols (+ sha256), device setup scripts, E12 corpus manifest
+  DEVIATIONS.md            every deviation from the protocols, with reasons
+  configs/                 every run configuration
+  splits/                  grouped 5-fold CV manifests
+  purechain/contracts/     FLAuditRegistry.sol and the deployed test-network addresses
+  results/                 predictions, statistics, validator and device records, E12 records
+  logs/                    batch, evaluation and analysis logs
+exploratory_protocol_v1/configs, EXPLORATORY_PROTOCOL_V1.md
+                           frozen base configurations from which the IoT-J configs derive
 ```
 
----
+Each protocol was written and its sha256 recorded before the runs it governs.
+`iotj_experiments/DEVIATIONS.md` lists every departure from a protocol.
+
+## Experiments
+
+| ID | Topic | Protocol | Main scripts |
+|---|---|---|---|
+| E1–E4 | grouped CV, seeds, ablations, baselines (GNNs, CodeBERT, LLM, Slither) | `PROTOCOL.md` | `iotj_build_cv_folds.py`, `iotj_write_configs.py`, `iotj_run_fl.py`, `iotj_batch.py`, `iotj_train_central.py`, `iotj_codebert.py`, `iotj_llm.py`, `iotj_slither.py`, `iotj_evaluate.py`, `iotj_stats.py` |
+| E5 | separately keyed validator processes | `PROTOCOL.md` | `iotj_validators.py` |
+| E6 | gateway-class container | `PROTOCOL.md` | `iotj_edge_bench.py`, `e6/run_docker.sh` |
+| E7 | PureChain cost | `PROTOCOL.md` | `iotj_purechain_bench.py` |
+| E8 | live end-to-end deployment | `PROTOCOL_E8.md` | `iotj_live_chain.py`, `iotj_live_fl.py`, `iotj_live_e8b.py`, `iotj_live_e8e.py` |
+| E9 | Raspberry Pi 5, Jetson Orin Nano | `e9/PROTOCOL_E9*.md` | `iotj_e9_make_bundle.py`, `iotj_e9_compare.py`, `e9/device/` |
+| E10 | validators on separate machines | `e10/PROTOCOL_E10.md` | `iotj_validators_net.py`, `iotj_e10_analyze.py` |
+| E11 | poisoning clients and Multi-Krum | `e11/PROTOCOL_E11.md` | `iotj_e11_write_configs.py`, `iotj_e11_batch.py`, `iotj_e11_analyze.py` |
+| E12 | contracts from IoT applications | `e12/PROTOCOL_E12.md` | `iotj_e12_run.py` |
 
 ## Setup
 
-### 1. Install dependencies
+Python 3.12, Linux. The results were produced with the versions pinned in `requirements.txt`.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-Requires Python 3.10–3.12, CUDA-capable GPU recommended (experiments run in ~45s/round on an RTX-class GPU).
-
-### 2. Set environment variables
-
-```bash
-cp .env.example .env
-# Edit .env and fill in your PureChain private key
-```
-
-The private key is read exclusively from the `PURECHAIN_PRIVATE_KEY` environment variable — it is never stored in YAML configs.
-
-### 3. Build the dataset
-
-The graph tensor files (~2 GB) are not included in the repository. Rebuild them from the SolidiFI corpus:
-
-```bash
-# Clone SolidiFI (provides the raw Solidity contracts)
+git submodule update --init          # SmartBugs-curated
 git clone https://github.com/smartbugs/SolidiFI data/solidifi_repo
-
-# Build function-level graphs with Slither annotations
-python data/build_function_dataset.py
-python data/annotate_slither.py
 ```
 
-Requires `solc` (v0.8.19) and `slither-analyzer` installed. See `requirements.txt` for exact versions.
+Optional tools:
+- Slither 0.10.4 with `solc-select` (Slither baseline, E12);
+- `transformers` (CodeBERT baseline);
+- Ollama with `qwen2.5-coder:7b` (zero-shot LLM baseline);
+- `web3`, `py-solc-x` and `eth-account` (live-chain experiments).
 
-### 4. Download the pre-trained checkpoint (optional)
+### Rebuild the graphs
 
-The warm-start checkpoint (`outputs/paper1/best_slither_function_gat.pt`, 5.7 MB) is available as a [GitHub Release](../../releases). Download it to `outputs/paper1/` to skip the centralised pre-training step.
-
----
-
-## Running experiments
-
-All experiments are launched via `python -m src.fl_loop --config <config>` from the repo root. The YAML config controls all hyperparameters.
-
-### Paper experiments (reproduce Table III–VII)
+The graph tensors (~150 MB) are not in the repository. Rebuild them with:
 
 ```bash
-# FL IID baseline (seed 42)
-python -m src.fl_loop --config configs/config_function_gat_slither.yaml
-
-# DP-SGD σ=1.0, ε=6.60
-python -m src.fl_loop --config configs/config_fn_gat_dpsgd_s10.yaml
-
-# DP-SGD σ=2.0, ε=2.27
-python -m src.fl_loop --config configs/config_fn_gat_dpsgd_s20.yaml
-
-# FLTrust + 40% sign-flip attack
-python -m src.fl_loop --config configs/config_fn_gat_fltrust_signflip40.yaml
-
-# 10-client scalability
-python -m src.fl_loop --config configs/config_fn_gat_10clients.yaml
+python scripts/build_function_graphs_v3.py --out data/function_graphs_v3
 ```
 
-### 3-seed statistical validation
+The rebuilt graphs can be checked against the committed records:
+`graph_file_sha256` and `model_input_sha256` in `data/function_graphs_v3/functions.json`.
+
+### Run an experiment
+
+All training runs use the mock chain and need no key:
 
 ```bash
-bash scripts/run_dpsgd_3seed.sh        # DP-SGD seeds 123 and 7
-bash scripts/run_seeded_experiments.sh  # IID/Non-IID seeds 123 and 7
+export CUDA_VISIBLE_DEVICES=""          # results were produced on CPU
+python scripts/iotj_run_fl.py --config iotj_experiments/configs/cv/fold0/s20261202/fedavg.yaml
+python scripts/iotj_evaluate.py iotj_experiments/results/predictions/cv \
+       iotj_experiments/runs/cv/<run_dir> --splits test
+python scripts/iotj_stats.py
 ```
 
-### Using the mock chain (no PureChain node required)
+Training several configurations at once:
+`python scripts/iotj_batch.py <jobs> <threads> <file-with-one-config-path-per-line>`.
 
-Set `blockchain.backend: mock` in any config to run fully offline with the JSON-backed mock chain. All accuracy results are identical; chain latency is omitted.
+### PureChain (live experiments only)
 
----
+The live experiments deploy `iotj_experiments/purechain/contracts/FLAuditRegistry.sol` to the
+PureChain test network. The deployer key is read only from the `PURECHAIN_PRIVATE_KEY`
+environment variable (see `.env.example`). Never put a key in a config or commit one.
 
-## PureChain deployment
+## Not included
 
-The paper experiments use a private PoA testnet (chainId = 900520900520, gasPrice = 0). The three registry contracts are already deployed at:
+- **Run directories and checkpoints** (`iotj_experiments/runs/`, ~17 GB). Their predictions,
+  ledgers and statistics are in `iotj_experiments/results/`.
+- **The E12 IoT contracts.** They belong to their repositories' owners.
+  `iotj_experiments/e12/corpus_manifest.json` lists every file with its repository, path and
+  sha256. The `results/e12` records give per-function predictions, Slither flags and the
+  review verdicts. The flag review was done by an AI coding assistant, unblinded; it is
+  marked as such in each record.
+- **FLTrust server root-set manifests** (`fltrust_root.json`). They are held out;
+  `scripts/build_split_manifests_v3.py` regenerates the v3 one.
+- **Device bundles and patched benchmark copies.**
+  - The E9 bundle and the E8 patches contain third-party benchmark sources. Rebuild them
+    with `scripts/iotj_e9_make_bundle.py` and `scripts/iotj_live_e8_patches.py`.
+  - The E10 bundle holds only repository files. They are listed with their sha256 in
+    `e10/e10_bundle.MANIFEST.sha256`.
 
-| Contract | Address |
-|---|---|
-| UpdateRegistry | `0x17e22A5baDBaCf3CeCC6f7D31b692F67FFe98236` |
-| ModelRegistry | `0x59D58da5fe5b4C87eE6C60A7FA9DB01FA7dF8Ac0` |
-| VerificationLog | `0x44DD0CB713cB924BB9D2cc6F666e34758dED4294` |
+## Earlier version
 
-These are testnet addresses. Set `blockchain.force_redeploy: false` to reuse them (default).
-
----
-
-## Verification protocol
-
-Each FL round proceeds as follows:
-
-1. Each client trains locally, computes `update_hash = SHA-256(state_dict_bytes)`, and posts the hash to `UpdateRegistry` on-chain.
-2. The aggregator runs FedAvg (or FLTrust), computes `global_model_hash`, and posts to `ModelRegistry`.
-3. Each validator independently re-downloads client updates, recomputes the aggregation, hashes the result, and compares against the on-chain hash.
-4. With ≥ 3/4 validator `OK` votes, the round is **finalized**; otherwise the previous global model is retained and the event is logged in `VerificationLog`.
-
-The dishonest-aggregator experiment confirms detection: 0/15 rounds finalized when the aggregator posts a corrupted hash.
-
----
+The T-IFS version of this repository is at commit `a0b55b8`. Its README results and
+`outputs/paper_results_snapshot.json` came from a different (v1) dataset, split and model.
+**They are superseded by the IoT-J results above.**
 
 ## Tests
 
 ```bash
-pytest tests/ -v
+pytest tests/
 ```
 
-Covers hash determinism, aggregator correctness, and validator tamper detection.
-
----
+With the graphs rebuilt, all 444 tests pass, on CPU and without a key.
 
 ## Citation
 
 ```bibtex
-@article{vflscvd2026,
-  title   = {Verifiable Federated Learning for Smart Contract Vulnerability Detection},
-  author  = {[authors]},
-  journal = {IEEE Transactions on Information Forensics and Security},
-  year    = {2026}
+@unpublished{khaliq2026vflscvd,
+  title  = {Federated Graph Learning with Aggregation Verification and Forensic Provenance
+            for Smart Contract Vulnerability Assessment},
+  author = {Khaliq, Muhammad Sannan and Ahakonye, Love Allen Chijioke and Lee, Jae Min
+            and Kim, Dong-Seong},
+  note   = {Submitted to IEEE Internet of Things Journal},
+  year   = {2026}
 }
 ```
-
----
 
 ## License
 

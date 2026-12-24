@@ -178,6 +178,10 @@ class MockPureChain:
     def get_updates_for_round(self, round_: int) -> list[UpdateEntry]:
         return [u for u in self.ledger.updates if u.round == round_]
 
+    def get_outcomes(self, round_: int) -> list[RoundOutcome]:
+        """Every finalization record for `round_` (normally exactly one)."""
+        return [o for o in self.ledger.outcomes if o.round == round_]
+
     # ---- persistence ------------------------------------------------------
 
     def _flush(self) -> None:

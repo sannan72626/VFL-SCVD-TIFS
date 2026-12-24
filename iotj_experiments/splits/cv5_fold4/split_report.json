@@ -1,0 +1,88 @@
+{
+ "generated_by": "scripts/iotj_build_cv_folds.py",
+ "fold": 4,
+ "num_folds": 5,
+ "fold_seed": 20261208,
+ "protocol": "iotj_experiments/PROTOCOL.md",
+ "readiness": {
+  "confirmatory_eligible": false,
+  "status": "exploratory_only",
+  "blockers": [
+   "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+  ]
+ },
+ "test_families": [
+  "fam:smartbugs_access_control_multiowned_vulnerable",
+  "fam:smartbugs_access_control_parity_wallet_bug_1",
+  "fam:smartbugs_arithmetic_BECToken",
+  "fam:smartbugs_arithmetic_timelock",
+  "fam:smartbugs_bad_randomness_lottery",
+  "fam:smartbugs_bad_randomness_old_blockhash",
+  "fam:smartbugs_denial_of_service_send_loop",
+  "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+  "fam:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615",
+  "fam:smartbugs_reentrancy_0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b",
+  "fam:smartbugs_reentrancy_reentrancy_dao",
+  "fam:smartbugs_time_manipulation_ether_lotto",
+  "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+  "fam:smartbugs_unchecked_low_level_calls_0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4",
+  "fam:smartbugs_unchecked_low_level_calls_0x9d06cbafa865037a01d322d3f4222fa3e04e5488",
+  "fam:smartbugs_unchecked_low_level_calls_0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6",
+  "fam:smartbugs_unchecked_low_level_calls_0xe09b1ab8111c2729a76f16de96bc86a7af837928",
+  "fam:solidifi_base_1",
+  "fam:solidifi_base_11",
+  "fam:solidifi_base_24",
+  "fam:solidifi_base_31",
+  "fam:solidifi_base_33",
+  "fam:solidifi_base_7"
+ ],
+ "test_units": [
+  "unit:sb:smartbugs_arithmetic_BECToken",
+  "unit:sb:smartbugs_arithmetic_integer_overflow_1",
+  "unit:sb:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+  "unit:sb:smartbugs_reentrancy_0x941d225236464a25eb18076df7da6a91d0f95e9e",
+  "unit:sb:smartbugs_reentrancy_reentrancy_bonus",
+  "unit:sb:smartbugs_reentrancy_reentrancy_simple",
+  "unit:sb:smartbugs_time_manipulation_roulette",
+  "unit:sb:smartbugs_time_manipulation_timed_crowdsale",
+  "unit:tmpl:1:c2c31cc01866fb64",
+  "unit:tmpl:1:f564e5d807791122",
+  "unit:tmpl:2:202608b74e7d1d98"
+ ],
+ "rows": {
+  "train": 9843,
+  "test_before_dedup": 2118,
+  "test": 193,
+  "unused_positive_family_in_fold": 493
+ },
+ "class_distribution": {
+  "train": {
+   "no_known_bug": 7367,
+   "reentrancy": 1045,
+   "arithmetic": 697,
+   "timestamp": 734
+  },
+  "test": {
+   "no_known_bug": 181,
+   "reentrancy": 6,
+   "arithmetic": 3,
+   "timestamp": 3
+  }
+ },
+ "test_exclusions": {
+  "isomorphic_input_in_train": 691,
+  "duplicate_isomorphic_input_within_test": 827,
+  "function_text_in_train": 73,
+  "duplicate_function_text_within_test": 334
+ },
+ "test_positive_strictly_family_disjoint": {
+  "arithmetic": 2,
+  "reentrancy": 3,
+  "timestamp": 1
+ },
+ "test_positive_units": {
+  "reentrancy": 6,
+  "arithmetic": 3,
+  "timestamp": 2
+ }
+}

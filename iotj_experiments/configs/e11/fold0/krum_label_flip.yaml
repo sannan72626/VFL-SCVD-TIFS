@@ -1,0 +1,70 @@
+# IoT-J E11 (exploratory): krum, attack label_flip, fold 0, seed 20261124, 6 clients
+seed: 20261124
+experiment_name: iotj_e11_f0_krum_label_flip
+output_root: iotj_experiments/runs/e11
+dataset:
+  loader: function_graph_manifest_v3
+  split_dir: iotj_experiments/splits/cv5_fold0
+  num_classes: 4
+  class_names:
+  - clean
+  - reentrancy
+  - arithmetic
+  - timestamp
+  class_weights:
+  - 0.3262451595673655
+  - 2.8643024618991793
+  - 3.608936484490399
+  - 3.2403846153846154
+  selection_split: null
+  evaluate_test: false
+  population: full_training_v1
+  ownership: source_family
+  allocation_clients: 6
+  allocation_seed: 20261126
+  assignment_sha256: ba644a09e88b29534fe75be2d99cc837e6f2b7624c8903fab34a1d17468e6828
+  training_view: all_clients
+model:
+  architecture: function_gat_v3
+  representation: fgat-v3.0
+  node_feature_dim: 281
+  num_relations: 16
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 4
+  dropout: 0.2
+  norm: groupnorm
+  norm_groups: 8
+clients:
+  num_clients: 6
+  participation_rate: 1.0
+  data_split: source_family
+federated:
+  rounds: 5
+  local_epochs: 1
+  batch_size: 16
+  learning_rate: 0.001
+  max_steps_per_round: 611
+  fedprox_mu: 0.0
+  init_checkpoint: null
+  allow_unverified_init_checkpoint: false
+privacy:
+  dp_enabled: false
+  secagg_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.0
+aggregation:
+  rule: krum
+  f: 1
+attack:
+  client_attack_enabled: true
+  malicious_ratio: 0.16666666666666666
+  attack_type: label_flip
+  aggregator_dishonest: false
+  dishonest_evidence: false
+blockchain:
+  num_validators: 4
+  quorum: 3
+  backend: mock
+  ledger_filename: chain_ledger.json
+  private_key: ''

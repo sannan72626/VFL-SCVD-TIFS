@@ -1,0 +1,1 @@
+{"validator_id": "validator_03", "pid": 373101, "hostname": "MuhammadSannan", "port": 47113, "public_key": "442a06a30347c50d77f4d03c726ab4cd1c3585ad7126c9136373404a356ee613", "python": "3.12.3", "machine": "x86_64", "torch": "2.7.1+cu118", "cryptography": "41.0.7", "threads": 1, "allow": "127.0.0.1"}

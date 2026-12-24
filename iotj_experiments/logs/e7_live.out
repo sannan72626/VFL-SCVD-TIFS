@@ -1,0 +1,68 @@
+network {"chain_id": 900520900520, "rpc": "https://purechainnode.com:8547", "start_block": 2006313, "start_utc": "2026-12-08T04:16:03Z", "signer": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9", "solc": "0.8.20"}
+Installing Solidity compiler v0.8.20...
+Solidity compiler v0.8.20 installed successfully
+deployed update_registry 0x94E74C34F200b80A5DB0C1eb6b76c3889919C014 1.35s
+Installing Solidity compiler v0.8.20...
+Solidity compiler v0.8.20 installed successfully
+deployed model_registry 0xe05Ad51BA4546261cC08DD2FBC50d1b249c28c7F 1.81s
+Installing Solidity compiler v0.8.20...
+Solidity compiler v0.8.20 installed successfully
+deployed verification_log 0x4497cEE1912E435602DB752B162ea85BbB3a3D0E 1.79s
+Installing Solidity compiler v0.8.20...
+Solidity compiler v0.8.20 installed successfully
+deployed vuln_lifecycle 0x02847e6843898FDf63e23E4fbA4431CEfed5730a 1.80s
+0 update r1 status=1 1.787s gas=47469
+1 update r1 status=1 1.789s gas=47469
+2 update r1 status=1 1.779s gas=47445
+3 global r1 status=1 1.780s gas=408717
+4 verdict r1 status=1 1.776s gas=137531
+5 verdict r1 status=1 1.778s gas=120431
+6 verdict r1 status=1 1.787s gas=120431
+7 verdict r1 status=1 1.899s gas=120431
+8 update r2 status=1 1.677s gas=47469
+9 update r2 status=1 1.896s gas=47469
+10 update r2 status=1 1.790s gas=47469
+11 global r2 status=1 1.796s gas=408717
+12 verdict r2 status=1 1.781s gas=137531
+13 verdict r2 status=1 1.772s gas=120431
+14 verdict r2 status=1 1.799s gas=120431
+15 verdict r2 status=1 1.923s gas=120431
+16 update r3 status=1 1.564s gas=47469
+17 update r3 status=1 1.805s gas=47469
+18 update r3 status=1 1.793s gas=47469
+19 global r3 status=1 1.796s gas=408705
+20 verdict r3 status=1 1.783s gas=137507
+21 verdict r3 status=1 1.782s gas=120407
+22 verdict r3 status=1 1.796s gas=120407
+23 verdict r3 status=1 1.917s gas=120407
+24 update r4 status=1 1.699s gas=47469
+25 update r4 status=1 1.804s gas=47469
+26 update r4 status=1 1.918s gas=47457
+27 global r4 status=1 1.680s gas=408717
+28 verdict r4 status=1 1.785s gas=137531
+29 verdict r4 status=1 1.905s gas=120431
+30 verdict r4 status=1 1.683s gas=120431
+31 verdict r4 status=1 1.788s gas=120431
+32 update r5 status=1 1.801s gas=47469
+33 update r5 status=1 1.917s gas=47469
+34 update r5 status=1 1.791s gas=47469
+35 global r5 status=1 1.668s gas=408717
+36 verdict r5 status=1 1.892s gas=137531
+37 verdict r5 status=1 1.801s gas=120431
+38 verdict r5 status=1 1.694s gas=120431
+39 verdict r5 status=1 1.700s gas=120431
+40 prediction r5 status=1 1.902s gas=216531
+41 prediction r5 status=1 1.695s gas=199431
+42 prediction r5 status=1 1.810s gas=199431
+43 prediction r5 status=1 1.684s gas=199431
+44 prediction r5 status=1 1.782s gas=199431
+45 prediction r5 status=1 1.900s gas=199431
+46 prediction r5 status=1 1.652s gas=85631
+47 prediction r5 status=1 1.802s gas=85631
+48 prediction r5 status=1 1.788s gas=199431
+49 prediction r5 status=1 2.403s gas=85631
+{"backend": "purechain_testnet", "n_tx": 50, "n_ok": 50, "n_failed": 0, "retries": 0, "sequential_throughput_tx_per_sec": 0.5556192197702005, "total_sec": 89.98968757898547}
+update median_s=1.7910 p95_s=1.9171 gas=47469 calldata=164
+global median_s=1.7804 p95_s=1.7958 gas=408717 calldata=580
+verdict median_s=1.7859 p95_s=1.9175 gas=120431.0 calldata=228.0
+prediction median_s=1.7952 p95_s=2.1776 gas=199431.0 calldata=164.0

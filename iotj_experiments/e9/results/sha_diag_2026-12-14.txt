@@ -1,0 +1,6 @@
+# Diagnostic, not an E9 measurement. sha_diag.py, run 2026-12-14 after all server runs had finished.
+# Synthetic state of 1.46M float32 values in 30 tensors; median of 20 repetitions.
+MuhammadSannan x86_64 openssl=3.0.13 sha256_5.8MB_ms=2.65 MB_per_s=2206 raw_state_digest_ms=3.15 two_digests_per_inference_ms=6.3
+rpi5 aarch64 openssl=3.5.10 sha256_5.8MB_ms=3.81 MB_per_s=1534 raw_state_digest_ms=5.13 two_digests_per_inference_ms=10.3
+digiserver x86_64 openssl=3.5.10 sha256_5.8MB_ms=10.87 MB_per_s=537 raw_state_digest_ms=11.30 two_digests_per_inference_ms=22.6
+# CPU flags: host i5-12400F has sha_ni; Pi 5 has the ARMv8 sha2 extension; the server i9-10980XE has neither.

@@ -1,0 +1,47 @@
+== B1
+  P3: status=0 reason=00000000000000000000000000000000000000106475706c696361746520
+  P4: status=0 reason=0000000000000000000000000000000000000e6e6f742061676772656761
+  v0 honest        -> OK     (hash_match) tx=1
+  v1 honest        -> OK     (hash_match) tx=1
+  v2 honest        -> OK     (hash_match) tx=1
+  v3 honest        -> OK     (hash_match) tx=1
+  P2: status=0 reason=000000000000000000000000000000000000000116475706c69636174652
+  P1: status=0 reason=000000000000000000000000000000000000d6e6f742076616c696461746
+  P6: status=0 reason=0000000000000000000000000000067365616c6564000000000000000000
+  P8: status=0 reason=000000000000000000000000000000000000000116475706c69636174652
+  -> FINALIZED ok=3 rej=0 match=True
+== B2
+  P5: status=0 reason=0000000000000000000000000000000000000000127265706f7274656420
+  P10: status=0 reason=000000000000000000000000000000000000000000000000000000204f4b
+  P9: status=0 reason=000000000000000000000000000000000000000000000000001c70726576
+  v0 honest        -> REJECT (global_hash_mismatch) tx=1
+  v1 honest        -> REJECT (global_hash_mismatch) tx=1
+  v2 honest        -> REJECT (global_hash_mismatch) tx=1
+  v3 honest        -> REJECT (global_hash_mismatch) tx=1
+  P7: status=0 reason=00000000000000000000000000000000000000000136d6f64656c206e6f7
+  -> REJECTED ok=0 rej=2 match=True
+== B3
+  v0 always_ok     -> OK     (byzantine_always_ok) tx=1
+  v1 honest        -> REJECT (global_hash_mismatch) tx=1
+  v2 honest        -> REJECT (global_hash_mismatch) tx=1
+  v3 honest        -> REJECT (global_hash_mismatch) tx=1
+  -> REJECTED ok=1 rej=2 match=True
+== B4
+  v0 always_reject -> REJECT (byzantine_always_reject) tx=1
+  v1 honest        -> OK     (hash_match) tx=1
+  v2 honest        -> OK     (hash_match) tx=1
+  v3 honest        -> OK     (hash_match) tx=1
+  -> FINALIZED ok=3 rej=1 match=True
+== B5
+  v0 always_ok     -> OK     (byzantine_always_ok) tx=1
+  v1 always_ok     -> OK     (byzantine_always_ok) tx=1
+  v2 always_ok     -> OK     (byzantine_always_ok) tx=1
+  v3 honest        -> REJECT (global_hash_mismatch) tx=1
+  -> FINALIZED ok=3 rej=0 match=True
+== B6
+  v0 honest        -> REJECT (client_hash_mismatch:client_01) tx=1
+  v1 honest        -> REJECT (client_hash_mismatch:client_01) tx=1
+  v2 honest        -> REJECT (client_hash_mismatch:client_01) tx=1
+  v3 honest        -> REJECT (client_hash_mismatch:client_01) tx=1
+  -> REJECTED ok=0 rej=2 match=True
+outcome {'matches': 16, 'of': 16, 'scenarios_run': 6, 'probes_run': 10}

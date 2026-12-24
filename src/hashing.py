@@ -78,3 +78,24 @@ def hash_gat_update(state_dict: dict[str, torch.Tensor], evidence: dict) -> str:
     evid_h = hash_evidence(evidence)
     combined = (model_h + "|" + evid_h).encode("utf-8")
     return hashlib.sha256(combined).hexdigest()
+
+
+def hash_update_commitment(
+    state_dict: dict[str, torch.Tensor],
+    evidence: dict | None,
+    metadata: dict[str, Any],
+) -> str:
+    """SHA-256 binding a client update to its metadata.
+
+    metadata = {"client_id": str, "round": int, "num_samples": int}
+
+    Committing num_samples lets validators derive FedAvg weights themselves
+    instead of trusting the weights the aggregator posts, and binding
+    client_id and round prevents an artifact from being replayed under
+    another client or round. evidence is None for non-GAT models.
+    """
+    model_h = hash_state_dict(state_dict)
+    evid_h = hash_evidence(evidence) if evidence is not None else ""
+    meta_h = hash_metadata(metadata)
+    combined = (model_h + "|" + evid_h + "|" + meta_h).encode("utf-8")
+    return hashlib.sha256(combined).hexdigest()

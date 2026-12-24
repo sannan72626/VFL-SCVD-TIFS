@@ -1,0 +1,81 @@
+{
+ "generated_by": "scripts/iotj_build_cv_folds.py",
+ "fold": 1,
+ "num_folds": 5,
+ "fold_seed": 20261208,
+ "protocol": "iotj_experiments/PROTOCOL.md",
+ "readiness": {
+  "confirmatory_eligible": false,
+  "status": "exploratory_only",
+  "blockers": [
+   "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+  ]
+ },
+ "test_families": [
+  "fam:smartbugs_access_control_rubixi",
+  "fam:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible",
+  "fam:smartbugs_arithmetic_token",
+  "fam:smartbugs_bad_randomness_blackjack",
+  "fam:smartbugs_bad_randomness_guess_the_random_number",
+  "fam:smartbugs_denial_of_service_list_dos",
+  "fam:smartbugs_front_running_odds_and_evens",
+  "fam:smartbugs_unchecked_low_level_calls_0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859",
+  "fam:smartbugs_unchecked_low_level_calls_0x958a8f594101d2c0485a52319f29b2647f2ebc06",
+  "fam:smartbugs_unchecked_low_level_calls_0xf29ebe930a539a60279ace72c707cba851a57707",
+  "fam:smartbugs_unchecked_low_level_calls_king_of_the_ether_throne",
+  "fam:smartbugs_unchecked_low_level_calls_unchecked_return_value",
+  "fam:solidifi_base_16",
+  "fam:solidifi_base_19",
+  "fam:solidifi_base_20",
+  "fam:solidifi_base_26",
+  "fam:solidifi_base_30",
+  "fam:solidifi_base_39",
+  "fam:solidifi_base_4",
+  "fam:solidifi_base_40",
+  "fam:solidifi_base_43",
+  "fam:solidifi_base_46"
+ ],
+ "test_units": [
+  "unit:sb:smartbugs_arithmetic_insecure_transfer",
+  "unit:sb:smartbugs_arithmetic_integer_overflow_mapping_sym_1",
+  "unit:sb:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615",
+  "unit:sb:smartbugs_reentrancy_etherbank",
+  "unit:tmpl:1:0e3dd6ad956f30d2",
+  "unit:tmpl:1:8e030828eb7cc46e",
+  "unit:tmpl:1:d972abaaccbc70e3",
+  "unit:tmpl:2:77f11e686fac617a",
+  "unit:tmpl:3:f48af57dcc01b00c"
+ ],
+ "rows": {
+  "train": 8474,
+  "test_before_dedup": 3384,
+  "test": 197,
+  "unused_positive_family_in_fold": 596
+ },
+ "class_distribution": {
+  "train": {
+   "no_known_bug": 6463,
+   "reentrancy": 770,
+   "arithmetic": 571,
+   "timestamp": 670
+  },
+  "test": {
+   "no_known_bug": 188,
+   "reentrancy": 5,
+   "arithmetic": 3,
+   "timestamp": 1
+  }
+ },
+ "test_exclusions": {
+  "isomorphic_input_in_train": 733,
+  "duplicate_isomorphic_input_within_test": 1540,
+  "duplicate_function_text_within_test": 851,
+  "function_text_in_train": 63
+ },
+ "test_positive_strictly_family_disjoint": {},
+ "test_positive_units": {
+  "reentrancy": 5,
+  "arithmetic": 3,
+  "timestamp": 1
+ }
+}

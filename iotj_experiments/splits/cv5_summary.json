@@ -1,0 +1,619 @@
+{
+ "fold_seed": 20261208,
+ "folds": [
+  {
+   "generated_by": "scripts/iotj_build_cv_folds.py",
+   "fold": 0,
+   "num_folds": 5,
+   "fold_seed": 20261208,
+   "protocol": "iotj_experiments/PROTOCOL.md",
+   "readiness": {
+    "confirmatory_eligible": false,
+    "status": "exploratory_only",
+    "blockers": [
+     "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+    ]
+   },
+   "test_families": [
+    "fam:smartbugs_access_control_mapping_write",
+    "fam:smartbugs_access_control_phishable",
+    "fam:smartbugs_access_control_unprotected0",
+    "fam:smartbugs_arithmetic_insecure_transfer",
+    "fam:smartbugs_arithmetic_integer_overflow_1",
+    "fam:smartbugs_arithmetic_integer_overflow_add",
+    "fam:smartbugs_arithmetic_integer_overflow_benign_1",
+    "fam:smartbugs_arithmetic_integer_overflow_mapping_sym_1",
+    "fam:smartbugs_arithmetic_integer_overflow_minimal",
+    "fam:smartbugs_arithmetic_integer_overflow_mul",
+    "fam:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible",
+    "fam:smartbugs_arithmetic_overflow_simple_add",
+    "fam:smartbugs_arithmetic_overflow_single_tx",
+    "fam:smartbugs_front_running_FindThisHash",
+    "fam:smartbugs_other_crypto_roulette",
+    "fam:smartbugs_reentrancy_modifier_reentrancy",
+    "fam:smartbugs_reentrancy_reentrance",
+    "fam:smartbugs_reentrancy_reentrancy_bonus",
+    "fam:smartbugs_reentrancy_reentrancy_cross_function",
+    "fam:smartbugs_reentrancy_reentrancy_insecure",
+    "fam:smartbugs_reentrancy_reentrancy_simple",
+    "fam:smartbugs_time_manipulation_lottopollo",
+    "fam:smartbugs_time_manipulation_timed_crowdsale",
+    "fam:smartbugs_unchecked_low_level_calls_0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2",
+    "fam:smartbugs_unchecked_low_level_calls_0x52d2e0f9b01101a59b38a3d05c80b7618aeed984",
+    "fam:smartbugs_unchecked_low_level_calls_0x663e4229142a27f00bafb5d087e1e730648314c3",
+    "fam:smartbugs_unchecked_low_level_calls_0x89c1b3807d4c67df034fffb62f3509561218d30b",
+    "fam:smartbugs_unchecked_low_level_calls_0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77",
+    "fam:smartbugs_unchecked_low_level_calls_0xb620cee6b52f96f3c6b253e6eea556aa2d214a99",
+    "fam:smartbugs_unchecked_low_level_calls_0xec329ffc97d75fe03428ae155fc7793431487f63",
+    "fam:smartbugs_unchecked_low_level_calls_etherpot_lotto",
+    "fam:solidifi_base_28",
+    "fam:solidifi_base_37",
+    "fam:solidifi_base_45",
+    "fam:solidifi_base_47",
+    "fam:solidifi_base_5"
+   ],
+   "test_units": [
+    "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible",
+    "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible",
+    "unit:sb:smartbugs_arithmetic_timelock",
+    "unit:sb:smartbugs_reentrancy_reentrancy_cross_function",
+    "unit:sb:smartbugs_reentrancy_spank_chain_payment",
+    "unit:tmpl:1:0ba53ed891c56c59",
+    "unit:tmpl:1:36ccae89f47971f4",
+    "unit:tmpl:3:74e8aa722fe8bdd0"
+   ],
+   "rows": {
+    "train": 9773,
+    "test_before_dedup": 2173,
+    "test": 208,
+    "unused_positive_family_in_fold": 508
+   },
+   "class_distribution": {
+    "train": {
+     "no_known_bug": 7489,
+     "reentrancy": 853,
+     "arithmetic": 677,
+     "timestamp": 754
+    },
+    "test": {
+     "no_known_bug": 195,
+     "reentrancy": 8,
+     "arithmetic": 4,
+     "timestamp": 1
+    }
+   },
+   "test_exclusions": {
+    "isomorphic_input_in_train": 784,
+    "duplicate_isomorphic_input_within_test": 847,
+    "function_text_in_train": 14,
+    "duplicate_function_text_within_test": 320
+   },
+   "test_positive_strictly_family_disjoint": {
+    "arithmetic": 1,
+    "reentrancy": 1
+   },
+   "test_positive_units": {
+    "reentrancy": 4,
+    "arithmetic": 3,
+    "timestamp": 1
+   }
+  },
+  {
+   "generated_by": "scripts/iotj_build_cv_folds.py",
+   "fold": 1,
+   "num_folds": 5,
+   "fold_seed": 20261208,
+   "protocol": "iotj_experiments/PROTOCOL.md",
+   "readiness": {
+    "confirmatory_eligible": false,
+    "status": "exploratory_only",
+    "blockers": [
+     "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+    ]
+   },
+   "test_families": [
+    "fam:smartbugs_access_control_rubixi",
+    "fam:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible",
+    "fam:smartbugs_arithmetic_token",
+    "fam:smartbugs_bad_randomness_blackjack",
+    "fam:smartbugs_bad_randomness_guess_the_random_number",
+    "fam:smartbugs_denial_of_service_list_dos",
+    "fam:smartbugs_front_running_odds_and_evens",
+    "fam:smartbugs_unchecked_low_level_calls_0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859",
+    "fam:smartbugs_unchecked_low_level_calls_0x958a8f594101d2c0485a52319f29b2647f2ebc06",
+    "fam:smartbugs_unchecked_low_level_calls_0xf29ebe930a539a60279ace72c707cba851a57707",
+    "fam:smartbugs_unchecked_low_level_calls_king_of_the_ether_throne",
+    "fam:smartbugs_unchecked_low_level_calls_unchecked_return_value",
+    "fam:solidifi_base_16",
+    "fam:solidifi_base_19",
+    "fam:solidifi_base_20",
+    "fam:solidifi_base_26",
+    "fam:solidifi_base_30",
+    "fam:solidifi_base_39",
+    "fam:solidifi_base_4",
+    "fam:solidifi_base_40",
+    "fam:solidifi_base_43",
+    "fam:solidifi_base_46"
+   ],
+   "test_units": [
+    "unit:sb:smartbugs_arithmetic_insecure_transfer",
+    "unit:sb:smartbugs_arithmetic_integer_overflow_mapping_sym_1",
+    "unit:sb:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615",
+    "unit:sb:smartbugs_reentrancy_etherbank",
+    "unit:tmpl:1:0e3dd6ad956f30d2",
+    "unit:tmpl:1:8e030828eb7cc46e",
+    "unit:tmpl:1:d972abaaccbc70e3",
+    "unit:tmpl:2:77f11e686fac617a",
+    "unit:tmpl:3:f48af57dcc01b00c"
+   ],
+   "rows": {
+    "train": 8474,
+    "test_before_dedup": 3384,
+    "test": 197,
+    "unused_positive_family_in_fold": 596
+   },
+   "class_distribution": {
+    "train": {
+     "no_known_bug": 6463,
+     "reentrancy": 770,
+     "arithmetic": 571,
+     "timestamp": 670
+    },
+    "test": {
+     "no_known_bug": 188,
+     "reentrancy": 5,
+     "arithmetic": 3,
+     "timestamp": 1
+    }
+   },
+   "test_exclusions": {
+    "isomorphic_input_in_train": 733,
+    "duplicate_isomorphic_input_within_test": 1540,
+    "duplicate_function_text_within_test": 851,
+    "function_text_in_train": 63
+   },
+   "test_positive_strictly_family_disjoint": {},
+   "test_positive_units": {
+    "reentrancy": 5,
+    "arithmetic": 3,
+    "timestamp": 1
+   }
+  },
+  {
+   "generated_by": "scripts/iotj_build_cv_folds.py",
+   "fold": 2,
+   "num_folds": 5,
+   "fold_seed": 20261208,
+   "protocol": "iotj_experiments/PROTOCOL.md",
+   "readiness": {
+    "confirmatory_eligible": false,
+    "status": "exploratory_only",
+    "blockers": [
+     "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+    ]
+   },
+   "test_families": [
+    "fam:smartbugs_access_control_FibonacciBalance",
+    "fam:smartbugs_access_control_arbitrary_location_write_simple",
+    "fam:smartbugs_access_control_mycontract",
+    "fam:smartbugs_access_control_wallet_02_refund_nosub",
+    "fam:smartbugs_arithmetic_tokensalechallenge",
+    "fam:smartbugs_bad_randomness_smart_billions",
+    "fam:smartbugs_denial_of_service_dos_address",
+    "fam:smartbugs_front_running_ERC20",
+    "fam:smartbugs_front_running_eth_tx_order_dependence_minimal",
+    "fam:smartbugs_reentrancy_etherbank",
+    "fam:smartbugs_reentrancy_etherstore",
+    "fam:smartbugs_reentrancy_spank_chain_payment",
+    "fam:smartbugs_unchecked_low_level_calls_0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8",
+    "fam:smartbugs_unchecked_low_level_calls_0xa1fceeff3acc57d257b917e30c4df661401d6431",
+    "fam:solidifi_base_13",
+    "fam:solidifi_base_14",
+    "fam:solidifi_base_17",
+    "fam:solidifi_base_18",
+    "fam:solidifi_base_2",
+    "fam:solidifi_base_25",
+    "fam:solidifi_base_34",
+    "fam:solidifi_base_50",
+    "fam:solidifi_base_6"
+   ],
+   "test_units": [
+    "unit:sb:smartbugs_arithmetic_integer_overflow_add",
+    "unit:sb:smartbugs_reentrancy_etherstore",
+    "unit:sb:smartbugs_reentrancy_modifier_reentrancy",
+    "unit:sb:smartbugs_reentrancy_reentrance",
+    "unit:sb:smartbugs_reentrancy_reentrancy_dao",
+    "unit:sb:smartbugs_time_manipulation_ether_lotto",
+    "unit:sb:smartbugs_time_manipulation_lottopollo",
+    "unit:tmpl:1:22c5b7e1fe1c8ec3",
+    "unit:tmpl:1:d63c832fe5f69f59"
+   ],
+   "rows": {
+    "train": 9566,
+    "test_before_dedup": 2118,
+    "test": 182,
+    "unused_positive_family_in_fold": 770
+   },
+   "class_distribution": {
+    "train": {
+     "no_known_bug": 7007,
+     "reentrancy": 840,
+     "arithmetic": 851,
+     "timestamp": 868
+    },
+    "test": {
+     "no_known_bug": 167,
+     "reentrancy": 6,
+     "arithmetic": 6,
+     "timestamp": 3
+    }
+   },
+   "test_exclusions": {
+    "isomorphic_input_in_train": 742,
+    "duplicate_isomorphic_input_within_test": 734,
+    "function_text_in_train": 218,
+    "duplicate_function_text_within_test": 242
+   },
+   "test_positive_strictly_family_disjoint": {
+    "reentrancy": 1
+   },
+   "test_positive_units": {
+    "reentrancy": 6,
+    "arithmetic": 1,
+    "timestamp": 2
+   }
+  },
+  {
+   "generated_by": "scripts/iotj_build_cv_folds.py",
+   "fold": 3,
+   "num_folds": 5,
+   "fold_seed": 20261208,
+   "protocol": "iotj_experiments/PROTOCOL.md",
+   "readiness": {
+    "confirmatory_eligible": false,
+    "status": "exploratory_only",
+    "blockers": [
+     "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+    ]
+   },
+   "test_families": [
+    "fam:smartbugs_access_control_incorrect_constructor_name1",
+    "fam:smartbugs_access_control_proxy",
+    "fam:smartbugs_bad_randomness_lucky_doubler",
+    "fam:smartbugs_denial_of_service_dos_number",
+    "fam:smartbugs_other_open_address_lottery",
+    "fam:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+    "fam:smartbugs_reentrancy_0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839",
+    "fam:smartbugs_reentrancy_simple_dao",
+    "fam:smartbugs_short_addresses_short_address_example",
+    "fam:smartbugs_time_manipulation_governmental_survey",
+    "fam:smartbugs_time_manipulation_roulette",
+    "fam:smartbugs_unchecked_low_level_calls_0x19cf8481ea15427a98ba3cdd6d9e14690011ab10",
+    "fam:smartbugs_unchecked_low_level_calls_0x610495793564aed0f9c7fc48dc4c7c9151d34fd6",
+    "fam:smartbugs_unchecked_low_level_calls_0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7",
+    "fam:solidifi_base_10",
+    "fam:solidifi_base_12",
+    "fam:solidifi_base_21",
+    "fam:solidifi_base_22",
+    "fam:solidifi_base_27",
+    "fam:solidifi_base_29",
+    "fam:solidifi_base_32",
+    "fam:solidifi_base_35",
+    "fam:solidifi_base_9"
+   ],
+   "test_units": [
+    "unit:sb:smartbugs_arithmetic_token",
+    "unit:sb:smartbugs_arithmetic_tokensalechallenge",
+    "unit:sb:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+    "unit:sb:smartbugs_reentrancy_0x8c7777c45481dba411450c228cb692ac3d550344",
+    "unit:sb:smartbugs_reentrancy_reentrancy_insecure",
+    "unit:sb:smartbugs_reentrancy_simple_dao",
+    "unit:sb:smartbugs_time_manipulation_governmental_survey",
+    "unit:tmpl:1:6790349d9bf271af",
+    "unit:tmpl:1:821a8309c817a547",
+    "unit:tmpl:3:782124a949a84e8d"
+   ],
+   "rows": {
+    "train": 9256,
+    "test_before_dedup": 2661,
+    "test": 182,
+    "unused_positive_family_in_fold": 537
+   },
+   "class_distribution": {
+    "train": {
+     "no_known_bug": 7010,
+     "reentrancy": 889,
+     "arithmetic": 753,
+     "timestamp": 604
+    },
+    "test": {
+     "no_known_bug": 170,
+     "reentrancy": 6,
+     "arithmetic": 4,
+     "timestamp": 2
+    }
+   },
+   "test_exclusions": {
+    "isomorphic_input_in_train": 851,
+    "duplicate_isomorphic_input_within_test": 1132,
+    "function_text_in_train": 29,
+    "duplicate_function_text_within_test": 467
+   },
+   "test_positive_strictly_family_disjoint": {
+    "reentrancy": 2,
+    "timestamp": 1
+   },
+   "test_positive_units": {
+    "reentrancy": 5,
+    "arithmetic": 2,
+    "timestamp": 2
+   }
+  },
+  {
+   "generated_by": "scripts/iotj_build_cv_folds.py",
+   "fold": 4,
+   "num_folds": 5,
+   "fold_seed": 20261208,
+   "protocol": "iotj_experiments/PROTOCOL.md",
+   "readiness": {
+    "confirmatory_eligible": false,
+    "status": "exploratory_only",
+    "blockers": [
+     "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+    ]
+   },
+   "test_families": [
+    "fam:smartbugs_access_control_multiowned_vulnerable",
+    "fam:smartbugs_access_control_parity_wallet_bug_1",
+    "fam:smartbugs_arithmetic_BECToken",
+    "fam:smartbugs_arithmetic_timelock",
+    "fam:smartbugs_bad_randomness_lottery",
+    "fam:smartbugs_bad_randomness_old_blockhash",
+    "fam:smartbugs_denial_of_service_send_loop",
+    "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+    "fam:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615",
+    "fam:smartbugs_reentrancy_0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b",
+    "fam:smartbugs_reentrancy_reentrancy_dao",
+    "fam:smartbugs_time_manipulation_ether_lotto",
+    "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+    "fam:smartbugs_unchecked_low_level_calls_0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4",
+    "fam:smartbugs_unchecked_low_level_calls_0x9d06cbafa865037a01d322d3f4222fa3e04e5488",
+    "fam:smartbugs_unchecked_low_level_calls_0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6",
+    "fam:smartbugs_unchecked_low_level_calls_0xe09b1ab8111c2729a76f16de96bc86a7af837928",
+    "fam:solidifi_base_1",
+    "fam:solidifi_base_11",
+    "fam:solidifi_base_24",
+    "fam:solidifi_base_31",
+    "fam:solidifi_base_33",
+    "fam:solidifi_base_7"
+   ],
+   "test_units": [
+    "unit:sb:smartbugs_arithmetic_BECToken",
+    "unit:sb:smartbugs_arithmetic_integer_overflow_1",
+    "unit:sb:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+    "unit:sb:smartbugs_reentrancy_0x941d225236464a25eb18076df7da6a91d0f95e9e",
+    "unit:sb:smartbugs_reentrancy_reentrancy_bonus",
+    "unit:sb:smartbugs_reentrancy_reentrancy_simple",
+    "unit:sb:smartbugs_time_manipulation_roulette",
+    "unit:sb:smartbugs_time_manipulation_timed_crowdsale",
+    "unit:tmpl:1:c2c31cc01866fb64",
+    "unit:tmpl:1:f564e5d807791122",
+    "unit:tmpl:2:202608b74e7d1d98"
+   ],
+   "rows": {
+    "train": 9843,
+    "test_before_dedup": 2118,
+    "test": 193,
+    "unused_positive_family_in_fold": 493
+   },
+   "class_distribution": {
+    "train": {
+     "no_known_bug": 7367,
+     "reentrancy": 1045,
+     "arithmetic": 697,
+     "timestamp": 734
+    },
+    "test": {
+     "no_known_bug": 181,
+     "reentrancy": 6,
+     "arithmetic": 3,
+     "timestamp": 3
+    }
+   },
+   "test_exclusions": {
+    "isomorphic_input_in_train": 691,
+    "duplicate_isomorphic_input_within_test": 827,
+    "function_text_in_train": 73,
+    "duplicate_function_text_within_test": 334
+   },
+   "test_positive_strictly_family_disjoint": {
+    "arithmetic": 2,
+    "reentrancy": 3,
+    "timestamp": 1
+   },
+   "test_positive_units": {
+    "reentrancy": 6,
+    "arithmetic": 3,
+    "timestamp": 2
+   }
+  }
+ ],
+ "unit_fold": {
+  "unit:sb:smartbugs_arithmetic_BECToken": 4,
+  "unit:sb:smartbugs_arithmetic_insecure_transfer": 1,
+  "unit:sb:smartbugs_arithmetic_integer_overflow_1": 4,
+  "unit:sb:smartbugs_arithmetic_integer_overflow_add": 2,
+  "unit:sb:smartbugs_arithmetic_integer_overflow_mapping_sym_1": 1,
+  "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible": 0,
+  "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible": 0,
+  "unit:sb:smartbugs_arithmetic_timelock": 0,
+  "unit:sb:smartbugs_arithmetic_token": 3,
+  "unit:sb:smartbugs_arithmetic_tokensalechallenge": 3,
+  "unit:sb:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f": 4,
+  "unit:sb:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4": 3,
+  "unit:sb:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615": 1,
+  "unit:sb:smartbugs_reentrancy_0x8c7777c45481dba411450c228cb692ac3d550344": 3,
+  "unit:sb:smartbugs_reentrancy_0x941d225236464a25eb18076df7da6a91d0f95e9e": 4,
+  "unit:sb:smartbugs_reentrancy_etherbank": 1,
+  "unit:sb:smartbugs_reentrancy_etherstore": 2,
+  "unit:sb:smartbugs_reentrancy_modifier_reentrancy": 2,
+  "unit:sb:smartbugs_reentrancy_reentrance": 2,
+  "unit:sb:smartbugs_reentrancy_reentrancy_bonus": 4,
+  "unit:sb:smartbugs_reentrancy_reentrancy_cross_function": 0,
+  "unit:sb:smartbugs_reentrancy_reentrancy_dao": 2,
+  "unit:sb:smartbugs_reentrancy_reentrancy_insecure": 3,
+  "unit:sb:smartbugs_reentrancy_reentrancy_simple": 4,
+  "unit:sb:smartbugs_reentrancy_simple_dao": 3,
+  "unit:sb:smartbugs_reentrancy_spank_chain_payment": 0,
+  "unit:sb:smartbugs_time_manipulation_ether_lotto": 2,
+  "unit:sb:smartbugs_time_manipulation_governmental_survey": 3,
+  "unit:sb:smartbugs_time_manipulation_lottopollo": 2,
+  "unit:sb:smartbugs_time_manipulation_roulette": 4,
+  "unit:sb:smartbugs_time_manipulation_timed_crowdsale": 4,
+  "unit:tmpl:1:0ba53ed891c56c59": 0,
+  "unit:tmpl:1:0e3dd6ad956f30d2": 1,
+  "unit:tmpl:1:22c5b7e1fe1c8ec3": 2,
+  "unit:tmpl:1:36ccae89f47971f4": 0,
+  "unit:tmpl:1:6790349d9bf271af": 3,
+  "unit:tmpl:1:821a8309c817a547": 3,
+  "unit:tmpl:1:8e030828eb7cc46e": 1,
+  "unit:tmpl:1:c2c31cc01866fb64": 4,
+  "unit:tmpl:1:d63c832fe5f69f59": 2,
+  "unit:tmpl:1:d972abaaccbc70e3": 1,
+  "unit:tmpl:1:f564e5d807791122": 4,
+  "unit:tmpl:2:202608b74e7d1d98": 4,
+  "unit:tmpl:2:77f11e686fac617a": 1,
+  "unit:tmpl:3:74e8aa722fe8bdd0": 0,
+  "unit:tmpl:3:782124a949a84e8d": 3,
+  "unit:tmpl:3:f48af57dcc01b00c": 1
+ },
+ "family_fold": {
+  "fam:smartbugs_access_control_FibonacciBalance": 2,
+  "fam:smartbugs_access_control_arbitrary_location_write_simple": 2,
+  "fam:smartbugs_access_control_incorrect_constructor_name1": 3,
+  "fam:smartbugs_access_control_mapping_write": 0,
+  "fam:smartbugs_access_control_multiowned_vulnerable": 4,
+  "fam:smartbugs_access_control_mycontract": 2,
+  "fam:smartbugs_access_control_parity_wallet_bug_1": 4,
+  "fam:smartbugs_access_control_phishable": 0,
+  "fam:smartbugs_access_control_proxy": 3,
+  "fam:smartbugs_access_control_rubixi": 1,
+  "fam:smartbugs_access_control_unprotected0": 0,
+  "fam:smartbugs_access_control_wallet_02_refund_nosub": 2,
+  "fam:smartbugs_arithmetic_BECToken": 4,
+  "fam:smartbugs_arithmetic_insecure_transfer": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_1": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_add": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_benign_1": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_mapping_sym_1": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_minimal": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_mul": 0,
+  "fam:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible": 1,
+  "fam:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible": 0,
+  "fam:smartbugs_arithmetic_overflow_simple_add": 0,
+  "fam:smartbugs_arithmetic_overflow_single_tx": 0,
+  "fam:smartbugs_arithmetic_timelock": 4,
+  "fam:smartbugs_arithmetic_token": 1,
+  "fam:smartbugs_arithmetic_tokensalechallenge": 2,
+  "fam:smartbugs_bad_randomness_blackjack": 1,
+  "fam:smartbugs_bad_randomness_guess_the_random_number": 1,
+  "fam:smartbugs_bad_randomness_lottery": 4,
+  "fam:smartbugs_bad_randomness_lucky_doubler": 3,
+  "fam:smartbugs_bad_randomness_old_blockhash": 4,
+  "fam:smartbugs_bad_randomness_smart_billions": 2,
+  "fam:smartbugs_denial_of_service_dos_address": 2,
+  "fam:smartbugs_denial_of_service_dos_number": 3,
+  "fam:smartbugs_denial_of_service_list_dos": 1,
+  "fam:smartbugs_denial_of_service_send_loop": 4,
+  "fam:smartbugs_front_running_ERC20": 2,
+  "fam:smartbugs_front_running_FindThisHash": 0,
+  "fam:smartbugs_front_running_eth_tx_order_dependence_minimal": 2,
+  "fam:smartbugs_front_running_odds_and_evens": 1,
+  "fam:smartbugs_other_crypto_roulette": 0,
+  "fam:smartbugs_other_open_address_lottery": 3,
+  "fam:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f": 3,
+  "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4": 4,
+  "fam:smartbugs_reentrancy_0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839": 3,
+  "fam:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615": 4,
+  "fam:smartbugs_reentrancy_0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b": 4,
+  "fam:smartbugs_reentrancy_etherbank": 2,
+  "fam:smartbugs_reentrancy_etherstore": 2,
+  "fam:smartbugs_reentrancy_modifier_reentrancy": 0,
+  "fam:smartbugs_reentrancy_reentrance": 0,
+  "fam:smartbugs_reentrancy_reentrancy_bonus": 0,
+  "fam:smartbugs_reentrancy_reentrancy_cross_function": 0,
+  "fam:smartbugs_reentrancy_reentrancy_dao": 4,
+  "fam:smartbugs_reentrancy_reentrancy_insecure": 0,
+  "fam:smartbugs_reentrancy_reentrancy_simple": 0,
+  "fam:smartbugs_reentrancy_simple_dao": 3,
+  "fam:smartbugs_reentrancy_spank_chain_payment": 2,
+  "fam:smartbugs_short_addresses_short_address_example": 3,
+  "fam:smartbugs_time_manipulation_ether_lotto": 4,
+  "fam:smartbugs_time_manipulation_governmental_survey": 3,
+  "fam:smartbugs_time_manipulation_lottopollo": 0,
+  "fam:smartbugs_time_manipulation_roulette": 3,
+  "fam:smartbugs_time_manipulation_timed_crowdsale": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e": 4,
+  "fam:smartbugs_unchecked_low_level_calls_0x19cf8481ea15427a98ba3cdd6d9e14690011ab10": 3,
+  "fam:smartbugs_unchecked_low_level_calls_0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859": 1,
+  "fam:smartbugs_unchecked_low_level_calls_0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0x52d2e0f9b01101a59b38a3d05c80b7618aeed984": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0x610495793564aed0f9c7fc48dc4c7c9151d34fd6": 3,
+  "fam:smartbugs_unchecked_low_level_calls_0x663e4229142a27f00bafb5d087e1e730648314c3": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4": 4,
+  "fam:smartbugs_unchecked_low_level_calls_0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8": 2,
+  "fam:smartbugs_unchecked_low_level_calls_0x89c1b3807d4c67df034fffb62f3509561218d30b": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0x958a8f594101d2c0485a52319f29b2647f2ebc06": 1,
+  "fam:smartbugs_unchecked_low_level_calls_0x9d06cbafa865037a01d322d3f4222fa3e04e5488": 4,
+  "fam:smartbugs_unchecked_low_level_calls_0xa1fceeff3acc57d257b917e30c4df661401d6431": 2,
+  "fam:smartbugs_unchecked_low_level_calls_0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6": 4,
+  "fam:smartbugs_unchecked_low_level_calls_0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0xb620cee6b52f96f3c6b253e6eea556aa2d214a99": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7": 3,
+  "fam:smartbugs_unchecked_low_level_calls_0xe09b1ab8111c2729a76f16de96bc86a7af837928": 4,
+  "fam:smartbugs_unchecked_low_level_calls_0xec329ffc97d75fe03428ae155fc7793431487f63": 0,
+  "fam:smartbugs_unchecked_low_level_calls_0xf29ebe930a539a60279ace72c707cba851a57707": 1,
+  "fam:smartbugs_unchecked_low_level_calls_etherpot_lotto": 0,
+  "fam:smartbugs_unchecked_low_level_calls_king_of_the_ether_throne": 1,
+  "fam:smartbugs_unchecked_low_level_calls_unchecked_return_value": 1,
+  "fam:solidifi_base_1": 4,
+  "fam:solidifi_base_10": 3,
+  "fam:solidifi_base_11": 4,
+  "fam:solidifi_base_12": 3,
+  "fam:solidifi_base_13": 2,
+  "fam:solidifi_base_14": 2,
+  "fam:solidifi_base_16": 1,
+  "fam:solidifi_base_17": 2,
+  "fam:solidifi_base_18": 2,
+  "fam:solidifi_base_19": 1,
+  "fam:solidifi_base_2": 2,
+  "fam:solidifi_base_20": 1,
+  "fam:solidifi_base_21": 3,
+  "fam:solidifi_base_22": 3,
+  "fam:solidifi_base_24": 4,
+  "fam:solidifi_base_25": 2,
+  "fam:solidifi_base_26": 1,
+  "fam:solidifi_base_27": 3,
+  "fam:solidifi_base_28": 0,
+  "fam:solidifi_base_29": 3,
+  "fam:solidifi_base_30": 1,
+  "fam:solidifi_base_31": 4,
+  "fam:solidifi_base_32": 3,
+  "fam:solidifi_base_33": 4,
+  "fam:solidifi_base_34": 2,
+  "fam:solidifi_base_35": 3,
+  "fam:solidifi_base_37": 0,
+  "fam:solidifi_base_39": 1,
+  "fam:solidifi_base_4": 1,
+  "fam:solidifi_base_40": 1,
+  "fam:solidifi_base_43": 1,
+  "fam:solidifi_base_45": 0,
+  "fam:solidifi_base_46": 1,
+  "fam:solidifi_base_47": 0,
+  "fam:solidifi_base_5": 0,
+  "fam:solidifi_base_50": 2,
+  "fam:solidifi_base_6": 2,
+  "fam:solidifi_base_7": 4,
+  "fam:solidifi_base_9": 3
+ }
+}

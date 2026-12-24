@@ -1,0 +1,131 @@
+{"seed": 20261202, "expected_initial_state": {"state_digest": "8a5b4757e8f6d7335ce9fbe73fe7e8fe2d424b1f4b35fe0d4f5052475229f009", "raw_state_sha256": "2fe4eb59570f6a0413a1bac00c1505f9e5941cd29a72ef881fe66518d19e6079"}, "equals_explv1_pin": false}
+13:32:59 [INFO] Experiment: iotj_cv_f1_s20261202_centralized | device: cpu
+13:32:59 [INFO] Mode: {'model': 'function_gat_v3', 'training_evidence': 'unavailable:FunctionGATv3_no_node_attribution', 'aggregation': 'fedavg', 'secure_aggregation': 'off', 'dp_mechanism': 'off', 'chain_backend': 'mock', 'lifecycle_backend': 'mock_json_offchain'}
+13:32:59 [WARNING] CAVEAT: model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.
+13:32:59 [WARNING] CAVEAT: dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.
+13:32:59 [WARNING] CAVEAT: vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked.
+13:32:59 [INFO] Configuration:
+seed: 20261202
+experiment_name: iotj_cv_f1_s20261202_centralized
+output_root: iotj_experiments/runs/cv
+dataset:
+  loader: function_graph_manifest_v3
+  split_dir: iotj_experiments/splits/cv5_fold1
+  num_classes: 4
+  class_names:
+  - clean
+  - reentrancy
+  - arithmetic
+  - timestamp
+  class_weights:
+  - 0.32778895249883955
+  - 2.751298701298701
+  - 3.7101576182136604
+  - 3.1619402985074627
+  selection_split: null
+  evaluate_test: false
+  population: full_training_v1
+  ownership: source_family
+  allocation_clients: 3
+  allocation_seed: 20261126
+  assignment_sha256: 19b7444a364de463679070f99304d7ae8ac643e9ba36c16316383ab600b731a5
+  training_view: pooled
+model:
+  architecture: function_gat_v3
+  representation: fgat-v3.0
+  node_feature_dim: 281
+  num_relations: 16
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 4
+  dropout: 0.2
+  norm: groupnorm
+  norm_groups: 8
+clients:
+  num_clients: 1
+  participation_rate: 1.0
+  data_split: source_family
+federated:
+  rounds: 5
+  local_epochs: 1
+  batch_size: 16
+  learning_rate: 0.001
+  max_steps_per_round: 530
+  fedprox_mu: 0.0
+  init_checkpoint: null
+  allow_unverified_init_checkpoint: false
+privacy:
+  dp_enabled: false
+  secagg_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.0
+aggregation:
+  rule: fedavg
+  f: 1
+attack:
+  client_attack_enabled: false
+  malicious_ratio: 0.0
+  attack_type: sign_flip
+  aggregator_dishonest: false
+  dishonest_evidence: false
+blockchain:
+  num_validators: 4
+  quorum: 3
+  backend: mock
+  ledger_filename: chain_ledger.json
+  private_key: ''
+
+13:33:08 [INFO] Run provenance: iotj_experiments/runs/cv/iotj_cv_f1_s20261202_centralized/run_provenance.json (confirmatory=False; split not confirmatory-eligible: grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure; dataset.population='full_training_v1' (exploratory_protocol_v1): exploratory, not confirmatory)
+13:33:08 [INFO] Malicious clients: none
+13:33:08 [INFO] Model: {'architecture_identity': {'architecture': 'FunctionGATv3', 'architecture_version': '2', 'representation': 'fgat-v3.0', 'node_feature_dim': 281, 'num_relations': 16, 'num_classes': 4, 'hidden_dim': 128, 'num_heads': 4, 'dropout': 0.2, 'num_layers': 4, 'norm': 'groupnorm', 'norm_groups': 8, 'identity_sha256': '92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094'}, 'state_schema': {'num_tensors': 222, 'num_parameters': 1464964, 'dtypes': {'torch.float32': 222}, 'buffers': [], 'state_schema_sha256': 'c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c'}, 'evidence_status': 'unavailable:FunctionGATv3_no_node_attribution', 'evidence_policy': 'function_gat_v3'}
+13:33:08 [INFO] Initial model identity: {'state_digest': '8a5b4757e8f6d7335ce9fbe73fe7e8fe2d424b1f4b35fe0d4f5052475229f009', 'raw_state_sha256': '2fe4eb59570f6a0413a1bac00c1505f9e5941cd29a72ef881fe66518d19e6079', 'origin': 'init_random', 'accepted_round': None, 'init_checkpoint_sha256': None}
+
+==============================================================================
+  full_training_v1 — iotj_cv_f1_s20261202_centralized: 5 stages, 1 client(s), view=pooled, no evaluation
+==============================================================================
+
+[round 01] training 1 clients ...
+        client_00  update_hash=243f11403ad7  n=8474
+  AGG  global_hash=d90331a65321
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 1/5 INSTALLED  active=d90331a65321
+
+[round 02] training 1 clients ...
+        client_00  update_hash=cc63a5c5e0af  n=8474
+  AGG  global_hash=ebdd32cdc5e5
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 2/5 INSTALLED  active=ebdd32cdc5e5
+
+[round 03] training 1 clients ...
+        client_00  update_hash=b00a6d895abf  n=8474
+  AGG  global_hash=9d768a820220
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 3/5 INSTALLED  active=9d768a820220
+
+[round 04] training 1 clients ...
+        client_00  update_hash=6c6031a9a541  n=8474
+  AGG  global_hash=dcfc9c5bb233
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 4/5 INSTALLED  active=dcfc9c5bb233
+
+[round 05] training 1 clients ...
+        client_00  update_hash=1b37b4da938a  n=8474
+  AGG  global_hash=aaf59f6f788f
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 5/5 INSTALLED  active=aaf59f6f788f
+  COMPLETED: final-stage model aaf59f6f788f (stage 5), checkpoint iotj_experiments/runs/cv/iotj_cv_f1_s20261202_centralized/results/artifacts/global_model_final_stage.pt

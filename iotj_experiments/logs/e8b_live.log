@@ -1,0 +1,25 @@
+== B1
+outcome {'matches': 0, 'of': 16, 'scenarios_run': 0, 'probes_run': 0}
+Traceback (most recent call last):
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_e8b.py", line 199, in <module>
+    main()
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_e8b.py", line 109, in main
+    reg = L.deploy_registry(owner, abi, bytecode, 3, clients={k: s.address for k, s in clients.items()},
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_chain.py", line 209, in deploy_registry
+    assert owner.send(f.registerClient(addr, cid), "register_client")["status"] == 1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_chain.py", line 126, in send
+    self.w3.eth.send_raw_transaction(raw)
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/eth/eth.py", line 396, in send_raw_transaction
+    return self._send_raw_transaction(transaction)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/module.py", line 75, in caller
+    result = w3.manager.request_blocking(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/manager.py", line 330, in request_blocking
+    return self.formatted_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/manager.py", line 293, in formatted_response
+    raise ValueError(error)
+ValueError: {'code': -32000, 'message': 'insufficient funds for gas * price + value: balance 0, tx cost 1146500, overshot 1146500'}

@@ -1,0 +1,14 @@
+date_utc: 2026-12-14T05:39:51Z
+ 14:39:51 up 20 days, 20:10,  1 user,  load average: 3.13, 3.43, 2.84
+--- nvidia-smi
+NVIDIA GeForce RTX 3090, 100 %, 4857 MiB, 67, 383.39 W
+2963419, /home/digiserver/Desktop/Lightweight Cross-Chain Smart Contract Vulnerability & Honeypot Detection/.venv/bin/python, 4584 MiB
+--- top cpu
+%CPU USER     COMMAND
+ 100 digiser+ python
+21.8 digiser+ _TeamViewer_Des
+16.5 whoopsie whoopsie
+16.1 root     kubelite
+ 8.8 root     k8s-dqlite
+ 4.8 digiser+ gvfs-udisks2-vo
+ 4.8 root     _teamviewerd

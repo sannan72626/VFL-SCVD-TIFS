@@ -1,0 +1,162 @@
+{"seed": 20261124, "expected_initial_state": {"state_digest": "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd", "raw_state_sha256": "4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9"}, "rule": "krum", "attack": "sign_flip"}
+04:08:12 [INFO] Experiment: iotj_e11_f2_krum_sign_flip | device: cpu
+04:08:12 [INFO] Mode: {'model': 'function_gat_v3', 'training_evidence': 'unavailable:FunctionGATv3_no_node_attribution', 'aggregation': 'krum', 'secure_aggregation': 'off', 'dp_mechanism': 'off', 'chain_backend': 'mock', 'lifecycle_backend': 'mock_json_offchain'}
+04:08:12 [WARNING] CAVEAT: model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.
+04:08:12 [WARNING] CAVEAT: dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.
+04:08:12 [WARNING] CAVEAT: vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked.
+04:08:12 [WARNING] CAVEAT: E11 exploratory: FunctionGATv3 run outside the integrated combination (aggregation rule and/or client attack relaxed by scripts/iotj_e11_run.py; all other v3/full_training_v1 checks applied). Not confirmatory.
+04:08:12 [INFO] Configuration:
+seed: 20261124
+experiment_name: iotj_e11_f2_krum_sign_flip
+output_root: iotj_experiments/runs/e11
+dataset:
+  loader: function_graph_manifest_v3
+  split_dir: iotj_experiments/splits/cv5_fold2
+  num_classes: 4
+  class_names:
+  - clean
+  - reentrancy
+  - arithmetic
+  - timestamp
+  class_weights:
+  - 0.3413015555872699
+  - 2.8470238095238094
+  - 2.8102232667450058
+  - 2.755184331797235
+  selection_split: null
+  evaluate_test: false
+  population: full_training_v1
+  ownership: source_family
+  allocation_clients: 6
+  allocation_seed: 20261126
+  assignment_sha256: eac4b1dfba03ea767256ef232f39799b6f81e954e7eadd588ce90a58efc16ea6
+  training_view: all_clients
+model:
+  architecture: function_gat_v3
+  representation: fgat-v3.0
+  node_feature_dim: 281
+  num_relations: 16
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 4
+  dropout: 0.2
+  norm: groupnorm
+  norm_groups: 8
+clients:
+  num_clients: 6
+  participation_rate: 1.0
+  data_split: source_family
+federated:
+  rounds: 5
+  local_epochs: 1
+  batch_size: 16
+  learning_rate: 0.001
+  max_steps_per_round: 598
+  fedprox_mu: 0.0
+  init_checkpoint: null
+  allow_unverified_init_checkpoint: false
+privacy:
+  dp_enabled: false
+  secagg_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.0
+aggregation:
+  rule: krum
+  f: 1
+attack:
+  client_attack_enabled: true
+  malicious_ratio: 0.16666666666666666
+  attack_type: sign_flip
+  aggregator_dishonest: false
+  dishonest_evidence: false
+blockchain:
+  num_validators: 4
+  quorum: 3
+  backend: mock
+  ledger_filename: chain_ledger.json
+  private_key: ''
+
+04:08:21 [INFO] Run provenance: iotj_experiments/runs/e11/iotj_e11_f2_krum_sign_flip/run_provenance.json (confirmatory=False; split not confirmatory-eligible: grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure; dataset.population='full_training_v1' (exploratory_protocol_v1): exploratory, not confirmatory)
+04:08:21 [INFO] Malicious clients: ['client_00']
+04:08:21 [INFO] Model: {'architecture_identity': {'architecture': 'FunctionGATv3', 'architecture_version': '2', 'representation': 'fgat-v3.0', 'node_feature_dim': 281, 'num_relations': 16, 'num_classes': 4, 'hidden_dim': 128, 'num_heads': 4, 'dropout': 0.2, 'num_layers': 4, 'norm': 'groupnorm', 'norm_groups': 8, 'identity_sha256': '92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094'}, 'state_schema': {'num_tensors': 222, 'num_parameters': 1464964, 'dtypes': {'torch.float32': 222}, 'buffers': [], 'state_schema_sha256': 'c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c'}, 'evidence_status': 'unavailable:FunctionGATv3_no_node_attribution', 'evidence_policy': 'function_gat_v3'}
+04:08:21 [INFO] Initial model identity: {'state_digest': '61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd', 'raw_state_sha256': '4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9', 'origin': 'init_random', 'accepted_round': None, 'init_checkpoint_sha256': None}
+
+==============================================================================
+  full_training_v1 — iotj_e11_f2_krum_sign_flip: 5 stages, 6 client(s), view=all_clients, no evaluation
+==============================================================================
+
+[round 01] training 6 clients ...
+  *MAL* client_00  update_hash=8093815ae7e2  n=1592
+        client_01  update_hash=40a0e4a9715d  n=1592
+        client_02  update_hash=714ed690b95c  n=1607
+        client_03  update_hash=2da88ae42441  n=1608
+        client_04  update_hash=7972d22a85b0  n=1613
+        client_05  update_hash=b1b7d0b364eb  n=1554
+  KRUM selected (4/6): client_02, client_03, client_01, client_05
+  AGG  global_hash=c6a9e0b74846
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 1/5 INSTALLED  active=c6a9e0b74846
+
+[round 02] training 6 clients ...
+  *MAL* client_00  update_hash=bd9d5b30afd2  n=1592
+        client_01  update_hash=acdaa87d95d8  n=1592
+        client_02  update_hash=edcc878a6b2a  n=1607
+        client_03  update_hash=4628bb3a4d9a  n=1608
+        client_04  update_hash=f2b4b32069db  n=1613
+        client_05  update_hash=ca3d06d7025d  n=1554
+  KRUM selected (4/6): client_02, client_05, client_03, client_01
+  AGG  global_hash=fad5833bae41
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 2/5 INSTALLED  active=fad5833bae41
+
+[round 03] training 6 clients ...
+  *MAL* client_00  update_hash=6a8d0c3e4340  n=1592
+        client_01  update_hash=cdf99f5c86a3  n=1592
+        client_02  update_hash=a71a8a2596f8  n=1607
+        client_03  update_hash=23daa17e348e  n=1608
+        client_04  update_hash=55d7a3f6a98e  n=1613
+        client_05  update_hash=84c7a0f7d8b5  n=1554
+  KRUM selected (4/6): client_03, client_05, client_02, client_01
+  AGG  global_hash=a1eb8974a384
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 3/5 INSTALLED  active=a1eb8974a384
+
+[round 04] training 6 clients ...
+  *MAL* client_00  update_hash=c7e5ed7068ca  n=1592
+        client_01  update_hash=c973ac9390ed  n=1592
+        client_02  update_hash=3b810a82c94f  n=1607
+        client_03  update_hash=16cb50abb160  n=1608
+        client_04  update_hash=f8712c704e6f  n=1613
+        client_05  update_hash=0955cffe1f36  n=1554
+  KRUM selected (4/6): client_02, client_04, client_05, client_01
+  AGG  global_hash=336108be5021
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 4/5 INSTALLED  active=336108be5021
+
+[round 05] training 6 clients ...
+  *MAL* client_00  update_hash=f97dedc27a75  n=1592
+        client_01  update_hash=6fb53dc293cd  n=1592
+        client_02  update_hash=1307193961c8  n=1607
+        client_03  update_hash=b70c0047c3bf  n=1608
+        client_04  update_hash=8f5e85f24a93  n=1613
+        client_05  update_hash=16971b5a4b25  n=1554
+  KRUM selected (4/6): client_05, client_02, client_04, client_01
+  AGG  global_hash=1cd81c9feca9
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 5/5 INSTALLED  active=1cd81c9feca9
+  COMPLETED: final-stage model 1cd81c9feca9 (stage 5), checkpoint iotj_experiments/runs/e11/iotj_e11_f2_krum_sign_flip/results/artifacts/global_model_final_stage.pt

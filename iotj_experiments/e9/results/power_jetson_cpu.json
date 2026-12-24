@@ -1,0 +1,46 @@
+{
+ "idle_mw_cooldowns": 6639.024054982818,
+ "n_idle_samples": 291,
+ "runs": {
+  "cpu_t1": {
+   "n": 62,
+   "mean_vdd_in_mw": 7748,
+   "max_vdd_in_mw": 8186,
+   "thr_fn_s": 8.225079410648567,
+   "energy_mJ_per_fn": 942.0,
+   "incr_energy_mJ_per_fn": 134.9,
+   "max_tj_C": 49.281,
+   "mean_gr3d_pct": 0
+  },
+  "cpu_t2": {
+   "n": 69,
+   "mean_vdd_in_mw": 7734,
+   "max_vdd_in_mw": 7867,
+   "thr_fn_s": 7.347089279710784,
+   "energy_mJ_per_fn": 1052.7,
+   "incr_energy_mJ_per_fn": 149.1,
+   "max_tj_C": 49.562,
+   "mean_gr3d_pct": 0
+  },
+  "cpu_t4": {
+   "n": 65,
+   "mean_vdd_in_mw": 7771,
+   "max_vdd_in_mw": 8186,
+   "thr_fn_s": 7.852541963322691,
+   "energy_mJ_per_fn": 989.6,
+   "incr_energy_mJ_per_fn": 144.2,
+   "max_tj_C": 49.781,
+   "mean_gr3d_pct": 0
+  },
+  "cpu_t6": {
+   "n": 65,
+   "mean_vdd_in_mw": 7785,
+   "max_vdd_in_mw": 8027,
+   "thr_fn_s": 7.845761629479731,
+   "energy_mJ_per_fn": 992.3,
+   "incr_energy_mJ_per_fn": 146.1,
+   "max_tj_C": 50.093,
+   "mean_gr3d_pct": 0
+  }
+ }
+}

@@ -1,0 +1,724 @@
+{
+ "frozen_utc": "2026-12-23T18:21:54Z",
+ "files": [
+  {
+   "repo": "Thegaram/device-rental-platform",
+   "commit": "b4b76eb9b8a23bcced17bcbb4183f69ca1f87da2",
+   "license": "MIT",
+   "path": "src/truffle/contracts/DeviceContract.sol",
+   "bytes": 10763,
+   "sha256": "85cb47d1034faba2a6f0986f5a2f9362558e60fc98e935ff09a25faa34b94920",
+   "pragma": "^0.4.17",
+   "corpus_path": "iotj_experiments/e12/corpus/Thegaram__device-rental-platform/src/truffle/contracts/DeviceContract.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/DoorEndPoint.sol",
+   "bytes": 1371,
+   "sha256": "5fd2df7f32c08baf391c71decad49a4588d5576bf9b3bc22d44cb5809860a10f",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/DoorEndPoint.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/Employee.sol",
+   "bytes": 1497,
+   "sha256": "068794b909b95ea28e69d711d3ba87cdcb1df23ff0b972fd62c124d2a87182fa",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/Employee.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/EmployeeManagment.sol",
+   "bytes": 2843,
+   "sha256": "e9d3f2eb2f61367905d36e49611659f41cb608c67bbff074d50a372d1dcceacb",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/EmployeeManagment.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/EndPointBase.sol",
+   "bytes": 1968,
+   "sha256": "596d27059c871cfd3edab6237d849b2d81dcf1008c1aefa98a5014c5c6552a56",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/EndPointBase.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/LightsController.sol",
+   "bytes": 4043,
+   "sha256": "33fed5cbb1991f7db5b63b6ba506f03c7c66ab67efea750e5e8157ceaafb6505",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/LightsController.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/NetEndPoint.sol",
+   "bytes": 1310,
+   "sha256": "8cdec47f0d120c82c6db5c347e08d72ddfa047654dc192634fea7793b2dc8c4c",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/NetEndPoint.sol"
+  },
+  {
+   "repo": "yaronhb/smartcontract_iot_mng-org_poc",
+   "commit": "0fb19820b7b66323a7497a66fa59c2fa0d493503",
+   "license": "none",
+   "path": "smart-contracts/contracts/Ticket.sol",
+   "bytes": 222,
+   "sha256": "833fb7f58f01a70a8391155a95a19a676f5f5cdfd37ac2185b37616edf28c81a",
+   "pragma": ">= 0.8.13",
+   "corpus_path": "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/Ticket.sol"
+  },
+  {
+   "repo": "tiwariadarsh/Secure-IoT-Data-Access-Management-System-using-Blockchain",
+   "commit": "f6a29bea1754a89f70501e534aa5d17ce5d65378",
+   "license": "none",
+   "path": "FIoT code/contracts/Authentication.sol",
+   "bytes": 965,
+   "sha256": "2dece28e193c8e94ac6e44fddde02b28ddc023e7ef65d0f924cdc1e2d11fbc1c",
+   "pragma": ">=0.5.16",
+   "corpus_path": "iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/Authentication.sol"
+  },
+  {
+   "repo": "tiwariadarsh/Secure-IoT-Data-Access-Management-System-using-Blockchain",
+   "commit": "f6a29bea1754a89f70501e534aa5d17ce5d65378",
+   "license": "none",
+   "path": "FIoT code/contracts/SuperChat.sol",
+   "bytes": 628,
+   "sha256": "05a0a241b8c9122359e800ad0c81b76f865fe19ea07d3cbad1b1e4a23b05f01a",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/SuperChat.sol"
+  },
+  {
+   "repo": "tiwariadarsh/Secure-IoT-Data-Access-Management-System-using-Blockchain",
+   "commit": "f6a29bea1754a89f70501e534aa5d17ce5d65378",
+   "license": "none",
+   "path": "FIoT code/contracts/VideoUpload.sol",
+   "bytes": 2216,
+   "sha256": "4b88f4a7ff53ebe97b7907602c44134474617c0a2f6836c91f01025f7477fea0",
+   "pragma": ">=0.5.16",
+   "corpus_path": "iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/VideoUpload.sol"
+  },
+  {
+   "repo": "chronicled/open-registry-ethereum",
+   "commit": "153f83485eba6e151d15df191c12c24067b12407",
+   "license": "NOASSERTION",
+   "path": "contracts/Registrar.sol",
+   "bytes": 4406,
+   "sha256": "3948fd7ac4fb7c61b377a71397cb8c0fe6fe5f653887be479f8e5815404089f9",
+   "pragma": null,
+   "corpus_path": "iotj_experiments/e12/corpus/chronicled__open-registry-ethereum/contracts/Registrar.sol"
+  },
+  {
+   "repo": "chronicled/open-registry-ethereum",
+   "commit": "153f83485eba6e151d15df191c12c24067b12407",
+   "license": "NOASSERTION",
+   "path": "contracts/Registry.sol",
+   "bytes": 21306,
+   "sha256": "08f46037a5e62b64836149bc24bd7afab9b24e1377216e560872f75997345808",
+   "pragma": null,
+   "corpus_path": "iotj_experiments/e12/corpus/chronicled__open-registry-ethereum/contracts/Registry.sol"
+  },
+  {
+   "repo": "ssimunic/iot-device-management",
+   "commit": "cdd34d2aa20acd4475b1430036cf66a49f6d3f82",
+   "license": "AGPL-3.0",
+   "path": "contracts/DeviceManager.sol",
+   "bytes": 12960,
+   "sha256": "021da865f3746f7d66cfdf19e4c71d568e7189a644b6dc27c766f136f13ffcd4",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/ssimunic__iot-device-management/contracts/DeviceManager.sol"
+  },
+  {
+   "repo": "song-guo/sharemud",
+   "commit": "80cd8a67414f9cb0bf6a540c9e2620754beeb7d8",
+   "license": "none",
+   "path": "shareMUD.sol",
+   "bytes": 10331,
+   "sha256": "d7f7807fd25cabeccbe5bc2e02b524430ba05d6cbcf3a0ed0ffe4c0416f1bf4c",
+   "pragma": ">= 0.8.18",
+   "corpus_path": "iotj_experiments/e12/corpus/song-guo__sharemud/shareMUD.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/misc/AbstractAmbix.sol",
+   "bytes": 3840,
+   "sha256": "f24bddf1e130c0aee5900aea322154ca45fd290b701b7b0ef1a12e58b73edb93",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/AbstractAmbix.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/misc/DutchAuction.sol",
+   "bytes": 6780,
+   "sha256": "2e4e2a5d4e4f73c057fe0101d13174b8aa98abc6b9a88139cc614c9b30abdb3f",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/DutchAuction.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/misc/KycAmbix.sol",
+   "bytes": 496,
+   "sha256": "a868f73b2af410e4084d1cb7a4dab3a0914e3cf3dbe9c43a4c5aad59f4eba670",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/KycAmbix.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/misc/PublicAmbix.sol",
+   "bytes": 260,
+   "sha256": "62eeaa90f39f4354dabf287abbb632ae2c1c2e832ce83357fc8556a3866dc8fd",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/PublicAmbix.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/misc/SharedCode.sol",
+   "bytes": 650,
+   "sha256": "dc0af1d76cc318026538a5adcafa7c0ffb749204dce47733e1b597b633460d65",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/SharedCode.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/misc/SingletonHash.sol",
+   "bytes": 471,
+   "sha256": "8c73812b520c013a8b41a7d51b60a35d1ce7937d7a0c1f3bfdaf979f52c3795f",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/SingletonHash.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/robonomics/Factory.sol",
+   "bytes": 6306,
+   "sha256": "17662c5f076a487ebfa4f1d3f6938a000aaf7c3add332715c35a1e0ffb1a1804",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Factory.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/robonomics/Liability.sol",
+   "bytes": 4049,
+   "sha256": "091abee858d712fe5276cbe445577ffc0df1df0a90df742420577a3dc304656b",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Liability.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/robonomics/Lighthouse.sol",
+   "bytes": 4944,
+   "sha256": "fc898b993362df5aa13011bc46140c41d59bfbabee94d845da6f74d50cd3e749",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Lighthouse.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/robonomics/XRT.sol",
+   "bytes": 444,
+   "sha256": "a43ccd31ce7f909c4da551d540ec60d35ba205a4cf3434b0beb9daeea377db3c",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/XRT.sol"
+  },
+  {
+   "repo": "Robonomics/robonomics_contracts",
+   "commit": "32e983584a4bad7cb20490eaf802feba373e1c68",
+   "license": "BSD-3-Clause",
+   "path": "contracts/robonomics/validator/CancellationValidator.sol",
+   "bytes": 1390,
+   "sha256": "e9d6bee878b6ff059a5283929fff40ba68c29a6f51454c7bdfbca425990191ea",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/validator/CancellationValidator.sol"
+  },
+  {
+   "repo": "shuzang/BBRAC",
+   "commit": "a6163baaa0c44a743fcf3a842a3471592ccb6abd",
+   "license": "none",
+   "path": "contracts/AccessControl.sol",
+   "bytes": 15950,
+   "sha256": "86251ac2ed6a73be5694749e7d3794101321194ae44f9f0aaa39d172b77c8a8a",
+   "pragma": ">0.6.0 <0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/AccessControl.sol"
+  },
+  {
+   "repo": "shuzang/BBRAC",
+   "commit": "a6163baaa0c44a743fcf3a842a3471592ccb6abd",
+   "license": "none",
+   "path": "contracts/Management.sol",
+   "bytes": 10542,
+   "sha256": "4a4c76cc49733059916c6feb2b8c2a409cb391698483eaf566409bbbc7b78de7",
+   "pragma": ">0.6.0 <0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/Management.sol"
+  },
+  {
+   "repo": "shuzang/BBRAC",
+   "commit": "a6163baaa0c44a743fcf3a842a3471592ccb6abd",
+   "license": "none",
+   "path": "contracts/Reputation.sol",
+   "bytes": 7001,
+   "sha256": "4d1fd740d0dc7a6b1bc7b1fc3b26768ee698574f3a63ab6e2eba79610b217f3c",
+   "pragma": ">0.6.0 <0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/Reputation.sol"
+  },
+  {
+   "repo": "SiddharthJoy/blockchain-based-access-control-with-two-factor-authentication",
+   "commit": "0b97155c07cb08739c0ed7719e333fed067a970f",
+   "license": "none",
+   "path": "access_control.sol",
+   "bytes": 7923,
+   "sha256": "3a5f6d6d4186d5dc89ff2ce2c5f3b0157a72244ad9af68296435c6b4c172d346",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/SiddharthJoy__blockchain-based-access-control-with-two-factor-authentication/access_control.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/Project.sol",
+   "bytes": 5106,
+   "sha256": "d0191b89fef44efa944eb2c781abf497987cdf20e541cdd453d298cc239271c8",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/Project.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/ProjectRegistry.sol",
+   "bytes": 825,
+   "sha256": "6a087a89e46e3923177e94679939a2909ccb343de6aa304a847f784cb0c32910",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ProjectRegistry.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/UniversalFactory.sol",
+   "bytes": 1132,
+   "sha256": "1c3bd0953b9e726fe303d65590ec9776a3786853252746d019e03a5415d346c3",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/UniversalFactory.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/UniversalFactoryV2.sol",
+   "bytes": 1140,
+   "sha256": "a0947c40d8fb522541a1c2673b1dadedb617cdc6c4a3a3a1070f87e04092810e",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/UniversalFactoryV2.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/examples/DeviceNFT.sol",
+   "bytes": 2622,
+   "sha256": "06057f1a757c38072fb5ca73a59afaba7764957b2af718f84fea623530e20232",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/examples/DeviceNFT.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/examples/DummyDeviceGauge.sol",
+   "bytes": 830,
+   "sha256": "2139486fa0a5d800f9a609d9e175e71d5602bc6875ad918093c5ba620493f410",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/examples/DummyDeviceGauge.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/ioID.sol",
+   "bytes": 5165,
+   "sha256": "3e4c1c21fbad991457f7ff6d03662d761f9706ec913e2aad840f47a7c2f661cc",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioID.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/ioIDRegistry.sol",
+   "bytes": 7568,
+   "sha256": "52d371ff430f6c626b9319674d1fe371bc8f00f70ae4e5a711874dfd9c2964d7",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioIDRegistry.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/ioIDStore.sol",
+   "bytes": 4419,
+   "sha256": "42c3859d958ff73f9d2df00b87f257214e95f776ff2d1f3b50af06d56b15d5b4",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioIDStore.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/libraries/LinkedAddressList.sol",
+   "bytes": 1745,
+   "sha256": "79241eb9a90c72f1ef3b62951c6c960130600d4ac2936ecf684bf60976c81ee1",
+   "pragma": "0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/libraries/LinkedAddressList.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/proxies/VerifyingProxy.sol",
+   "bytes": 7581,
+   "sha256": "da04fc3b633ea9a2e8a475e66bb8ab63deb8498e6555a22d08a2bf171175e1e0",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/proxies/VerifyingProxy.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/proxies/VerifyingProxyV2.sol",
+   "bytes": 8353,
+   "sha256": "e0eeb4c0257e612f2a118ac5c9bb8e89a29614fccfbe03693928fd8768de358f",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/proxies/VerifyingProxyV2.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/resolvers/BaseResolver.sol",
+   "bytes": 548,
+   "sha256": "808d7fd93e5dbdba2ac60eb10924ee4dc2b04cba3ea6bd56560a032d1d1fa853",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/BaseResolver.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/resolvers/ProfileResolver.sol",
+   "bytes": 1057,
+   "sha256": "5740992b59c4b23ee8710a8fa6c411f4a41344b9e56c5df0bf063d0fd0a43f96",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/ProfileResolver.sol"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "contracts/resolvers/PublicResolver.sol",
+   "bytes": 625,
+   "sha256": "7ea7c7e160d19698689c10af9644a2311b7020dfcb5b7fb073195d1388144edb",
+   "pragma": "^0.8.19",
+   "corpus_path": "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/PublicResolver.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Rolable.sol",
+   "bytes": 1043,
+   "sha256": "9ab0d9c80a6c154f6e62599ebb4579488b1e9d75dc3d78622fa72067f7e70870",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Rolable.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Roles/Consumer.sol",
+   "bytes": 1931,
+   "sha256": "0f2bac456bbf57ed57715292d3a98dc13123335e7334ac4b7385a67d22c7fee8",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Consumer.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Roles/Designer.sol",
+   "bytes": 2148,
+   "sha256": "367b03e04a9c970e1f77665874bab87ceaef1e8b5da7fc0175fcf17640bde26a",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Designer.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Roles/Distributor.sol",
+   "bytes": 1593,
+   "sha256": "d3228d70bbfdae2f1d67bb019740262e040473e24a8c2965450d79cb0e530c39",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Distributor.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Roles/Manufacturer.sol",
+   "bytes": 1629,
+   "sha256": "aea8e59c1ea80182fad039f2ac437fa9697b028aac28393d31450a51b245ffee",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Manufacturer.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Roles/Regulator.sol",
+   "bytes": 1524,
+   "sha256": "5149b35f3be54e7923095c4e4caffe794456d80b46141b46f3d3fe0fd99987e1",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Regulator.sol"
+  },
+  {
+   "repo": "sandrasprasad/IoT-driven-blockchain-platform-for-drug-supply-chain-transparency",
+   "commit": "5c4da11041ff260b62605c4bb2735098ebf56f8c",
+   "license": "MIT",
+   "path": "contracts/AccessControl/Roles/Retailer.sol",
+   "bytes": 1496,
+   "sha256": "557a06d62cfe580ac85e58a3a3ed73d6ebd43f15823f8035a75e4109df67fcef",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Retailer.sol"
+  },
+  {
+   "repo": "buraqkhan/Medical-IOT-SmartContract",
+   "commit": "18071a5df1a012d06301840a0c7e02833a69315b",
+   "license": "none",
+   "path": "contracts/MedicalIOT.sol",
+   "bytes": 1750,
+   "sha256": "3e2b50a5be7bcbf8960a752b25574047169a13f7bf9c1e085c099c17e8bba9cd",
+   "pragma": ">=0.7.0 <0.9.0",
+   "corpus_path": "iotj_experiments/e12/corpus/buraqkhan__Medical-IOT-SmartContract/contracts/MedicalIOT.sol"
+  },
+  {
+   "repo": "rokibulroni/IoTSecurityBlockchain",
+   "commit": "5661a144d3c10f7bea23ba263f9bc1d31cac3ff6",
+   "license": "none",
+   "path": "contracts/IoTSecurity.sol",
+   "bytes": 1784,
+   "sha256": "55b5ae5bd609af32ebea1f3b07e07337bb1d93f40f0f3d72dfefac718cb8dcb7",
+   "pragma": "^0.8.0",
+   "corpus_path": "iotj_experiments/e12/corpus/rokibulroni__IoTSecurityBlockchain/contracts/IoTSecurity.sol"
+  },
+  {
+   "repo": "iagotd/edge-chain",
+   "commit": "d1eda0a7103752a557b6ddb3b4ec0f353065c9c4",
+   "license": "none",
+   "path": "edge-chain/contracts/EdgeChain.sol",
+   "bytes": 3197,
+   "sha256": "65a695691b5b17a10f7eb12bd8c7b3c8329fa752a7a2d9536a1cd207cdb3bd25",
+   "pragma": ">=0.4.22 <0.6.0",
+   "corpus_path": "iotj_experiments/e12/corpus/iagotd__edge-chain/edge-chain/contracts/EdgeChain.sol"
+  },
+  {
+   "repo": "GodwinOkwuibe/Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform",
+   "commit": "fec21402860bd11e7568908968291ea69f643781",
+   "license": "none",
+   "path": "Clearing.sol",
+   "bytes": 1469,
+   "sha256": "407550b60e83c15adbf13b3c72ad9a0831f31045fcd606b4903fead059055b03",
+   "pragma": "^0.4.25",
+   "corpus_path": "iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Clearing.sol"
+  },
+  {
+   "repo": "GodwinOkwuibe/Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform",
+   "commit": "fec21402860bd11e7568908968291ea69f643781",
+   "license": "none",
+   "path": "Double-sidedAuction.sol",
+   "bytes": 13119,
+   "sha256": "8061b1478bff41d3cf2dd03935ac5fee6f86ce1e123d567d273f679be5ec74a4",
+   "pragma": "^0.4.25",
+   "corpus_path": "iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Double-sidedAuction.sol"
+  },
+  {
+   "repo": "GodwinOkwuibe/Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform",
+   "commit": "fec21402860bd11e7568908968291ea69f643781",
+   "license": "none",
+   "path": "Peer-to-peerEnergy.sol",
+   "bytes": 34855,
+   "sha256": "f15f9f892cf0bd609cac9919d8128f6810351e75dba5b687d2b82e46670be0a2",
+   "pragma": "^0.4.25",
+   "corpus_path": "iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Peer-to-peerEnergy.sol"
+  },
+  {
+   "repo": "BEC2020/GridMix",
+   "commit": "164a588aa916c68817c560b89d28752ed69c6280",
+   "license": "none",
+   "path": "gridmix-sol/gridMix.sol",
+   "bytes": 23742,
+   "sha256": "01f7232a87087d5fbadb54411236f4ba7e172a83a49694694f2060e068c4efa4",
+   "pragma": "^0.6.12",
+   "corpus_path": "iotj_experiments/e12/corpus/BEC2020__GridMix/gridmix-sol/gridMix.sol"
+  },
+  {
+   "repo": "Yassin-MT/EETP",
+   "commit": "3c7ad0d5c6b77d31be391546a24fe7107f734351",
+   "license": "MIT",
+   "path": "EETP.sol",
+   "bytes": 2073,
+   "sha256": "a81939b5e5b80ea8f86fe1a735708723550e1bdadb5dd2a80c018c25fab39b21",
+   "pragma": ">=0.5.0 <0.6.0",
+   "corpus_path": "iotj_experiments/e12/corpus/Yassin-MT__EETP/EETP.sol"
+  },
+  {
+   "repo": "changchaishi/et-smart-contract-truffle",
+   "commit": "beb150fe4d82755d6e44bb2d2ac9a4c2d7dec7ab",
+   "license": "none",
+   "path": "contracts/EnergyTrading.sol",
+   "bytes": 20949,
+   "sha256": "7a07e49e1a1cc4ba9c1638ea48999577341ba90aeec3590ce7a8dbf60efaa4c8",
+   "pragma": ">=0.5.0 <0.7.0",
+   "corpus_path": "iotj_experiments/e12/corpus/changchaishi__et-smart-contract-truffle/contracts/EnergyTrading.sol"
+  },
+  {
+   "repo": "changchaishi/et-smart-contract-truffle",
+   "commit": "beb150fe4d82755d6e44bb2d2ac9a4c2d7dec7ab",
+   "license": "none",
+   "path": "contracts/EnergyTradingLite.sol",
+   "bytes": 4401,
+   "sha256": "67b1acef689f8586f8e89bd3880ffbb7462619ad02924b8a86587c9a7a946dca",
+   "pragma": ">=0.5.0 <0.7.0",
+   "corpus_path": "iotj_experiments/e12/corpus/changchaishi__et-smart-contract-truffle/contracts/EnergyTradingLite.sol"
+  },
+  {
+   "repo": "aalaoui12/energy-trading",
+   "commit": "1106bfa136c0197bda5c12bae044e3fe0113e6e4",
+   "license": "none",
+   "path": "contracts/marketplace.sol",
+   "bytes": 860,
+   "sha256": "2c134350dac6fbbf212fccc5eba0ac74ef252e0287e6a209a5030c313aecd649",
+   "pragma": ">=0.7.0 <0.9.0",
+   "corpus_path": "iotj_experiments/e12/corpus/aalaoui12__energy-trading/contracts/marketplace.sol"
+  },
+  {
+   "repo": "aalaoui12/energy-trading",
+   "commit": "1106bfa136c0197bda5c12bae044e3fe0113e6e4",
+   "license": "none",
+   "path": "contracts/registeruser.sol",
+   "bytes": 451,
+   "sha256": "32c84250b889d0952d53ff27ea7cd48cdb862adbc7968af353e9d0e33dee44df",
+   "pragma": ">=0.7.0 <0.9.0",
+   "corpus_path": "iotj_experiments/e12/corpus/aalaoui12__energy-trading/contracts/registeruser.sol"
+  },
+  {
+   "repo": "tzi21/p2p-energy-trading-smart-contracts",
+   "commit": "e949c8bd173e9b2e47a7802b168decefac8d6058",
+   "license": "none",
+   "path": "buyer.sol",
+   "bytes": 7848,
+   "sha256": "35c4a7c4552716b380cc8f3107f50ab68825adaa82a07efb88ccfecbd6ce03fa",
+   "pragma": ">=0.7.0 <0.9.0",
+   "corpus_path": "iotj_experiments/e12/corpus/tzi21__p2p-energy-trading-smart-contracts/buyer.sol"
+  },
+  {
+   "repo": "tzi21/p2p-energy-trading-smart-contracts",
+   "commit": "e949c8bd173e9b2e47a7802b168decefac8d6058",
+   "license": "none",
+   "path": "seller.sol",
+   "bytes": 8256,
+   "sha256": "3050e47a2dfcddcbf031a6e77787490548ff8c12f41ad47acd0e24f40686f55c",
+   "pragma": ">=0.7.0 <0.9.0",
+   "corpus_path": "iotj_experiments/e12/corpus/tzi21__p2p-energy-trading-smart-contracts/seller.sol"
+  },
+  {
+   "repo": "BlockInfinity/SmartMeterSignatureVerification",
+   "commit": "ce7c162d822e31887b342675340aa81247e28614",
+   "license": "GPL-3.0",
+   "path": "Verify.sol",
+   "bytes": 1819,
+   "sha256": "877ff06cbbfb821e054c971135fbfc33784de9d34a4c7043371e3d7325c696b0",
+   "pragma": "^0.5.0",
+   "corpus_path": "iotj_experiments/e12/corpus/BlockInfinity__SmartMeterSignatureVerification/Verify.sol"
+  },
+  {
+   "repo": "Ellops/solargrid-p2p",
+   "commit": "e5c24ed14f0aefe31039d07b9dc5baa597a7ea20",
+   "license": "none",
+   "path": "contracts/SolarDAO.sol",
+   "bytes": 918,
+   "sha256": "5a20954523e65d42cdbe29f7de2284abf4eabd779a84f8e541c43f05a268554a",
+   "pragma": "^0.8.20",
+   "corpus_path": "iotj_experiments/e12/corpus/Ellops__solargrid-p2p/contracts/SolarDAO.sol"
+  },
+  {
+   "repo": "Ellops/solargrid-p2p",
+   "commit": "e5c24ed14f0aefe31039d07b9dc5baa597a7ea20",
+   "license": "none",
+   "path": "contracts/SolarStaking.sol",
+   "bytes": 1336,
+   "sha256": "108bdd0ad9d513e72bfd62a548e45523d886cec2e34e8cb05e586bb969acf875",
+   "pragma": "^0.8.20",
+   "corpus_path": "iotj_experiments/e12/corpus/Ellops__solargrid-p2p/contracts/SolarStaking.sol"
+  }
+ ],
+ "excluded_after_download": [
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "proxy/ProxyAdmin.sol",
+   "bytes": 34027,
+   "sha256": "073c13ccf6f38cc7da55fa89fe50b7dfcdd9d279ec731135cbfe4e81a4c1b357",
+   "reason": "vendored flattened OpenZeppelin library"
+  },
+  {
+   "repo": "iotexproject/ioID-contracts",
+   "commit": "b94ad092b84f83fba068ed83bc28b72dd6f2cc4f",
+   "license": "none",
+   "path": "proxy/TransparentUpgradeableProxy.sol",
+   "bytes": 34027,
+   "sha256": "76f3544061242890d3fa83bad10f4e50b1b726b95c4972abe21d9b7a2d5d1555",
+   "reason": "vendored flattened OpenZeppelin library"
+  },
+  {
+   "repo": "iagotd/edge-chain",
+   "commit": "d1eda0a7103752a557b6ddb3b4ec0f353065c9c4",
+   "license": "none",
+   "path": "edge-chain/contracts/HelloWorld.sol",
+   "bytes": 799,
+   "sha256": "911e91e59e74b8ddfe5965732f71b7af1c786fd8c5970650d1f3d6c4db5863c8",
+   "reason": "framework sample contract"
+  }
+ ]
+}

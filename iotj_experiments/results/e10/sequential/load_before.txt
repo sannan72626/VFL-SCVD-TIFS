@@ -1,0 +1,4 @@
+coordinator 2026-12-23T18:03:44Z  03:03:44 up 15 days, 17:53,  2 users,  load average: 0.63, 0.90, 0.50
+pi5  03:03:45 up 9 days, 13:08,  1 user,  load average: 0.30, 0.13, 0.04
+jetson  13:03:45 up 12 days, 10:57,  1 user,  load average: 0.04, 0.03, 0.01
+server  03:03:46 up 30 days,  8:34,  1 user,  load average: 1.70, 2.27, 2.49

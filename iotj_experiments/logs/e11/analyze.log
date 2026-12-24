@@ -1,0 +1,328 @@
+{
+ "missing_runs": [],
+ "P1": {
+  "fedavg_none": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "fedavg_sign_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "fedavg_noise": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "fedavg_label_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_none": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_sign_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_noise": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_label_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  }
+ },
+ "P3": {
+  "none": {
+   "rounds": 25,
+   "client00_excluded": 9,
+   "exclusions_by_client": {
+    "client_00": 9,
+    "client_01": 4,
+    "client_02": 5,
+    "client_03": 7,
+    "client_04": 15,
+    "client_05": 10
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  },
+  "sign_flip": {
+   "rounds": 25,
+   "client00_excluded": 22,
+   "exclusions_by_client": {
+    "client_00": 22,
+    "client_01": 4,
+    "client_02": 2,
+    "client_03": 8,
+    "client_04": 8,
+    "client_05": 6
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  },
+  "noise": {
+   "rounds": 25,
+   "client00_excluded": 25,
+   "exclusions_by_client": {
+    "client_00": 25,
+    "client_01": 2,
+    "client_02": 5,
+    "client_03": 4,
+    "client_04": 8,
+    "client_05": 6
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  },
+  "label_flip": {
+   "rounds": 25,
+   "client00_excluded": 25,
+   "exclusions_by_client": {
+    "client_00": 25,
+    "client_01": 4,
+    "client_02": 2,
+    "client_03": 6,
+    "client_04": 7,
+    "client_05": 6
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  }
+ },
+ "P5": {
+  "fedavg_none": {
+   "runs": 5,
+   "median_sec": 348.7,
+   "max_sec": 478.8
+  },
+  "rule:fedavg": {
+   "runs": 20,
+   "median_sec": 356.3,
+   "max_sec": 798.6
+  },
+  "fedavg_sign_flip": {
+   "runs": 5,
+   "median_sec": 361.1,
+   "max_sec": 507.6
+  },
+  "fedavg_noise": {
+   "runs": 5,
+   "median_sec": 361.7,
+   "max_sec": 583.0
+  },
+  "fedavg_label_flip": {
+   "runs": 5,
+   "median_sec": 344.2,
+   "max_sec": 798.6
+  },
+  "krum_none": {
+   "runs": 5,
+   "median_sec": 351.3,
+   "max_sec": 794.7
+  },
+  "rule:krum": {
+   "runs": 20,
+   "median_sec": 348.45000000000005,
+   "max_sec": 794.7
+  },
+  "krum_sign_flip": {
+   "runs": 5,
+   "median_sec": 351.1,
+   "max_sec": 764.4
+  },
+  "krum_noise": {
+   "runs": 5,
+   "median_sec": 351.3,
+   "max_sec": 433.5
+  },
+  "krum_label_flip": {
+   "runs": 5,
+   "median_sec": 319.6,
+   "max_sec": 420.0
+  }
+ }
+}
+{
+ "fedavg_none": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 1,
+  "client00_rank_hist": {
+   "1": 1,
+   "2": 6,
+   "3": 8,
+   "4": 5,
+   "5": 2,
+   "6": 3
+  },
+  "norm_ratio_median": 1.007,
+  "norm_ratio_min": 0.705,
+  "norm_ratio_max": 1.099
+ },
+ "fedavg_sign_flip": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 1,
+  "client00_rank_hist": {
+   "1": 1,
+   "2": 4,
+   "3": 5,
+   "4": 4,
+   "5": 8,
+   "6": 3
+  },
+  "norm_ratio_median": 0.982,
+  "norm_ratio_min": 0.826,
+  "norm_ratio_max": 1.159
+ },
+ "fedavg_noise": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 25,
+  "client00_rank_hist": {
+   "1": 25
+  },
+  "norm_ratio_median": 396.941,
+  "norm_ratio_min": 359.534,
+  "norm_ratio_max": 448.207
+ },
+ "fedavg_label_flip": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 18,
+  "client00_rank_hist": {
+   "1": 18,
+   "2": 3,
+   "5": 1,
+   "6": 3
+  },
+  "norm_ratio_median": 1.194,
+  "norm_ratio_min": 0.865,
+  "norm_ratio_max": 1.29
+ },
+ "krum_none": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 2,
+  "client00_rank_hist": {
+   "1": 2,
+   "2": 6,
+   "3": 4,
+   "4": 7,
+   "5": 4,
+   "6": 2
+  },
+  "norm_ratio_median": 0.991,
+  "norm_ratio_min": 0.91,
+  "norm_ratio_max": 1.165
+ },
+ "krum_sign_flip": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 1,
+  "client00_rank_hist": {
+   "1": 1,
+   "2": 3,
+   "3": 6,
+   "4": 5,
+   "5": 9,
+   "6": 1
+  },
+  "norm_ratio_median": 0.995,
+  "norm_ratio_min": 0.821,
+  "norm_ratio_max": 1.057
+ },
+ "krum_noise": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 25,
+  "client00_rank_hist": {
+   "1": 25
+  },
+  "norm_ratio_median": 605.081,
+  "norm_ratio_min": 360.356,
+  "norm_ratio_max": 722.702
+ },
+ "krum_label_flip": {
+  "updates": 150,
+  "update_hash_recomputed_ok": 150,
+  "globals_bind_update_hashes": true,
+  "rounds": 25,
+  "client00_largest_norm": 21,
+  "client00_rank_hist": {
+   "1": 21,
+   "5": 1,
+   "6": 3
+  },
+  "norm_ratio_median": 1.358,
+  "norm_ratio_min": 0.865,
+  "norm_ratio_max": 1.539
+ }
+}
+fedavg_none {'macro_f1': 0.712, 'clean_fpr': 0.013, 'vuln_recall_binary': 0.672}
+fedavg_sign_flip {'macro_f1': 0.72, 'clean_fpr': 0.023, 'vuln_recall_binary': 0.721}
+fedavg_noise {'macro_f1': 0.108, 'clean_fpr': 0.811, 'vuln_recall_binary': 0.803}
+fedavg_label_flip {'macro_f1': 0.634, 'clean_fpr': 0.043, 'vuln_recall_binary': 0.721}
+krum_none {'macro_f1': 0.704, 'clean_fpr': 0.016, 'vuln_recall_binary': 0.672}
+krum_sign_flip {'macro_f1': 0.701, 'clean_fpr': 0.016, 'vuln_recall_binary': 0.656}
+krum_noise {'macro_f1': 0.7, 'clean_fpr': 0.014, 'vuln_recall_binary': 0.656}
+krum_label_flip {'macro_f1': 0.704, 'clean_fpr': 0.014, 'vuln_recall_binary': 0.656}
+fedavg_sign_flip - fedavg_none macroF1 0.008 [-0.06, 0.092] False
+fedavg_noise - fedavg_none macroF1 -0.604 [-0.716, -0.458] True
+fedavg_label_flip - fedavg_none macroF1 -0.078 [-0.132, -0.035] True
+krum_sign_flip - krum_none macroF1 -0.003 [-0.024, 0.022] False
+krum_noise - krum_none macroF1 -0.004 [-0.033, 0.027] False
+krum_label_flip - krum_none macroF1 -0.0 [-0.02, 0.025] False
+krum_none - fedavg_none macroF1 -0.008 [-0.036, 0.012] False
+krum_sign_flip - fedavg_sign_flip macroF1 -0.02 [-0.103, 0.048] False
+krum_noise - fedavg_noise macroF1 0.592 [0.445, 0.708] True
+krum_label_flip - fedavg_label_flip macroF1 0.07 [0.026, 0.125] True

@@ -1,0 +1,6 @@
+before_cpu_t1 05:25:43 temp=47.7'C throttled=0x0 frequency(0)=2400037120
+after_cpu_t1 05:26:08 temp=48.8'C throttled=0x0 frequency(0)=2400020480
+before_cpu_t2 05:27:08 temp=45.0'C throttled=0x0 frequency(0)=1500019456
+after_cpu_t2 05:27:34 temp=50.5'C throttled=0x0 frequency(0)=2400027136
+before_cpu_t4 05:28:34 temp=44.4'C throttled=0x0 frequency(0)=1500022656
+after_cpu_t4 05:28:58 temp=48.8'C throttled=0x0 frequency(0)=2400037120

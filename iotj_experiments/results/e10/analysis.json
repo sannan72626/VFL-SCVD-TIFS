@@ -1,0 +1,180 @@
+{
+ "sequential": {
+  "N1": {
+   "rows": 45,
+   "as_expected": 45,
+   "scenarios": 9
+  },
+  "N1_pass": true,
+  "N2": {
+   "pi5": "5/5",
+   "jetson": "5/5",
+   "server": "5/5",
+   "desktop": "5/5"
+  },
+  "N2_pass": true,
+  "honest_verdict_disagreements": {},
+  "honest_round_sec_median": 1.0783884159754962,
+  "honest_round_sec_max": 1.1905551869422197,
+  "all_round_sec_median": 1.0799685730598867,
+  "all_round_sec_max": 1.3604910841677338,
+  "wall_sec": 51.79094934463501,
+  "bytes_total": 3202164360,
+  "load_avg_at_end": [
+   0.53369140625,
+   0.8193359375,
+   0.50830078125
+  ],
+  "per_host": {
+   "desktop": {
+    "machine": "x86_64",
+    "torch": "2.7.1+cu118",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.05421810783445835,
+    "probe_MBps": 834.3664317610477,
+    "recv_sec_median": 0.020867283921688795,
+    "replay_sec_median": 0.06050032190978527,
+    "replay_sec_p95": 0.06714244792237878,
+    "sign_ms_median": 0.11089397594332695,
+    "network_sec_median": 0.021325621055439115,
+    "rtt_sec_median": 0.08216130384244025,
+    "rtt_sec_max": 0.1434686768334359
+   },
+   "jetson": {
+    "machine": "aarch64",
+    "torch": "2.7.1+cpu",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.2775129396468401,
+    "probe_MBps": 108.18753282254562,
+    "recv_sec_median": 0.16239390103146434,
+    "replay_sec_median": 0.1778477760963142,
+    "replay_sec_p95": 0.18165529309771955,
+    "sign_ms_median": 0.25879102759063244,
+    "network_sec_median": 0.16309690289199352,
+    "rtt_sec_median": 0.3474866980686784,
+    "rtt_sec_max": 0.5292266039177775
+   },
+   "pi5": {
+    "machine": "aarch64",
+    "torch": "2.7.1+cpu",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.28348201885819435,
+    "probe_MBps": 108.281307588995,
+    "recv_sec_median": 0.15601138304919004,
+    "replay_sec_median": 0.14344113995321095,
+    "replay_sec_p95": 0.18269268597941846,
+    "sign_ms_median": 0.16622000839561224,
+    "network_sec_median": 0.1556783359264955,
+    "rtt_sec_median": 0.30101527296938,
+    "rtt_sec_max": 0.441784487105906
+   },
+   "server": {
+    "machine": "x86_64",
+    "torch": "2.7.1+cu126",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.30251406133174896,
+    "probe_MBps": 96.24173601399933,
+    "recv_sec_median": 0.17248879885300994,
+    "replay_sec_median": 0.13015467626973987,
+    "replay_sec_p95": 0.1575503209605813,
+    "sign_ms_median": 0.14242995530366898,
+    "network_sec_median": 0.17271998384967446,
+    "rtt_sec_median": 0.30872749583795667,
+    "rtt_sec_max": 0.4197097939904779
+   }
+  }
+ },
+ "concurrent": {
+  "N1": {
+   "rows": 45,
+   "as_expected": 45,
+   "scenarios": 9
+  },
+  "N1_pass": true,
+  "N2": {
+   "desktop": "5/5",
+   "jetson": "5/5",
+   "server": "5/5",
+   "pi5": "5/5"
+  },
+  "N2_pass": true,
+  "honest_verdict_disagreements": {},
+  "honest_round_sec_median": 0.630408784141764,
+  "honest_round_sec_max": 0.6454648301005363,
+  "all_round_sec_median": 0.6264028169680387,
+  "all_round_sec_max": 0.7984748459421098,
+  "wall_sec": 31.956433296203613,
+  "bytes_total": 3202164360,
+  "load_avg_at_end": [
+   0.7548828125,
+   0.78857421875,
+   0.54638671875
+  ],
+  "per_host": {
+   "desktop": {
+    "machine": "x86_64",
+    "torch": "2.7.1+cu118",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.058102887123823166,
+    "probe_MBps": 813.4623004777302,
+    "recv_sec_median": 0.02450712607242167,
+    "replay_sec_median": 0.06744475709274411,
+    "replay_sec_p95": 0.07500091893598437,
+    "sign_ms_median": 0.12149685062468052,
+    "network_sec_median": 0.0249832128174603,
+    "rtt_sec_median": 0.09420514502562582,
+    "rtt_sec_max": 0.15579652204178274
+   },
+   "jetson": {
+    "machine": "aarch64",
+    "torch": "2.7.1+cpu",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.27846498414874077,
+    "probe_MBps": 110.49756074708826,
+    "recv_sec_median": 0.4068092629313469,
+    "replay_sec_median": 0.17795051890425384,
+    "replay_sec_p95": 0.18204221897758543,
+    "sign_ms_median": 0.2626639325171709,
+    "network_sec_median": 0.41137664020061493,
+    "rtt_sec_median": 0.5958300197962672,
+    "rtt_sec_max": 0.7815859301481396
+   },
+   "pi5": {
+    "machine": "aarch64",
+    "torch": "2.7.1+cpu",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.359994126483798,
+    "probe_MBps": 110.5073097076614,
+    "recv_sec_median": 0.40006656397599727,
+    "replay_sec_median": 0.1435115309432149,
+    "replay_sec_p95": 0.18070252402685583,
+    "sign_ms_median": 0.16910990234464407,
+    "network_sec_median": 0.4031136690173298,
+    "rtt_sec_median": 0.5536416219547391,
+    "rtt_sec_max": 0.7009834200143814
+   },
+   "server": {
+    "machine": "x86_64",
+    "torch": "2.7.1+cu126",
+    "requests": 45,
+    "bytes_per_request_median": 17789802,
+    "ping_ms_median": 0.35288394428789616,
+    "probe_MBps": 102.85086960621905,
+    "recv_sec_median": 0.4680455722846091,
+    "replay_sec_median": 0.1316824029199779,
+    "replay_sec_p95": 0.15690833004191518,
+    "sign_ms_median": 0.14263391494750977,
+    "network_sec_median": 0.471836622338742,
+    "rtt_sec_median": 0.6071015861816704,
+    "rtt_sec_max": 0.7115982689429075
+   }
+  }
+ }
+}

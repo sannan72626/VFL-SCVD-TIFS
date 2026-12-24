@@ -1,0 +1,36 @@
+== B1
+outcome {'matches': 0, 'of': 16, 'scenarios_run': 0, 'probes_run': 0}
+Traceback (most recent call last):
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_e8b.py", line 199, in <module>
+    main()
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_e8b.py", line 115, in main
+    row = clients[u["client_id"]].send(f.submitUpdate(1, L.b32(u["update_hash"])), "update",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_chain.py", line 119, in send
+    gas = int(fn.estimate_gas({"from": self.address}) * 1.25) + 20_000
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/contract/contract.py", line 341, in estimate_gas
+    return estimate_gas_for_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/contract/utils.py", line 204, in estimate_gas_for_function
+    return w3.eth.estimate_gas(estimate_transaction, block_identifier, state_override)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/eth/eth.py", line 316, in estimate_gas
+    return self._estimate_gas(transaction, block_identifier, state_override)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/module.py", line 75, in caller
+    result = w3.manager.request_blocking(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/manager.py", line 330, in request_blocking
+    return self.formatted_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/manager.py", line 291, in formatted_response
+    apply_error_formatters(error_formatters, response)
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/manager.py", line 104, in apply_error_formatters
+    formatted_resp = pipe(response, error_formatters)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cytoolz/functoolz.pyx", line 706, in cytoolz.functoolz.pipe
+  File "cytoolz/functoolz.pyx", line 681, in cytoolz.functoolz.c_pipe
+  File "/home/sannan/.local/lib/python3.12/site-packages/web3/_utils/error_formatters_utils.py", line 162, in raise_contract_logic_error_on_revert
+    raise ContractLogicError(message, data=data)
+web3.exceptions.ContractLogicError: ('execution reverted: not sealed', '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000a6e6f74207365616c656400000000000000000000000000000000000000000000')

@@ -1,0 +1,5 @@
+97fbcfb21e06fbf0f039e099af7319cc4a33f5f28bc81f4488e3c566a7f67317  iotj_experiments/e9/PROTOCOL_E9_ADDENDUM_A.md
+8a1335bf4851282afd834c8c3849a4b8fe25bb7fb212e507db21c1bb7dd404b8  iotj_experiments/e9/e9_bundle.tar.gz
+d7f6e9fd7033d220d6a53f9cae07c19f3cf9c20881ebeff1c443dd7beaf62e06  iotj_experiments/e9/device/setup_cpu.sh
+bf07b9e54c832568e30bc678d28b7974efa42c65ef9126d8033f22a763d3cdd2  iotj_experiments/e9/device/run_e9.sh
+# recorded 2026-12-14T05:30:45Z, before any E9 command on the server (Pi arm A already complete)

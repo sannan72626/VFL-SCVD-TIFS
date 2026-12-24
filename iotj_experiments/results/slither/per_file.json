@@ -1,0 +1,8348 @@
+{
+ "data/smartbugs_curated/dataset/access_control/FibonacciBalance.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/FibonacciBalance.sol",
+  "pragma": "^0.4.22",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 4.05
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/access_control/arbitrary_location_write_simple.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/arbitrary_location_write_simple.sol",
+  "pragma": "^0.4.25",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/access_control/incorrect_constructor_name1.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/incorrect_constructor_name1.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.45
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/access_control/mapping_write.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/mapping_write.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/access_control/multiowned_vulnerable.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/multiowned_vulnerable.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.55
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/access_control/parity_wallet_bug_1.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/parity_wallet_bug_1.sol",
+  "pragma": "0.4.9",
+  "n_test_functions": 32,
+  "attempts": [
+   {
+    "solc": "0.4.9",
+    "ok": true,
+    "sec": 0.86
+   }
+  ],
+  "solc": "0.4.9",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     12599,
+     12747
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     8598,
+     9001,
+     9064
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     9977,
+     10275,
+     10366
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     9977,
+     10275,
+     10459
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/access_control/parity_wallet_bug_2.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/parity_wallet_bug_2.sol",
+  "pragma": "^0.4.9",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.73
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     10082,
+     10380,
+     10471
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     8689,
+     9092,
+     9155
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12704,
+     12852
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     10082,
+     10380,
+     10564
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/access_control/rubixi.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/rubixi.sol",
+  "pragma": "^0.4.15",
+  "n_test_functions": 13,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.55
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3340,
+     3545,
+     3591
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2856,
+     2960,
+     3006
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1699,
+     2606,
+     2456,
+     2691,
+     2761
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3046,
+     3174,
+     2960,
+     3259,
+     3296
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/access_control/wallet_02_refund_nosub.sol": {
+  "path": "data/smartbugs_curated/dataset/access_control/wallet_02_refund_nosub.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.4
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     750,
+     852,
+     890
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/arithmetic/BECToken.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/BECToken.sol",
+  "pragma": "^0.4.16",
+  "n_test_functions": 17,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.78
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/insecure_transfer.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/insecure_transfer.sol",
+  "pragma": "^0.4.10",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.55
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_1.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_1.sol",
+  "pragma": "^0.4.15",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.46
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_add.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_add.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.45
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_benign_1.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_benign_1.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.46
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_mapping_sym_1.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_mapping_sym_1.sol",
+  "pragma": "^0.4.11",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.46
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_minimal.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_minimal.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.47
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_mul.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_mul.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.48
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.5
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.48
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/overflow_single_tx.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/overflow_single_tx.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/timelock.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/timelock.sol",
+  "pragma": "^0.4.10",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     586,
+     668
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/arithmetic/token.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/token.sol",
+  "pragma": "^0.4.18",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.46
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/arithmetic/tokensalechallenge.sol": {
+  "path": "data/smartbugs_curated/dataset/arithmetic/tokensalechallenge.sol",
+  "pragma": "^0.4.21",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.54
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/bad_randomness/blackjack.sol": {
+  "path": "data/smartbugs_curated/dataset/bad_randomness/blackjack.sol",
+  "pragma": "^0.4.9",
+  "n_test_functions": 13,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.7
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4091,
+     6585,
+     6653
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4091,
+     6163,
+     6236
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4091,
+     5085,
+     5217,
+     5294
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4091,
+     6771,
+     6843
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4091,
+     4570,
+     4637
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/bad_randomness/guess_the_random_number.sol": {
+  "path": "data/smartbugs_curated/dataset/bad_randomness/guess_the_random_number.sol",
+  "pragma": "^0.4.21",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.39
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     564,
+     657
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/bad_randomness/lottery.sol": {
+  "path": "data/smartbugs_curated/dataset/bad_randomness/lottery.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.51
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/bad_randomness/lucky_doubler.sol": {
+  "path": "data/smartbugs_curated/dataset/bad_randomness/lucky_doubler.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 7,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.99
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1653,
+     1790,
+     2397,
+     2173,
+     2298,
+     1979,
+     2026,
+     2070,
+     2260
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1653,
+     1790,
+     2737,
+     2880,
+     2785,
+     2966,
+     3043,
+     2819
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/bad_randomness/old_blockhash.sol": {
+  "path": "data/smartbugs_curated/dataset/bad_randomness/old_blockhash.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.44
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/bad_randomness/smart_billions.sol": {
+  "path": "data/smartbugs_curated/dataset/bad_randomness/smart_billions.sol",
+  "pragma": "^0.4.13",
+  "n_test_functions": 36,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 1.81
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10496,
+     10881,
+     10919
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     12174,
+     12295,
+     12378,
+     11717,
+     12378,
+     11553,
+     12378,
+     11308
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     21775,
+     21865,
+     12295,
+     12725,
+     22833,
+     22128,
+     22526,
+     22680,
+     22764,
+     23023,
+     26388,
+     22481,
+     22648,
+     23023,
+     26310,
+     22303,
+     22341,
+     22952
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     13022,
+     13532,
+     14424,
+     14471,
+     14547,
+     14626,
+     13753,
+     13914,
+     13798,
+     13970,
+     14068,
+     14157,
+     14907,
+     14697,
+     14769,
+     14835
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/denial_of_service/dos_address.sol": {
+  "path": "data/smartbugs_curated/dataset/denial_of_service/dos_address.sol",
+  "pragma": "^0.4.25",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.59
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/denial_of_service/dos_number.sol": {
+  "path": "data/smartbugs_curated/dataset/denial_of_service/dos_number.sol",
+  "pragma": "^0.4.25",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.37
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/denial_of_service/list_dos.sol": {
+  "path": "data/smartbugs_curated/dataset/denial_of_service/list_dos.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 7,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.75
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     896,
+     1188
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     896,
+     2555,
+     2789
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     896,
+     2555,
+     3076,
+     3384,
+     3490,
+     3602
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     896,
+     2555,
+     3076,
+     3140
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     896,
+     1296,
+     1396,
+     1480,
+     1736,
+     1835,
+     1563,
+     1602,
+     1654,
+     1881
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/denial_of_service/send_loop.sol": {
+  "path": "data/smartbugs_curated/dataset/denial_of_service/send_loop.sol",
+  "pragma": "0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.24",
+    "ok": true,
+    "sec": 0.69
+   }
+  ],
+  "solc": "0.4.24",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/front_running/ERC20.sol": {
+  "path": "data/smartbugs_curated/dataset/front_running/ERC20.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.62
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/front_running/odds_and_evens.sol": {
+  "path": "data/smartbugs_curated/dataset/front_running/odds_and_evens.sol",
+  "pragma": "^0.4.2",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.59
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     649,
+     774,
+     838,
+     890,
+     910
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/other/crypto_roulette.sol": {
+  "path": "data/smartbugs_curated/dataset/other/crypto_roulette.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.54
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1070,
+     1389
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1549,
+     1586
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1070,
+     1447,
+     1520,
+     1501,
+     984
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/other/open_address_lottery.sol": {
+  "path": "data/smartbugs_curated/dataset/other/open_address_lottery.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 6,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.59
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1806,
+     2031
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1806,
+     2417,
+     2534,
+     3221,
+     2534,
+     2955
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 5,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.52
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     814,
+     1006,
+     1066
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.65
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     571,
+     720,
+     780
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.56
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     749,
+     941,
+     1001
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 6,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.51
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     1443,
+     1634,
+     1690
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+  "pragma": "^0.4.25",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.42
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     124,
+     261
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     378,
+     481
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     378,
+     610,
+     670
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.57
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     821,
+     970,
+     1030
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.41
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     579,
+     739,
+     799
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.44
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     639,
+     823,
+     883
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     370,
+     520,
+     520,
+     588
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.66
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     669,
+     807
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     933,
+     1036
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     933,
+     1165,
+     1225
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/etherbank.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/etherbank.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.45
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     412,
+     538,
+     597
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/etherstore.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/etherstore.sol",
+  "pragma": "^0.4.10",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.42
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     446,
+     799,
+     857,
+     905
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     446,
+     698
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/modifier_reentrancy.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/modifier_reentrancy.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.56
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     429,
+     461,
+     612,
+     488
+    ],
+    "impact": "Medium"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/reentrance.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/reentrance.sol",
+  "pragma": "^0.4.18",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.43
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     451,
+     578,
+     645
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/reentrancy_bonus.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/reentrancy_bonus.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.6
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.65
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.4
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/reentrancy_cross_function.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/reentrancy_cross_function.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 3.54
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.65
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.47
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/reentrancy_dao.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/reentrancy_dao.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.41
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     245,
+     432,
+     530
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/reentrancy_simple.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/reentrancy_simple.sol",
+  "pragma": "^0.4.15",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.62
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     447,
+     664,
+     761
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/simple_dao.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/simple_dao.sol",
+  "pragma": "^0.4.2",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.69
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     303,
+     416,
+     466
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/reentrancy/spank_chain_payment.sol": {
+  "path": "data/smartbugs_curated/dataset/reentrancy/spank_chain_payment.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 26,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 3.55
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     31506,
+     33457,
+     33519,
+     34029,
+     34062,
+     34087
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     16581,
+     16895,
+     17445,
+     17262
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     20067,
+     21653,
+     21724,
+     22163,
+     22188
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     14676,
+     15805,
+     16457
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     18552,
+     19006,
+     19486,
+     19868
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     16581,
+     17091,
+     16895,
+     17262
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     17482,
+     17963,
+     18401
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     31506,
+     33649,
+     33835,
+     33457,
+     33519,
+     34087
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     20067,
+     21861,
+     22008,
+     21653,
+     21724,
+     22188
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     20067,
+     21861,
+     22008,
+     21861,
+     22008,
+     22163
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     17482,
+     17963,
+     17963,
+     18376
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     31506,
+     33649,
+     33835,
+     33649,
+     33835,
+     34062
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     26859,
+     27165,
+     28249
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     18552,
+     18661,
+     18753,
+     18912,
+     19006,
+     19392,
+     19486
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     22321,
+     22646,
+     22680,
+     22766,
+     22870,
+     23033,
+     23555,
+     23640
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     20067,
+     20445,
+     20773,
+     20839,
+     21366,
+     21459,
+     21861,
+     22008
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     34198,
+     34725
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17482,
+     17614,
+     17665,
+     17963
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14676,
+     14908,
+     15805
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     16581,
+     16637,
+     16739,
+     16798,
+     16994,
+     17091
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     24607,
+     24934,
+     25199,
+     25821
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     31506,
+     31810
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     29624,
+     29744,
+     29899,
+     30397,
+     30840
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     18552,
+     19006,
+     19130,
+     19787
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     17482,
+     17963,
+     18091,
+     18161,
+     18219,
+     18336
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     14676,
+     15805,
+     15935,
+     16005,
+     16044,
+     16342,
+     16403
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     18552,
+     19006,
+     19486,
+     19610
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     16581,
+     17091,
+     16895,
+     17445
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     31506,
+     33649,
+     33835,
+     33457,
+     33519,
+     34029
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/short_addresses/short_address_example.sol": {
+  "path": "data/smartbugs_curated/dataset/short_addresses/short_address_example.sol",
+  "pragma": "^0.4.11",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.72
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/time_manipulation/ether_lotto.sol": {
+  "path": "data/smartbugs_curated/dataset/time_manipulation/ether_lotto.sol",
+  "pragma": "^0.4.15",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.42
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     937,
+     1493,
+     1572,
+     1656
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     937,
+     1424
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/time_manipulation/governmental_survey.sol": {
+  "path": "data/smartbugs_curated/dataset/time_manipulation/governmental_survey.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.44
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     680,
+     789,
+     821,
+     882,
+     905,
+     860
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     680,
+     717
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/time_manipulation/lottopollo.sol": {
+  "path": "data/smartbugs_curated/dataset/time_manipulation/lottopollo.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.39
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     250,
+     337
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/time_manipulation/roulette.sol": {
+  "path": "data/smartbugs_curated/dataset/time_manipulation/roulette.sol",
+  "pragma": "^0.4.25",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.38
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     330,
+     481,
+     628
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/time_manipulation/timed_crowdsale.sol": {
+  "path": "data/smartbugs_curated/dataset/time_manipulation/timed_crowdsale.sol",
+  "pragma": "^0.4.25",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.44
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     285,
+     384
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 13,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.59
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3624,
+     3753,
+     3793
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     3880,
+     3993,
+     4058
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     4202,
+     4311,
+     4376
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     3880,
+     3993,
+     4090
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     4202,
+     4311,
+     4408
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+  "pragma": "^0.4.11",
+  "n_test_functions": 31,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.87
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     11285,
+     11560,
+     11605
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     14381,
+     14744,
+     14816
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+  "pragma": "^0.4.18",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.55
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+  "pragma": "^0.4.18",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.73
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+  "pragma": "^0.4.19",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.75
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 102,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 4.26
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     45176,
+     46331,
+     46947,
+     17846,
+     18356,
+     18488,
+     46947,
+     19405
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     16939,
+     17846,
+     18356,
+     18488,
+     19405,
+     18786
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     41004,
+     41132,
+     40704,
+     41433
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     42595,
+     44309,
+     39119,
+     44490,
+     40704,
+     35524,
+     44490,
+     41433,
+     44490,
+     41733,
+     41781
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     75394,
+     75688,
+     78238,
+     78371,
+     75767,
+     50370,
+     75808
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     45176,
+     46331,
+     46947,
+     17846,
+     18356,
+     18488,
+     47780,
+     47820
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     84517,
+     84810,
+     39119,
+     84925,
+     85111,
+     85179,
+     40704,
+     35524,
+     85111,
+     85179,
+     41433
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     51479,
+     53405,
+     53972,
+     54040
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     45176,
+     47780,
+     47820
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     70091,
+     70267,
+     53405,
+     53972,
+     70527,
+     70468
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     41004,
+     41132,
+     40704,
+     41531,
+     35524,
+     41563,
+     35524,
+     41132,
+     40704,
+     41531,
+     35524,
+     41563,
+     35524,
+     41924,
+     41897,
+     41733,
+     41781
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     79773,
+     80119,
+     80119,
+     80222
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     42595,
+     44309,
+     39119,
+     44490,
+     40704,
+     35524,
+     44309,
+     39119,
+     44490,
+     40704,
+     35524,
+     44490,
+     41924
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     45176,
+     46331,
+     46947,
+     17846,
+     18356,
+     18488,
+     46331,
+     46947,
+     17846,
+     18356,
+     18488,
+     46947,
+     15753,
+     47638
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     80380,
+     80717,
+     80717,
+     80817
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     65408,
+     65988,
+     49957,
+     65988,
+     49957,
+     66240,
+     50894
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     69086,
+     69670,
+     49957,
+     69670,
+     49957,
+     69922,
+     50894
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     76596,
+     78238,
+     78371,
+     78238,
+     78371,
+     78474
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     33016,
+     33355,
+     33355,
+     33448
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     84517,
+     84810,
+     39119,
+     84925,
+     85111,
+     85179,
+     40704,
+     35524,
+     84810,
+     39119,
+     84925,
+     85111,
+     85179,
+     40704,
+     35524,
+     85179,
+     41924
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     68211,
+     68791,
+     49957,
+     68791,
+     49957,
+     69043,
+     50894
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     79300,
+     79631,
+     79631,
+     79729
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     16939,
+     17846,
+     18356,
+     18488,
+     17846,
+     18356,
+     18488,
+     19013,
+     19968,
+     15687,
+     15921,
+     19968,
+     16151,
+     19968,
+     15753,
+     19968,
+     16036
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     70091,
+     70318,
+     50370,
+     70318,
+     50370,
+     70527,
+     70468
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     75859,
+     76113,
+     50370,
+     76113,
+     50370,
+     76155
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     61023,
+     61564,
+     49538,
+     61610,
+     49957,
+     61564,
+     49538,
+     61610,
+     49957,
+     61865,
+     50894
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     73347,
+     74029,
+     49957,
+     74029,
+     49957,
+     74281,
+     74891,
+     74341
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     29331,
+     29936
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     76206,
+     76310
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     55732,
+     56285
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     93173,
+     93269
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     45176,
+     46766
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     51479,
+     52127,
+     52533
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     40588,
+     40704
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     74612,
+     74841
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     76596,
+     77404,
+     77810,
+     78238,
+     78335,
+     78371
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     70091,
+     70403
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     37343,
+     37524
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     54859,
+     55211
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     16939,
+     17816
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     42595,
+     44309,
+     39119,
+     44490,
+     40704,
+     35524,
+     42002,
+     44490
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     76596,
+     78238,
+     78371,
+     78576
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     84517,
+     84810,
+     39119,
+     84925,
+     85111,
+     85179,
+     40704,
+     35524,
+     85111,
+     42002,
+     85179
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     41004,
+     41132,
+     40704,
+     41531,
+     35524,
+     41563,
+     35524,
+     42002
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     45176,
+     46331,
+     46947,
+     17846,
+     18356,
+     18488,
+     19694,
+     46947,
+     16244,
+     46947
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     65408,
+     65988,
+     49957,
+     50942,
+     66240
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     73347,
+     74029,
+     49957,
+     74939,
+     74281
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     51188,
+     51300,
+     50370,
+     51338
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     68211,
+     68791,
+     49957,
+     50942,
+     69043
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     16939,
+     17846,
+     18356,
+     18488,
+     19694,
+     16244,
+     19968
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     45176,
+     46331,
+     47067
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     61023,
+     61564,
+     49538,
+     61610,
+     49957,
+     50942,
+     61865
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     69086,
+     69670,
+     49957,
+     50942,
+     69922
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.48
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3532,
+     3661,
+     3701
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     4110,
+     4219,
+     4284
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     3788,
+     3901,
+     3966
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     3788,
+     3901,
+     3998
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     4110,
+     4219,
+     4316
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8.sol",
+  "pragma": "^0.4.16",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.5
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+  "pragma": "^0.4.9",
+  "n_test_functions": 9,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.4.11",
+    "ok": true,
+    "sec": 0.9
+   }
+  ],
+  "solc": "0.4.11",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     7920,
+     8448,
+     8549
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3912,
+     4594,
+     4682
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3912,
+     4201,
+     4289
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5480,
+     6507,
+     6555,
+     6613
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5480,
+     6975,
+     6975,
+     7172,
+     7622,
+     7883,
+     7384
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     5480,
+     7172,
+     7172,
+     7622
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     5480,
+     7172,
+     7243
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     5480,
+     7172,
+     7700,
+     7172,
+     7700,
+     7883
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     5480,
+     7172,
+     6975,
+     7172,
+     7384
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     7920,
+     8448,
+     8587
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x8fd1e427396ddb511533cf9abdbebd0a7e08da35.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x8fd1e427396ddb511533cf9abdbebd0a7e08da35.sol",
+  "pragma": "^0.4.18",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.46
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+  "pragma": "^0.4.16",
+  "n_test_functions": 6,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.57
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3661,
+     3786,
+     3834,
+     3903
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2753,
+     2896
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.65
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+  "pragma": "^0.4.18",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.52
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 8,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.66
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.42
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 13,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": []
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+  "pragma": "^0.4.23",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.51
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     479,
+     561,
+     616
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+  "pragma": "^0.4.24",
+  "n_test_functions": 20,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.82
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3677,
+     4856,
+     4974,
+     5003,
+     5043,
+     5072
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7668,
+     8114,
+     10681,
+     8171
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7005,
+     7190,
+     10681,
+     7234
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10599,
+     10681,
+     10815,
+     10754
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9850,
+     9985,
+     10025
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     8245,
+     8664,
+     10681,
+     8717
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10131,
+     10329,
+     10469,
+     10429,
+     10493
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5235,
+     6474,
+     9985,
+     6744,
+     6701
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     3677,
+     4856,
+     4928
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     3677,
+     4856,
+     5102
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+  "pragma": "^0.4.11",
+  "n_test_functions": 7,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.56
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     2760,
+     3310,
+     3465
+    ],
+    "impact": "Medium"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/etherpot_lotto.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 10,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.51
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4698,
+     5025,
+     5180,
+     5309,
+     5377,
+     5452,
+     5527,
+     5627
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3390,
+     4030,
+     4061
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+  "pragma": "^0.4.0",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.53
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     3720,
+     4770
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3720,
+     4276,
+     4879,
+     5565,
+     5667,
+     5792,
+     5916,
+     6043,
+     6173,
+     6298,
+     6389,
+     5155,
+     5112,
+     6479
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/smartbugs_curated/dataset/unchecked_low_level_calls/unchecked_return_value.sol": {
+  "path": "data/smartbugs_curated/dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+  "pragma": "0.4.25",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.58
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.62
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.65
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.62
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 4.14
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_1.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_1.sol",
+  "pragma": ">=0.4.22 <0.6.0",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     7705,
+     7750
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3591,
+     3636
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_10.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_10.sol",
+  "pragma": ">=0.4.21 < 0.6.0",
+  "n_test_functions": 5,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.48
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     981,
+     1026
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2376,
+     2421
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_11.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_11.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 5,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.67
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1573,
+     1617
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6952,
+     6997
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6166,
+     6212
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     898,
+     943
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     13827,
+     13872
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2048,
+     2093
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4335,
+     4380
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_12.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_12.sol",
+  "pragma": ">=0.4.23 <0.6.0",
+  "n_test_functions": 20,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.87
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     11369,
+     11413
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8673,
+     8718
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6992,
+     7037
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4146,
+     4192
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12647,
+     12692
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5938,
+     5983
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5452,
+     5497
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17225,
+     17270
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6593,
+     6637
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_13.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_13.sol",
+  "pragma": ">=0.4.22 <0.6.0",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.67
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2345,
+     2390
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9093,
+     9138
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_14.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_14.sol",
+  "pragma": "^0.5.1",
+  "n_test_functions": 6,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.71
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2049,
+     2093
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9260,
+     9305
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2539,
+     2584
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7851,
+     7896
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_16.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_16.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 17,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.9
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     17962,
+     18007
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10083,
+     10127
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3735,
+     3780
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5039,
+     5085
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5947,
+     5992
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7043,
+     7087
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1893,
+     1938
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10760,
+     10805
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9020,
+     9065
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8438,
+     8483
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_17.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_17.sol",
+  "pragma": "^0.5.6",
+  "n_test_functions": 12,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.79
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2853,
+     2899
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7700,
+     7745
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4465,
+     4510
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8268,
+     8312
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12531,
+     12576
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8690,
+     8735
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3630,
+     3675
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10804,
+     10892
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_18.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_18.sol",
+  "pragma": ">=0.5.9",
+  "n_test_functions": 23,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.85
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     3890,
+     3935
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6633,
+     6678
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14608,
+     14652
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5552,
+     5598
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10166,
+     10211
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9580,
+     9624
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8446,
+     8491
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17049,
+     17094
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11536,
+     11581
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2509,
+     2554
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_19.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_19.sol",
+  "pragma": "^0.5.1",
+  "n_test_functions": 6,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     5639,
+     5684
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11518,
+     11563
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3840,
+     3885
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3268,
+     3313
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4963,
+     5007
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2297,
+     2343
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12692,
+     12737
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_2.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_2.sol",
+  "pragma": "^0.5.1",
+  "n_test_functions": 7,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.64
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     711,
+     756
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8063,
+     8108
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1203,
+     1248
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_20.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_20.sol",
+  "pragma": "^0.5.10",
+  "n_test_functions": 18,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     3718,
+     3763
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1537,
+     1582
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8086,
+     8132
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2212,
+     2257
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5301,
+     5345
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2877,
+     2922
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9146,
+     9191
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5976,
+     6021
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_21.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_21.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 15,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.67
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     8853,
+     9257,
+     9438,
+     9335,
+     10085
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10276,
+     10550,
+     10608
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     8853,
+     9790,
+     9257,
+     10085
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     8206,
+     8548,
+     8626
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     8853,
+     9790,
+     9790,
+     9980
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3442,
+     3487
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1948,
+     1993
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5772,
+     5817
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     19604,
+     19649
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5304,
+     5348
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2671,
+     2717
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4603,
+     4648
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     10276,
+     10757,
+     10832
+    ],
+    "impact": "Medium"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     8853,
+     9790,
+     9881
+    ],
+    "impact": "Medium"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_22.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_22.sol",
+  "pragma": ">=0.5.1",
+  "n_test_functions": 13,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.71
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     19257,
+     20585,
+     20855
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     1409,
+     1556,
+     1619
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3870,
+     3915
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2749,
+     2794
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     19257,
+     19441
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9630,
+     9675
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3432,
+     3476
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     801,
+     847
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8030,
+     8075
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2269,
+     2314
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10543,
+     10588
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6965,
+     7009
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     19257,
+     20585,
+     20702
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_23.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_23.sol",
+  "pragma": "^0.5.2",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.91
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     15549,
+     15594
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     16101,
+     16145
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4494,
+     4539
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     18105,
+     18150
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3671,
+     3717
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5087,
+     5132
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     16960,
+     17005
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_24.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_24.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 28,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 2.32
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     16526,
+     16570
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     41746,
+     41791
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7854,
+     7899
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14311,
+     14400
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     35151,
+     35658
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14896,
+     15071,
+     15174,
+     15244
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     25418,
+     25816,
+     26712
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     20577,
+     21310,
+     21351,
+     21446,
+     21519,
+     21586,
+     21654,
+     21716,
+     21794
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     38120,
+     38165
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12434,
+     12480
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10059,
+     10104
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     18076,
+     18190,
+     18363
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8964,
+     9008
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14687,
+     14732
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     38714,
+     39081
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14102,
+     14147
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17867,
+     17912
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_25.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_25.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 10,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.66
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9110,
+     10287,
+     10388,
+     10450,
+     10536
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     12195,
+     12326,
+     12355
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2600,
+     2645
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7380,
+     8679
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     423,
+     467
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1294,
+     1339
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3802,
+     3847
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_26.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_26.sol",
+  "pragma": "^0.5.2",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.61
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     9614,
+     9659
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3415,
+     3460
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2984,
+     3028
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2359,
+     2404
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4827,
+     4872
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_27.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_27.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 7,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.88
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     12624,
+     12669
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10504,
+     10548
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8147,
+     8193
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9561,
+     9606
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2529,
+     2574
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9033,
+     9078
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7225,
+     7270
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5947,
+     5991
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4860,
+     4905
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6389,
+     6434
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_28.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_28.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.91
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     5648,
+     5693
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4641,
+     4686
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3380,
+     3426
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12201,
+     12246
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11004,
+     11049
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5215,
+     5259
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4198,
+     4243
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_29.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_29.sol",
+  "pragma": ">=0.5.11",
+  "n_test_functions": 9,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.81
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9182,
+     10031,
+     9744,
+     9927,
+     10378,
+     10472,
+     10516,
+     10570,
+     10604
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     9182,
+     10198,
+     10031,
+     10604
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     9182,
+     10198,
+     10198,
+     10378,
+     10472,
+     10516,
+     10570
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     13167,
+     13212
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7978,
+     8023
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     9182,
+     10198,
+     10031,
+     9744,
+     9927
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_30.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_30.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 45,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.9
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     13330,
+     13716,
+     18405,
+     13815,
+     13887
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     15296,
+     15557,
+     17487,
+     15755,
+     15820
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     12401,
+     12711,
+     17487,
+     16965,
+     12842,
+     16488,
+     12783,
+     16559,
+     12783
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     7720,
+     7926,
+     17487,
+     16488,
+     7993,
+     16559,
+     7993
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     14348,
+     14738,
+     17487,
+     16488,
+     14818,
+     16559,
+     14818
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     7720,
+     7926,
+     17487,
+     7926,
+     17487,
+     7993,
+     16381,
+     16436
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     14348,
+     14738,
+     17487,
+     14738,
+     17487,
+     14818,
+     16381,
+     16436
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     12401,
+     12711,
+     17487,
+     12711,
+     17487,
+     12842,
+     16919,
+     12783,
+     16381,
+     16436
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     15296,
+     15557,
+     17487,
+     15557,
+     17487,
+     15699,
+     15650
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17790,
+     17836
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     20334,
+     20379
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14134,
+     14179
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     22182,
+     22227
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     21660,
+     21704
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9490,
+     9535
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     25521,
+     25566
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     22877,
+     22922
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     20985,
+     21030
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11630,
+     11674
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_31.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_31.sol",
+  "pragma": ">=0.5.11",
+  "n_test_functions": 12,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.84
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     10124,
+     10169
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8744,
+     8789
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_32.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_32.sol",
+  "pragma": "^0.5.7",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.72
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     9250,
+     9295
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3852,
+     3897
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7367,
+     7412
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3423,
+     3467
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_33.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_33.sol",
+  "pragma": ">=0.5.11",
+  "n_test_functions": 7,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.72
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     6485,
+     6683,
+     6908
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     7308,
+     7472,
+     7543,
+     7658
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     6485,
+     6683,
+     6683,
+     6791,
+     6830
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     634,
+     679
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4238,
+     4283
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9370,
+     9415
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3806,
+     3850
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5445,
+     5490
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7308,
+     7411
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3269,
+     3314
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     7308,
+     7472,
+     7543,
+     7785,
+     7827
+    ],
+    "impact": "Medium"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_34.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_34.sol",
+  "pragma": ">=0.5.11",
+  "n_test_functions": 8,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.79
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1188,
+     1233
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5741,
+     5786
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4601,
+     4645
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10582,
+     10627
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7959,
+     8004
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     21741,
+     21786
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7169,
+     7215
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8638,
+     9051,
+     9271
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10038,
+     10082
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8172,
+     8336
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12847,
+     12892
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_35.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_35.sol",
+  "pragma": ">=0.5.11",
+  "n_test_functions": 17,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.12
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     15198,
+     15439,
+     15481
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     16007,
+     16237,
+     16270
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     16661,
+     16885,
+     17040
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     17243,
+     17509,
+     17565
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     16661,
+     16885,
+     16885,
+     16969
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7742,
+     7787
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12663,
+     12708
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     14292,
+     14337
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     13684,
+     13728
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12121,
+     12166
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11208,
+     11253
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8816,
+     8861
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6566,
+     6612
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_37.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_37.sol",
+  "pragma": "^0.5.00",
+  "n_test_functions": 8,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.72
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2960,
+     3005
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     16362,
+     16407
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4110,
+     4155
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2200,
+     2245
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6467,
+     6512
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1254,
+     1300
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3635,
+     3679
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8578,
+     8623
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_39.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_39.sol",
+  "pragma": "^0.5.10",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.56
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2185,
+     2230
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3095,
+     3140
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_4.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_4.sol",
+  "pragma": ">= 0.5.0 < 0.6.0",
+  "n_test_functions": 5,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     4612,
+     4657
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4825,
+     5127,
+     5266,
+     5404,
+     5542
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6598,
+     6643
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_40.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_40.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.93
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     19057,
+     19102
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8171,
+     8216
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17453,
+     17497
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     17876,
+     17921
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7717,
+     7762
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     20674,
+     20719
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_42.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_42.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.66
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     7234,
+     7398,
+     7469,
+     7584
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-events",
+    "offsets": [
+     6478,
+     6609,
+     6834
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-benign",
+    "offsets": [
+     6478,
+     6609,
+     6609,
+     6717,
+     6756
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7234,
+     7337
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     633,
+     678
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5441,
+     5486
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3805,
+     3849
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4234,
+     4279
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3268,
+     3313
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9293,
+     9338
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "reentrancy-no-eth",
+    "offsets": [
+     7234,
+     7398,
+     7469,
+     7711,
+     7753
+    ],
+    "impact": "Medium"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_43.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_43.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 29,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.26
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     10461,
+     10507
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12528,
+     12573
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2740,
+     2785
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3656,
+     3700
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4246,
+     4291
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     318,
+     363
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2094,
+     2139
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_44.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_44.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 2,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.03
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1394,
+     1439
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3259,
+     3304
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3854,
+     3899
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2093,
+     2139
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4673,
+     4717
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12464,
+     12509
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5191,
+     5236
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_45.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_45.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 11,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.88
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1667,
+     1712
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3438,
+     3483
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4873,
+     4918
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     908,
+     953
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3889,
+     3934
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2671,
+     2717
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4444,
+     4488
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_46.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_46.sol",
+  "pragma": ">=0.4.21 <0.6.0",
+  "n_test_functions": 6,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 4.1
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     5593,
+     5638
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3096,
+     3141
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_47.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_47.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 12,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.87
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     13735,
+     14339,
+     14443
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     706,
+     751
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     15771,
+     15864
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1186,
+     1231
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     13207,
+     13350,
+     13435
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4559,
+     4603
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     15505,
+     15577
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3489,
+     3534
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11400,
+     11445
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     15287,
+     15332
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10475,
+     10521
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2345,
+     2390
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8884,
+     8929
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1866,
+     1910
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_48.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_48.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.85
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     17144,
+     17189
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5534,
+     5579
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6291,
+     6336
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2388,
+     2433
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3147,
+     3191
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3626,
+     3671
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8847,
+     8893
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1861,
+     1906
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_5.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_5.sol",
+  "pragma": ">=0.4.22 <0.6.0",
+  "n_test_functions": 8,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.9
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2029,
+     2074
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11646,
+     11691
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12313,
+     12358
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3552,
+     3598
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     343,
+     388
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11215,
+     11260
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1150,
+     1194
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4453,
+     4498
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_50.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_50.sol",
+  "pragma": "^0.5.11",
+  "n_test_functions": 10,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.64
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2227,
+     2272
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1101,
+     1146
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     662,
+     707
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9325,
+     9370
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1772,
+     1816
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2867,
+     2912
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_6.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_6.sol",
+  "pragma": "^0.5.8",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.72
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     5223,
+     5268
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8103,
+     8148
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3984,
+     4029
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4703,
+     4747
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2352,
+     2398
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1627,
+     1672
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3225,
+     3270
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_7.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_7.sol",
+  "pragma": "^0.5.8",
+  "n_test_functions": 4,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.66
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     5499,
+     5544
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8559,
+     8604
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     336,
+     381
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4979,
+     5023
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2628,
+     2674
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3501,
+     3546
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1903,
+     1948
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4260,
+     4305
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_9.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Overflow-Underflow/buggy_9.sol",
+  "pragma": ">=0.4.22 <0.6.0",
+  "n_test_functions": 10,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.74
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     2787,
+     2831
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2239,
+     2284
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4974,
+     5019
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     13563,
+     13608
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1438,
+     1483
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3212,
+     3257
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_1.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_1.sol",
+  "pragma": ">=0.4.22 <0.6.0",
+  "n_test_functions": 9,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.73
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3247,
+     3301,
+     3407
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     8829,
+     9017,
+     9159
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3952,
+     4030,
+     4147
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     9512,
+     9700,
+     9843
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     4418,
+     4606,
+     4749
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7783,
+     7842,
+     7901
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7063,
+     7299,
+     7360
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1415,
+     1462,
+     1573,
+     1533
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3555,
+     3727,
+     3784
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5474,
+     5710,
+     5771
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2690,
+     2737,
+     2848,
+     2808
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5934,
+     6106,
+     6163
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     6339,
+     6571,
+     6631
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4876,
+     4958,
+     5031
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     8482,
+     8560,
+     8634
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10068,
+     10150,
+     10223
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     855,
+     931,
+     1005
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2070,
+     2148,
+     2222
+    ],
+    "impact": "Informational"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_11.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_11.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 5,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.98
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5665,
+     5901,
+     5962
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4169,
+     4251,
+     4324
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3629,
+     3801,
+     3858
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10320,
+     10398,
+     10472
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4429,
+     4621,
+     4719
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7506,
+     7588,
+     7661
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9743,
+     9790,
+     9901,
+     9861
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     8024,
+     8070,
+     8178,
+     8139
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3320,
+     3402,
+     3475
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4840,
+     5076,
+     5137
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     13261,
+     13497,
+     13558
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     14958,
+     15036,
+     15110
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2432,
+     2624,
+     2722
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     6771,
+     7003,
+     7063
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9197,
+     9273,
+     9347
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1958,
+     2194,
+     2255
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7751,
+     7829,
+     7903
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     11175,
+     11222,
+     11333,
+     11293
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     770,
+     817,
+     928,
+     888
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     6241,
+     6413,
+     6470
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     14080,
+     14139,
+     14198
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     5248,
+     5326,
+     5443
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     7246,
+     7300,
+     7405
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     16266,
+     16454,
+     16597
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     1584,
+     1626,
+     1779,
+     1740
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     15431,
+     15619,
+     15761
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     8336,
+     8508,
+     8608
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     12140,
+     12194,
+     12300
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     2909,
+     3097,
+     3240
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     1101,
+     1264,
+     1365
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_12.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_12.sol",
+  "pragma": ">=0.4.23 <0.6.0",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.07
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     12110,
+     12192,
+     12265
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     15721,
+     15797,
+     15871
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     12743,
+     12825,
+     12898
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     14282,
+     14518,
+     14579
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9225,
+     9461,
+     9522
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     17994,
+     18053,
+     18112
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     16768,
+     16815,
+     16926,
+     16886
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     11767,
+     11826,
+     11885
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4403,
+     4481,
+     4555
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     13007,
+     13085,
+     13159
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     16419,
+     16497,
+     16571
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     17458,
+     17694,
+     17755
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     18707,
+     18785,
+     18859
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2858,
+     3050,
+     3148
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4978,
+     5060,
+     5133
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     13462,
+     13634,
+     13691
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     15275,
+     15507,
+     15567
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4739,
+     4785,
+     4893,
+     4854
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     16060,
+     16107,
+     16218,
+     16178
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5292,
+     5464,
+     5521
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     7959,
+     8150,
+     8247
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4106,
+     4188,
+     4261
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     6338,
+     6385,
+     6496,
+     6456
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10591,
+     10783,
+     10881
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     12481,
+     12559,
+     12633
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     14825,
+     14997,
+     15054
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3313,
+     3549,
+     3610
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     6659,
+     6822,
+     6923
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     7412,
+     7490,
+     7607
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3779,
+     3833,
+     3938
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     19083,
+     19271,
+     19413
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     11083,
+     11271,
+     11414
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     7132,
+     7174,
+     7327,
+     7288
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     17137,
+     17191,
+     17297
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     5857,
+     6029,
+     6129
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     13826,
+     13881,
+     13987
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     19902,
+     20090,
+     20233
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_18.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Re-entrancy/buggy_18.sol",
+  "pragma": ">=0.5.9",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.22
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     18622,
+     18814,
+     18912
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10005,
+     10196,
+     10293
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     21674,
+     21906,
+     21966
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     8839,
+     8898,
+     8957
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2044,
+     2216,
+     2273
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     26960,
+     27196,
+     27257
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9650,
+     9822,
+     9879
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     22921,
+     22968,
+     23079,
+     23039
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     20961,
+     21133,
+     21190
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10438,
+     10497,
+     10556
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     4487,
+     4569,
+     4642
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     6578,
+     6624,
+     6732,
+     6693
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5694,
+     5866,
+     5923
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     18041,
+     18277,
+     18338
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     8413,
+     8649,
+     8710
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9065,
+     9145,
+     9218
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     24946,
+     24993,
+     25104,
+     25064
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     22336,
+     22412,
+     22486
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     1741,
+     1819,
+     1893
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     2801,
+     2993,
+     3091
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     28040,
+     28099,
+     28158
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     6143,
+     6221,
+     6295
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10697,
+     10775,
+     10849
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     23988,
+     24066,
+     24140
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     20308,
+     20544,
+     20605
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     9355,
+     9402,
+     9513,
+     9473
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     10969,
+     11051,
+     11124
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     5201,
+     5283,
+     5356
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     3267,
+     3503,
+     3564
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     12490,
+     12537,
+     12648,
+     12608
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     28475,
+     28553,
+     28627
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "offsets": [
+     19708,
+     19790,
+     19863
+    ],
+    "impact": "Informational"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     26282,
+     26336,
+     26442
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     2473,
+     2528,
+     2634
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     29116,
+     29304,
+     29446
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     15701,
+     15743,
+     15896,
+     15857
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     3754,
+     3808,
+     3913
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     7023,
+     7195,
+     7295
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     4004,
+     4192,
+     4335
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     19205,
+     19393,
+     19536
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     11222,
+     11300,
+     11417
+    ],
+    "impact": "High"
+   },
+   {
+    "check": "reentrancy-eth",
+    "offsets": [
+     14118,
+     14281,
+     14382
+    ],
+    "impact": "High"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Timestamp-Dependency/buggy_1.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Timestamp-Dependency/buggy_1.sol",
+  "pragma": ">=0.4.22 <0.6.0",
+  "n_test_functions": 3,
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 0.68
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     1321,
+     1492,
+     1633
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4960,
+     5013
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5164,
+     5333,
+     5472
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3430,
+     3487
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4731,
+     4784
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6447,
+     6532
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2183,
+     2268
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3964,
+     4048
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2709,
+     2880,
+     3021
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5939,
+     6024
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7112,
+     7169
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4193,
+     4278
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     852,
+     937
+    ],
+    "impact": "Low"
+   }
+  ]
+ },
+ "data/solidifi_repo/buggy_contracts/Timestamp-Dependency/buggy_11.sol": {
+  "path": "data/solidifi_repo/buggy_contracts/Timestamp-Dependency/buggy_11.sol",
+  "pragma": "^0.5.0",
+  "n_test_functions": 1,
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.95
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "timestamp",
+    "offsets": [
+     3292,
+     3376
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12221,
+     12306
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7104,
+     7189
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     7599,
+     7770,
+     7911
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4413,
+     4466
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5759,
+     5816
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     10802,
+     10859
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5170,
+     5227
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     9514,
+     9685,
+     9826
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     8649,
+     8734
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2242,
+     2295
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4767,
+     4820
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     726,
+     811
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3676,
+     3732
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     986,
+     1039
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5295,
+     5352
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1217,
+     1388,
+     1529
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5622,
+     5678
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     1715,
+     1886,
+     2027
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     12622,
+     12679
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5443,
+     5527
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     6364,
+     6533,
+     6672
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     4005,
+     4090
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     11352,
+     11437
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     5013,
+     5065
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     2471,
+     2640,
+     2779
+    ],
+    "impact": "Low"
+   },
+   {
+    "check": "timestamp",
+    "offsets": [
+     3494,
+     3579
+    ],
+    "impact": "Low"
+   }
+  ]
+ }
+}

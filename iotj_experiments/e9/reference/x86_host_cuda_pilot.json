@@ -1,0 +1,85 @@
+{
+ "label": "host_test_cuda",
+ "threads": 1,
+ "repeats": 1,
+ "device": "cuda",
+ "limits": {
+  "cpu_max": null,
+  "memory_max": null
+ },
+ "cpu_count_visible": 12,
+ "environment": {
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "torch": "2.7.1+cu118",
+  "processor": "x86_64",
+  "cuda": "NVIDIA GeForce RTX 3050"
+ },
+ "run_dir": "iotj_experiments/runs/cv/iotj_cv_f0_s20261124_fedavg",
+ "model_state_sha256": "1f8f3032dbbf9f261581551177fe696a82143c15cbe5f4b42d937ed7dac87ca0",
+ "sample_n": 200,
+ "model_input_hash_mismatches": 0,
+ "import_sec": 1.7943306459928863,
+ "model_load_sec": 0.4136708950100001,
+ "per_function": {
+  "read": {
+   "n": 200,
+   "median_ms": 0.060075995861552656,
+   "p95_ms": 0.08141995785990729,
+   "mean_ms": 0.06324409492663108,
+   "max_ms": 0.26027197600342333
+  },
+  "parse": {
+   "n": 200,
+   "median_ms": 7.340643511270173,
+   "p95_ms": 67.85420419037108,
+   "mean_ms": 11.395308993814979,
+   "max_ms": 76.57994300825521
+  },
+  "graph": {
+   "n": 200,
+   "median_ms": 1.9052919960813597,
+   "p95_ms": 3.3373270169249727,
+   "mean_ms": 2.102147070254432,
+   "max_ms": 6.607061019167304
+  },
+  "infer_bound": {
+   "n": 200,
+   "median_ms": 98.86470848869067,
+   "p95_ms": 121.75671775185037,
+   "mean_ms": 99.82721824126202,
+   "max_ms": 503.2728209916968
+  },
+  "record": {
+   "n": 200,
+   "median_ms": 0.14249200467020273,
+   "p95_ms": 0.18996151047758755,
+   "mean_ms": 0.14056164465728216,
+   "max_ms": 0.42877302621491253
+  },
+  "total": {
+   "n": 200,
+   "median_ms": 109.00519650022034,
+   "p95_ms": 169.47044280095724,
+   "mean_ms": 113.52848004491534,
+   "max_ms": 506.7573520063888
+  }
+ },
+ "throughput_fn_per_sec": 8.808362444422487,
+ "replay": {
+  "round": 5,
+  "n": 5,
+  "median_ms": 48.508228006539866,
+  "p95_ms": 56.2943110067863,
+  "mean_ms": 50.647440599277616,
+  "max_ms": 57.67186501179822,
+  "verdicts": [
+   "OK:hash_match"
+  ]
+ },
+ "peak_rss_mb": 957.0859375,
+ "rss_after_load_mb": 625.2890625,
+ "records_sha256": "745bb0ccc0b096dc077faa9fd0821a951950c26864d26e1352b05b53019b9c8b",
+ "timestamp_utc": "2026-12-09T03:29:20Z"
+}

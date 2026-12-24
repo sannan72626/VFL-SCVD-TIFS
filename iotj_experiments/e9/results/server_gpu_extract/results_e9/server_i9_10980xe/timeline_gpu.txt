@@ -1,0 +1,2 @@
+05:37:47 start gpu_t36
+05:38:51 end gpu_t36 rc=0

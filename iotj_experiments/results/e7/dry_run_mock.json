@@ -1,0 +1,526 @@
+{
+ "plan_sha256": "3babd4455d550c42783728c9708495e8d06d1d203b88ac4965b0b57031e395df",
+ "run_dir": "iotj_experiments/runs/cv/iotj_cv_f0_s20261124_fedavg",
+ "summary": {
+  "backend": "mock",
+  "n_tx": 50,
+  "n_ok": 50,
+  "n_failed": 0,
+  "retries": 0,
+  "sequential_throughput_tx_per_sec": 1274.4744312106197,
+  "total_sec": 0.03923185807070695,
+  "by_type": {
+   "update": {
+    "latency_sec": {
+     "n": 15,
+     "median": 0.0006803279975429177,
+     "p95": 0.004881366901099682,
+     "min": 0.00019426600192673504,
+     "max": 0.005058566996012814,
+     "mean": 0.001649648401265343
+    },
+    "gas_used": null,
+    "calldata_bytes": {
+     "n": 15,
+     "median": 164,
+     "p95": 164.0,
+     "min": 164,
+     "max": 164,
+     "mean": 164.0
+    },
+    "new_storage_bytes": {
+     "n": 15,
+     "median": 32,
+     "p95": 32.0,
+     "min": 32,
+     "max": 32,
+     "mean": 32.0
+    }
+   },
+   "global": {
+    "latency_sec": {
+     "n": 5,
+     "median": 0.0004885480011580512,
+     "p95": 0.0007923939934698865,
+     "min": 0.00042356501217000186,
+     "max": 0.0008014539926080033,
+     "mean": 0.000590221001766622
+    },
+    "gas_used": null,
+    "calldata_bytes": {
+     "n": 5,
+     "median": 580,
+     "p95": 580.0,
+     "min": 580,
+     "max": 580,
+     "mean": 580.0
+    },
+    "new_storage_bytes": {
+     "n": 5,
+     "median": 544,
+     "p95": 544.0,
+     "min": 544,
+     "max": 544,
+     "mean": 544.0
+    }
+   },
+   "verdict": {
+    "latency_sec": {
+     "n": 20,
+     "median": 0.000556214501557406,
+     "p95": 0.0008267140874522738,
+     "min": 0.00034941900230478495,
+     "max": 0.0008287110103992745,
+     "mean": 0.000576374601223506
+    },
+    "gas_used": null,
+    "calldata_bytes": {
+     "n": 20,
+     "median": 228.0,
+     "p95": 228.0,
+     "min": 228,
+     "max": 228,
+     "mean": 228.0
+    },
+    "new_storage_bytes": {
+     "n": 20,
+     "median": 128.0,
+     "p95": 128.0,
+     "min": 128,
+     "max": 128,
+     "mean": 128.0
+    }
+   },
+   "prediction": {
+    "latency_sec": {
+     "n": 10,
+     "median": 7.640046533197165e-07,
+     "p95": 1.2964046618435528e-06,
+     "min": 6.659975042566657e-07,
+     "max": 1.4530087355524302e-06,
+     "mean": 8.535018423572182e-07
+    },
+    "gas_used": null,
+    "calldata_bytes": {
+     "n": 10,
+     "median": 164.0,
+     "p95": 164.0,
+     "min": 164,
+     "max": 164,
+     "mean": 164.0
+    },
+    "new_storage_bytes": {
+     "n": 10,
+     "median": 224.0,
+     "p95": 224.0,
+     "min": 224,
+     "max": 224,
+     "mean": 224.0
+    }
+   }
+  },
+  "finalized_rounds": 5
+ },
+ "transactions": [
+  {
+   "i": 0,
+   "type": "update",
+   "round": 1,
+   "latency_sec": 0.00019426600192673504,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 1,
+   "type": "update",
+   "round": 1,
+   "latency_sec": 0.00040859800355974585,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 2,
+   "type": "update",
+   "round": 1,
+   "latency_sec": 0.0003719300002558157,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 3,
+   "type": "global",
+   "round": 1,
+   "latency_sec": 0.00042356501217000186,
+   "calldata_bytes": 580,
+   "new_storage_slots": 17
+  },
+  {
+   "i": 4,
+   "type": "verdict",
+   "round": 1,
+   "latency_sec": 0.00040811000508256257,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 5,
+   "type": "verdict",
+   "round": 1,
+   "latency_sec": 0.00034941900230478495,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 6,
+   "type": "verdict",
+   "round": 1,
+   "latency_sec": 0.00042203300108667463,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 7,
+   "type": "verdict",
+   "round": 1,
+   "latency_sec": 0.0005419069930212572,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 8,
+   "type": "update",
+   "round": 2,
+   "latency_sec": 0.0004405509971547872,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 9,
+   "type": "update",
+   "round": 2,
+   "latency_sec": 0.00039765700057614595,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 10,
+   "type": "update",
+   "round": 2,
+   "latency_sec": 0.004486558013013564,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 11,
+   "type": "global",
+   "round": 2,
+   "latency_sec": 0.0004813840059796348,
+   "calldata_bytes": 580,
+   "new_storage_slots": 17
+  },
+  {
+   "i": 12,
+   "type": "verdict",
+   "round": 2,
+   "latency_sec": 0.0004457159957382828,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 13,
+   "type": "verdict",
+   "round": 2,
+   "latency_sec": 0.0004555490013444796,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 14,
+   "type": "verdict",
+   "round": 2,
+   "latency_sec": 0.00054517800163012,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 15,
+   "type": "verdict",
+   "round": 2,
+   "latency_sec": 0.00047567300498485565,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 16,
+   "type": "update",
+   "round": 3,
+   "latency_sec": 0.0005107549950480461,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 17,
+   "type": "update",
+   "round": 3,
+   "latency_sec": 0.004689918001531623,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 18,
+   "type": "update",
+   "round": 3,
+   "latency_sec": 0.0005677159933838993,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 19,
+   "type": "global",
+   "round": 3,
+   "latency_sec": 0.0004885480011580512,
+   "calldata_bytes": 580,
+   "new_storage_slots": 17
+  },
+  {
+   "i": 20,
+   "type": "verdict",
+   "round": 3,
+   "latency_sec": 0.0006700450030621141,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 21,
+   "type": "verdict",
+   "round": 3,
+   "latency_sec": 0.0004872270073974505,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 22,
+   "type": "verdict",
+   "round": 3,
+   "latency_sec": 0.0006513440021080896,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 23,
+   "type": "verdict",
+   "round": 3,
+   "latency_sec": 0.0005672510014846921,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 24,
+   "type": "update",
+   "round": 4,
+   "latency_sec": 0.0007137659995350987,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 25,
+   "type": "update",
+   "round": 4,
+   "latency_sec": 0.005058566996012814,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 26,
+   "type": "update",
+   "round": 4,
+   "latency_sec": 0.004805424003279768,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 27,
+   "type": "global",
+   "round": 4,
+   "latency_sec": 0.0007561539969174191,
+   "calldata_bytes": 580,
+   "new_storage_slots": 17
+  },
+  {
+   "i": 28,
+   "type": "verdict",
+   "round": 4,
+   "latency_sec": 0.00067135899735149,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 29,
+   "type": "verdict",
+   "round": 4,
+   "latency_sec": 0.0006573690043296665,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 30,
+   "type": "verdict",
+   "round": 4,
+   "latency_sec": 0.0005949920014245436,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 31,
+   "type": "verdict",
+   "round": 4,
+   "latency_sec": 0.000542205001693219,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 32,
+   "type": "update",
+   "round": 5,
+   "latency_sec": 0.0006803279975429177,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 33,
+   "type": "update",
+   "round": 5,
+   "latency_sec": 0.0006874850078020245,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 34,
+   "type": "update",
+   "round": 5,
+   "latency_sec": 0.0007312070083571598,
+   "calldata_bytes": 164,
+   "new_storage_slots": 1
+  },
+  {
+   "i": 35,
+   "type": "global",
+   "round": 5,
+   "latency_sec": 0.0008014539926080033,
+   "calldata_bytes": 580,
+   "new_storage_slots": 17
+  },
+  {
+   "i": 36,
+   "type": "verdict",
+   "round": 5,
+   "latency_sec": 0.0008266089862445369,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 37,
+   "type": "verdict",
+   "round": 5,
+   "latency_sec": 0.0008287110103992745,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 38,
+   "type": "verdict",
+   "round": 5,
+   "latency_sec": 0.0006766199949197471,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 39,
+   "type": "verdict",
+   "round": 5,
+   "latency_sec": 0.0007101750088622794,
+   "calldata_bytes": 228,
+   "new_storage_slots": 4
+  },
+  {
+   "i": 40,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 1.1049996828660369e-06,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 41,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 1.4530087355524302e-06,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 42,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 6.740010576322675e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 43,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 8.460046956315637e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 44,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 8.589995559304953e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 45,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 7.14004272595048e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 46,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 7.060007192194462e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 47,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 8.14005034044385e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 48,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 6.979971658438444e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  },
+  {
+   "i": 49,
+   "type": "prediction",
+   "round": 5,
+   "latency_sec": 6.659975042566657e-07,
+   "calldata_bytes": 164,
+   "new_storage_slots": 7
+  }
+ ]
+}

@@ -1,0 +1,1569 @@
+{
+ "run_dir": "iotj_experiments/runs/cv/iotj_cv_f0_s20261124_fedavg",
+ "session": "59597b0cf63c683b87c120387ebb9197",
+ "rounds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "concurrent": true,
+ "load_avg_at_end": [
+  1.005859375,
+  0.58544921875,
+  0.2490234375
+ ],
+ "rows": [
+  {
+   "scenario": "honest",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 4,
+   "num_reject": 0,
+   "refused": [],
+   "round_sec": 0.10273931299161632,
+   "admission_sec": 0.0006269220029935241,
+   "tally_sec": 0.0002595750120235607,
+   "max_replay_sec": 0.09844438500294928,
+   "median_replay_sec": 0.09676355701230932,
+   "max_sign_sec": 0.0001690659992164001,
+   "max_transport_sec": 0.00037706398870795965,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "honest",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 4,
+   "num_reject": 0,
+   "refused": [],
+   "round_sec": 0.08231993598747067,
+   "admission_sec": 0.0005834640032844618,
+   "tally_sec": 0.00027368299197405577,
+   "max_replay_sec": 0.07825247499567922,
+   "median_replay_sec": 0.07641438199789263,
+   "max_sign_sec": 0.00025560900394339114,
+   "max_transport_sec": 0.00046209400170482695,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "honest",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 4,
+   "num_reject": 0,
+   "refused": [],
+   "round_sec": 0.07362701000238303,
+   "admission_sec": 0.0005964760057395324,
+   "tally_sec": 0.0010427719971630722,
+   "max_replay_sec": 0.06868313599261455,
+   "median_replay_sec": 0.06835730800230522,
+   "max_sign_sec": 9.898500866256654e-05,
+   "max_transport_sec": 0.00039645598735660315,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "honest",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 4,
+   "num_reject": 0,
+   "refused": [],
+   "round_sec": 0.08338589999766555,
+   "admission_sec": 0.0005767469992861152,
+   "tally_sec": 0.00039598598959855735,
+   "max_replay_sec": 0.07909413700690493,
+   "median_replay_sec": 0.07770937599707395,
+   "max_sign_sec": 0.00014739199832547456,
+   "max_transport_sec": 0.0003699320077430457,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "honest",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 4,
+   "num_reject": 0,
+   "refused": [],
+   "round_sec": 0.09189266400062479,
+   "admission_sec": 0.0006429559871321544,
+   "tally_sec": 0.0004219539987388998,
+   "max_replay_sec": 0.08728304199757986,
+   "median_replay_sec": 0.08150123099039774,
+   "max_sign_sec": 0.00015636598982382566,
+   "max_transport_sec": 0.0003309010062366724,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "tampered_candidate",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.0787809070025105,
+   "admission_sec": 0.0006401780119631439,
+   "tally_sec": 0.00029824499506503344,
+   "max_replay_sec": 0.07514903500850778,
+   "median_replay_sec": 0.06966548599302769,
+   "max_sign_sec": 0.0001940119982464239,
+   "max_transport_sec": 0.00036521801666822284,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "tampered_candidate",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.08144210900354665,
+   "admission_sec": 0.0006186310056364164,
+   "tally_sec": 0.0003290839958935976,
+   "max_replay_sec": 0.07758199100499041,
+   "median_replay_sec": 0.07337755999469664,
+   "max_sign_sec": 0.00012002499715890735,
+   "max_transport_sec": 0.00034541300556156784,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "tampered_candidate",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.08462537000013981,
+   "admission_sec": 0.0005793389718746766,
+   "tally_sec": 0.00032801499764900655,
+   "max_replay_sec": 0.08045209800184239,
+   "median_replay_sec": 0.07736989900877234,
+   "max_sign_sec": 0.00011247000657022,
+   "max_transport_sec": 0.0004669139889301732,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "tampered_candidate",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.08148220799921546,
+   "admission_sec": 0.0005316380120348185,
+   "tally_sec": 0.0003436750121181831,
+   "max_replay_sec": 0.07739160099299625,
+   "median_replay_sec": 0.07655446900753304,
+   "max_sign_sec": 0.00010139300138689578,
+   "max_transport_sec": 0.0002939609985332936,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "tampered_candidate",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.08681438499479555,
+   "admission_sec": 0.0005412810132838786,
+   "tally_sec": 0.00033413800701964647,
+   "max_replay_sec": 0.08247282299271319,
+   "median_replay_sec": 0.07675128200207837,
+   "max_sign_sec": 0.00022103999799583107,
+   "max_transport_sec": 0.00046898500295355916,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "tampered_client_artifact",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.05070870299823582,
+   "admission_sec": 0.0005879680102225393,
+   "tally_sec": 0.00024442699213977903,
+   "max_replay_sec": 0.047267317000660114,
+   "median_replay_sec": 0.040391470000031404,
+   "max_sign_sec": 8.376299228984863e-05,
+   "max_transport_sec": 0.0003738109953701496,
+   "honest_reasons": [
+    "client_hash_mismatch:client_01"
+   ]
+  },
+  {
+   "scenario": "tampered_client_artifact",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.05122171399125364,
+   "admission_sec": 0.0005589810025412589,
+   "tally_sec": 0.00028601700614672154,
+   "max_replay_sec": 0.04700841799785849,
+   "median_replay_sec": 0.04288494800857734,
+   "max_sign_sec": 0.00012947400682605803,
+   "max_transport_sec": 0.0004799650050699711,
+   "honest_reasons": [
+    "client_hash_mismatch:client_01"
+   ]
+  },
+  {
+   "scenario": "tampered_client_artifact",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.04784967999148648,
+   "admission_sec": 0.0005459089879877865,
+   "tally_sec": 0.0004810679965885356,
+   "max_replay_sec": 0.04375135699228849,
+   "median_replay_sec": 0.04200612299609929,
+   "max_sign_sec": 0.00014297000598162413,
+   "max_transport_sec": 0.00039068699697963893,
+   "honest_reasons": [
+    "client_hash_mismatch:client_01"
+   ]
+  },
+  {
+   "scenario": "tampered_client_artifact",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.0448913770087529,
+   "admission_sec": 0.0005352500011213124,
+   "tally_sec": 0.00029809300031047314,
+   "max_replay_sec": 0.041085886012297124,
+   "median_replay_sec": 0.03938793898851145,
+   "max_sign_sec": 0.00012789700122084469,
+   "max_transport_sec": 0.00033458501275163144,
+   "honest_reasons": [
+    "client_hash_mismatch:client_01"
+   ]
+  },
+  {
+   "scenario": "tampered_client_artifact",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [],
+   "round_sec": 0.045822863990906626,
+   "admission_sec": 0.0005656749999616295,
+   "tally_sec": 0.0003473410033620894,
+   "max_replay_sec": 0.04140384199854452,
+   "median_replay_sec": 0.03768580900214147,
+   "max_sign_sec": 0.00024919099814724177,
+   "max_transport_sec": 0.00038886500988155603,
+   "honest_reasons": [
+    "client_hash_mismatch:client_01"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_ok_1",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 1,
+   "num_reject": 3,
+   "refused": [],
+   "round_sec": 0.0768886419973569,
+   "admission_sec": 0.000655070020002313,
+   "tally_sec": 0.00028220200329087675,
+   "max_replay_sec": 0.0735491439991165,
+   "median_replay_sec": 0.07225105998804793,
+   "max_sign_sec": 0.00013433300773613155,
+   "max_transport_sec": 0.0003906250058207661,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_ok_1",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 1,
+   "num_reject": 3,
+   "refused": [],
+   "round_sec": 0.07620046199008357,
+   "admission_sec": 0.0006339499814203009,
+   "tally_sec": 0.00032079999800771475,
+   "max_replay_sec": 0.0719200069870567,
+   "median_replay_sec": 0.07171911600744352,
+   "max_sign_sec": 9.993999265134335e-05,
+   "max_transport_sec": 0.00037674799386877567,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_ok_1",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 1,
+   "num_reject": 3,
+   "refused": [],
+   "round_sec": 0.08234776799508836,
+   "admission_sec": 0.0006746439903508872,
+   "tally_sec": 0.0003291449975222349,
+   "max_replay_sec": 0.07807924099324737,
+   "median_replay_sec": 0.07646060400293209,
+   "max_sign_sec": 0.00011335901217535138,
+   "max_transport_sec": 0.0003670489968499169,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_ok_1",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 1,
+   "num_reject": 3,
+   "refused": [],
+   "round_sec": 0.08792924600129481,
+   "admission_sec": 0.0005906570004299283,
+   "tally_sec": 0.0003411000070627779,
+   "max_replay_sec": 0.08421739499317482,
+   "median_replay_sec": 0.08321427699411288,
+   "max_sign_sec": 0.00011182200978510082,
+   "max_transport_sec": 0.000359566998668015,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_ok_1",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 1,
+   "num_reject": 3,
+   "refused": [],
+   "round_sec": 0.07800182100618258,
+   "admission_sec": 0.0008835679909680039,
+   "tally_sec": 0.00043576899042818695,
+   "max_replay_sec": 0.07255836599506438,
+   "median_replay_sec": 0.07030858698999509,
+   "max_sign_sec": 0.00012562899792101234,
+   "max_transport_sec": 0.00035090399615000933,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_reject_1",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_reject"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.07798795399139635,
+   "admission_sec": 0.0005823680112371221,
+   "tally_sec": 0.0003198769991286099,
+   "max_replay_sec": 0.07385862099181395,
+   "median_replay_sec": 0.07080015799147077,
+   "max_sign_sec": 0.00011053400521632284,
+   "max_transport_sec": 0.0003914090048056096,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_reject_1",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_reject"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.09087806499155704,
+   "admission_sec": 0.0006018490239512175,
+   "tally_sec": 0.00039525399915874004,
+   "max_replay_sec": 0.08717460199841298,
+   "median_replay_sec": 0.08014197800366674,
+   "max_sign_sec": 0.0001471900031901896,
+   "max_transport_sec": 0.00036857000668533146,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_reject_1",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_reject"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.08360074101074133,
+   "admission_sec": 0.0005592520028585568,
+   "tally_sec": 0.00029720200109295547,
+   "max_replay_sec": 0.07941948200459592,
+   "median_replay_sec": 0.07933250500354916,
+   "max_sign_sec": 0.00013023600331507623,
+   "max_transport_sec": 0.0004322269815020263,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_reject_1",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_reject"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.08927644899813458,
+   "admission_sec": 0.0005852900067111477,
+   "tally_sec": 0.0004148370062466711,
+   "max_replay_sec": 0.08487747800245415,
+   "median_replay_sec": 0.08250356600910891,
+   "max_sign_sec": 0.00012533100380096585,
+   "max_transport_sec": 0.00039273100264836103,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "byzantine_always_reject_1",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "always_reject"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": true,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.0892608809954254,
+   "admission_sec": 0.000568292016396299,
+   "tally_sec": 0.00036637399171013385,
+   "max_replay_sec": 0.08512464301020373,
+   "median_replay_sec": 0.0846164399990812,
+   "max_sign_sec": 0.00014261399337556213,
+   "max_transport_sec": 0.0004137730138609186,
+   "honest_reasons": [
+    "hash_match"
+   ]
+  },
+  {
+   "scenario": "colluding_always_ok_3",
+   "round": 1,
+   "modes": [
+    "honest",
+    "always_ok",
+    "always_ok",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": false,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.08837346000655089,
+   "admission_sec": 0.0006306319846771657,
+   "tally_sec": 0.0002710530097829178,
+   "max_replay_sec": 0.08447493900894187,
+   "median_replay_sec": 0.08302442099375185,
+   "max_sign_sec": 0.00011384800018277019,
+   "max_transport_sec": 0.00036538499989546835,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "colluding_always_ok_3",
+   "round": 2,
+   "modes": [
+    "honest",
+    "always_ok",
+    "always_ok",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": false,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.07893802800390404,
+   "admission_sec": 0.0009385010052938014,
+   "tally_sec": 0.00031354400562122464,
+   "max_replay_sec": 0.07456227199872956,
+   "median_replay_sec": 0.07285818400850985,
+   "max_sign_sec": 0.00012548500671982765,
+   "max_transport_sec": 0.00038066599518060684,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "colluding_always_ok_3",
+   "round": 3,
+   "modes": [
+    "honest",
+    "always_ok",
+    "always_ok",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": false,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.08248234199709259,
+   "admission_sec": 0.0006109890091465786,
+   "tally_sec": 0.00033684700611047447,
+   "max_replay_sec": 0.07866704600746743,
+   "median_replay_sec": 0.078332931996556,
+   "max_sign_sec": 0.00011134600208606571,
+   "max_transport_sec": 0.00036907200410496444,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "colluding_always_ok_3",
+   "round": 4,
+   "modes": [
+    "honest",
+    "always_ok",
+    "always_ok",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": false,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.08568209699296858,
+   "admission_sec": 0.0006014610116835684,
+   "tally_sec": 0.0003723249974427745,
+   "max_replay_sec": 0.08148790299310349,
+   "median_replay_sec": 0.07491085799119901,
+   "max_sign_sec": 0.00010278700210619718,
+   "max_transport_sec": 0.00034432999382261187,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "colluding_always_ok_3",
+   "round": 5,
+   "modes": [
+    "honest",
+    "always_ok",
+    "always_ok",
+    "always_ok"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": true,
+   "expected_finalized": true,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": false,
+   "num_ok": 3,
+   "num_reject": 1,
+   "refused": [],
+   "round_sec": 0.08379955901182257,
+   "admission_sec": 0.0006007850024616346,
+   "tally_sec": 0.0003398510016268119,
+   "max_replay_sec": 0.0795860200014431,
+   "median_replay_sec": 0.07507699399138801,
+   "max_sign_sec": 0.00014452500909101218,
+   "max_transport_sec": 0.0003637119953054935,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "forged_signature",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "bad_signature",
+    "bad_signature",
+    "bad_signature"
+   ],
+   "round_sec": 0.08456844199099578,
+   "admission_sec": 0.0008802530210232362,
+   "tally_sec": 0.0003331159969093278,
+   "max_replay_sec": 0.08026298000186216,
+   "median_replay_sec": 0.08002616999146994,
+   "max_sign_sec": 0.00013464399671647698,
+   "max_transport_sec": 0.0003795500088017434,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "forged_signature",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "bad_signature",
+    "bad_signature",
+    "bad_signature"
+   ],
+   "round_sec": 0.07897943300486077,
+   "admission_sec": 0.0007630660111317411,
+   "tally_sec": 0.0002644849882926792,
+   "max_replay_sec": 0.07453326899849344,
+   "median_replay_sec": 0.07421782400342636,
+   "max_sign_sec": 0.00011533999349921942,
+   "max_transport_sec": 0.0003776910016313195,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "forged_signature",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "bad_signature",
+    "bad_signature",
+    "bad_signature"
+   ],
+   "round_sec": 0.07999473500240128,
+   "admission_sec": 0.0008137539989547804,
+   "tally_sec": 0.0003019410069100559,
+   "max_replay_sec": 0.07598186600080226,
+   "median_replay_sec": 0.07497129899275023,
+   "max_sign_sec": 0.00019817099382635206,
+   "max_transport_sec": 0.0004377309960545972,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "forged_signature",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "bad_signature",
+    "bad_signature",
+    "bad_signature"
+   ],
+   "round_sec": 0.07652874299674295,
+   "admission_sec": 0.0008963129803305492,
+   "tally_sec": 0.0003869520005537197,
+   "max_replay_sec": 0.07223082000564318,
+   "median_replay_sec": 0.0708609860012075,
+   "max_sign_sec": 0.0001174060016637668,
+   "max_transport_sec": 0.0003895620029652491,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "forged_signature",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "bad_signature",
+    "bad_signature",
+    "bad_signature"
+   ],
+   "round_sec": 0.0862189499894157,
+   "admission_sec": 0.0008576270047342405,
+   "tally_sec": 0.0003530340036377311,
+   "max_replay_sec": 0.08160869000130333,
+   "median_replay_sec": 0.07739891699748114,
+   "max_sign_sec": 0.00012308399891480803,
+   "max_transport_sec": 0.0004017229948658496,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "replayed_verdict",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "stale_binding",
+    "stale_binding",
+    "stale_binding",
+    "stale_binding"
+   ],
+   "round_sec": 0.08863321700482629,
+   "admission_sec": 0.0010031530255218968,
+   "tally_sec": 0.00023862200032453984,
+   "max_replay_sec": 0.08395520500198472,
+   "median_replay_sec": 0.07761560000653844,
+   "max_sign_sec": 0.00013396100257523358,
+   "max_transport_sec": 0.0003979989851359278,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "replayed_verdict",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "stale_binding",
+    "stale_binding",
+    "stale_binding",
+    "stale_binding"
+   ],
+   "round_sec": 0.08142496101208963,
+   "admission_sec": 0.0008499930263496935,
+   "tally_sec": 0.00023902500106487423,
+   "max_replay_sec": 0.07730149499548133,
+   "median_replay_sec": 0.07595486400532536,
+   "max_sign_sec": 0.00013206899166107178,
+   "max_transport_sec": 0.0003515379939926788,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "replayed_verdict",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "stale_binding",
+    "stale_binding",
+    "stale_binding",
+    "stale_binding"
+   ],
+   "round_sec": 0.09201937800389715,
+   "admission_sec": 0.000909248017705977,
+   "tally_sec": 0.00032245300826616585,
+   "max_replay_sec": 0.08801139298884664,
+   "median_replay_sec": 0.07952452098834328,
+   "max_sign_sec": 0.0001384410134050995,
+   "max_transport_sec": 0.00032691100204829127,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "replayed_verdict",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "stale_binding",
+    "stale_binding",
+    "stale_binding",
+    "stale_binding"
+   ],
+   "round_sec": 0.0868335620034486,
+   "admission_sec": 0.0010279329726472497,
+   "tally_sec": 0.00034060100733768195,
+   "max_replay_sec": 0.08179335101158358,
+   "median_replay_sec": 0.07898181899508927,
+   "max_sign_sec": 0.00010437300079502165,
+   "max_transport_sec": 0.0003499930171528831,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "replayed_verdict",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "stale_binding",
+    "stale_binding",
+    "stale_binding",
+    "stale_binding"
+   ],
+   "round_sec": 0.07576984100160189,
+   "admission_sec": 0.0010238529794150963,
+   "tally_sec": 0.00034709100145846605,
+   "max_replay_sec": 0.07056447801005561,
+   "median_replay_sec": 0.06993815599707887,
+   "max_sign_sec": 0.000130892003653571,
+   "max_transport_sec": 0.00039220300095621496,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "unregistered_key",
+   "round": 1,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "unregistered_key",
+    "unregistered_key",
+    "unregistered_key"
+   ],
+   "round_sec": 0.08484239300014451,
+   "admission_sec": 0.0006530390091938898,
+   "tally_sec": 0.00044544399133883417,
+   "max_replay_sec": 0.07914679699752014,
+   "median_replay_sec": 0.0743287200020859,
+   "max_sign_sec": 0.000106209990917705,
+   "max_transport_sec": 0.00035761299659498036,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "unregistered_key",
+   "round": 2,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "unregistered_key",
+    "unregistered_key",
+    "unregistered_key"
+   ],
+   "round_sec": 0.08281494700349867,
+   "admission_sec": 0.0004604030109476298,
+   "tally_sec": 0.00026009300199802965,
+   "max_replay_sec": 0.07914432400139049,
+   "median_replay_sec": 0.07854383299127221,
+   "max_sign_sec": 0.00012598400644492358,
+   "max_transport_sec": 0.0004880330088781193,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "unregistered_key",
+   "round": 3,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "unregistered_key",
+    "unregistered_key",
+    "unregistered_key"
+   ],
+   "round_sec": 0.08326325099915266,
+   "admission_sec": 0.00046277002547867596,
+   "tally_sec": 0.00027667099493555725,
+   "max_replay_sec": 0.0792764000070747,
+   "median_replay_sec": 0.07900303100177553,
+   "max_sign_sec": 0.00025028899835888296,
+   "max_transport_sec": 0.0003762030100915581,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "unregistered_key",
+   "round": 4,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "unregistered_key",
+    "unregistered_key",
+    "unregistered_key"
+   ],
+   "round_sec": 0.07716388900007587,
+   "admission_sec": 0.0004906569956801832,
+   "tally_sec": 0.0003342279960634187,
+   "max_replay_sec": 0.07281076700019184,
+   "median_replay_sec": 0.0713978709973162,
+   "max_sign_sec": 0.00011572100629564375,
+   "max_transport_sec": 0.0003338519891258329,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  },
+  {
+   "scenario": "unregistered_key",
+   "round": 5,
+   "modes": [
+    "honest",
+    "honest",
+    "honest",
+    "honest"
+   ],
+   "validator_pids": [
+    421471,
+    421495,
+    421515,
+    421541
+   ],
+   "finalized": false,
+   "expected_finalized": false,
+   "as_expected": true,
+   "accepted_hash_is_recorded_candidate": null,
+   "num_ok": 0,
+   "num_reject": 4,
+   "refused": [
+    "unregistered_key",
+    "unregistered_key",
+    "unregistered_key"
+   ],
+   "round_sec": 0.08159058800083585,
+   "admission_sec": 0.0004835610161535442,
+   "tally_sec": 0.0003707860014401376,
+   "max_replay_sec": 0.07693810999626294,
+   "median_replay_sec": 0.07279076499980874,
+   "max_sign_sec": 0.00015930399240460247,
+   "max_transport_sec": 0.00045564498577732593,
+   "honest_reasons": [
+    "global_hash_mismatch"
+   ]
+  }
+ ]
+}

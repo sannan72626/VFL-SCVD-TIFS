@@ -1,0 +1,26 @@
+{
+ "files": 69,
+ "repos": 22,
+ "function_status": {
+  "ok": 580,
+  "no_body": 34
+ },
+ "consensus_counts": {
+  "clean": 579,
+  "reentrancy": 1
+ },
+ "unanimous_counts": {
+  "clean": 575
+ },
+ "any_fold_nonclean": 5,
+ "agreement_hist": {
+  "3": 2,
+  "4": 3,
+  "5": 575
+ },
+ "inference_sec_total": 494.07,
+ "slither_files_compiled": 18,
+ "slither_functions_analysed": 163,
+ "slither_flag_reentrancy": 12,
+ "slither_flag_timestamp": 13
+}
