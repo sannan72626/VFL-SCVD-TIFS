@@ -1,0 +1,95 @@
+slither iotj_experiments/e12/corpus/Thegaram__device-rental-platform/src/truffle/contracts/DeviceContract.sol 0.4.26
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/DoorEndPoint.sol None
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/Employee.sol None
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/EmployeeManagment.sol None
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/EndPointBase.sol None
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/LightsController.sol None
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/NetEndPoint.sol None
+slither iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/Ticket.sol 0.8.35
+slither iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/Authentication.sol 0.7.6
+slither iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/SuperChat.sol 0.8.35
+slither iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/VideoUpload.sol 0.8.35
+slither iotj_experiments/e12/corpus/chronicled__open-registry-ethereum/contracts/Registrar.sol None
+slither iotj_experiments/e12/corpus/chronicled__open-registry-ethereum/contracts/Registry.sol None
+slither iotj_experiments/e12/corpus/ssimunic__iot-device-management/contracts/DeviceManager.sol None
+slither iotj_experiments/e12/corpus/song-guo__sharemud/shareMUD.sol 0.8.35
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/AbstractAmbix.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/DutchAuction.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/KycAmbix.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/PublicAmbix.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/SharedCode.sol 0.5.17
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/SingletonHash.sol 0.5.17
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Factory.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Liability.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Lighthouse.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/XRT.sol None
+slither iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/validator/CancellationValidator.sol None
+slither iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/AccessControl.sol 0.7.6
+slither iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/Management.sol 0.7.6
+slither iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/Reputation.sol None
+slither iotj_experiments/e12/corpus/SiddharthJoy__blockchain-based-access-control-with-two-factor-authentication/access_control.sol 0.8.35
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/Project.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ProjectRegistry.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/UniversalFactory.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/UniversalFactoryV2.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/examples/DeviceNFT.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/examples/DummyDeviceGauge.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioID.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioIDRegistry.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioIDStore.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/libraries/LinkedAddressList.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/proxies/VerifyingProxy.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/proxies/VerifyingProxyV2.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/BaseResolver.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/ProfileResolver.sol None
+slither iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/PublicResolver.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Rolable.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Consumer.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Designer.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Distributor.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Manufacturer.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Regulator.sol None
+slither iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Retailer.sol None
+slither iotj_experiments/e12/corpus/buraqkhan__Medical-IOT-SmartContract/contracts/MedicalIOT.sol 0.8.35
+slither iotj_experiments/e12/corpus/rokibulroni__IoTSecurityBlockchain/contracts/IoTSecurity.sol 0.8.35
+slither iotj_experiments/e12/corpus/iagotd__edge-chain/edge-chain/contracts/EdgeChain.sol 0.5.17
+slither iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Clearing.sol None
+slither iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Double-sidedAuction.sol None
+slither iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Peer-to-peerEnergy.sol None
+slither iotj_experiments/e12/corpus/BEC2020__GridMix/gridmix-sol/gridMix.sol None
+slither iotj_experiments/e12/corpus/Yassin-MT__EETP/EETP.sol None
+slither iotj_experiments/e12/corpus/changchaishi__et-smart-contract-truffle/contracts/EnergyTrading.sol 0.5.17
+slither iotj_experiments/e12/corpus/changchaishi__et-smart-contract-truffle/contracts/EnergyTradingLite.sol 0.5.17
+slither iotj_experiments/e12/corpus/aalaoui12__energy-trading/contracts/marketplace.sol None
+slither iotj_experiments/e12/corpus/aalaoui12__energy-trading/contracts/registeruser.sol None
+slither iotj_experiments/e12/corpus/tzi21__p2p-energy-trading-smart-contracts/buyer.sol 0.7.6
+slither iotj_experiments/e12/corpus/tzi21__p2p-energy-trading-smart-contracts/seller.sol None
+slither iotj_experiments/e12/corpus/BlockInfinity__SmartMeterSignatureVerification/Verify.sol None
+slither iotj_experiments/e12/corpus/Ellops__solargrid-p2p/contracts/SolarDAO.sol 0.8.35
+slither iotj_experiments/e12/corpus/Ellops__solargrid-p2p/contracts/SolarStaking.sol None
+{
+ "files": 69,
+ "repos": 22,
+ "function_status": {
+  "ok": 580,
+  "no_body": 34
+ },
+ "consensus_counts": {
+  "clean": 579,
+  "reentrancy": 1
+ },
+ "unanimous_counts": {
+  "clean": 575
+ },
+ "any_fold_nonclean": 5,
+ "agreement_hist": {
+  "3": 2,
+  "4": 3,
+  "5": 575
+ },
+ "inference_sec_total": 494.07,
+ "slither_files_compiled": 18,
+ "slither_functions_analysed": 163,
+ "slither_flag_reentrancy": 12,
+ "slither_flag_timestamp": 13
+}

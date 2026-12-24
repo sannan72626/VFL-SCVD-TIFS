@@ -1,0 +1,10 @@
+{
+  "updates": [],
+  "globals": [],
+  "verdicts": [],
+  "outcomes": [],
+  "config": {
+    "num_validators": 4,
+    "quorum": 3
+  }
+}

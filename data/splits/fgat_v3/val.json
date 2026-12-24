@@ -1,0 +1,2440 @@
+{
+ "split": "val",
+ "split_seed": 20261023,
+ "split_dir_version": "fgat_v3",
+ "representation": "fgat-v3.0",
+ "storage_format": "fgat-v3-sparse-1",
+ "source": "data/function_graphs_v3",
+ "confirmatory_eligible": false,
+ "num_graphs": 139,
+ "class_distribution": {
+  "no_known_bug": 135,
+  "reentrancy": 2,
+  "arithmetic": 1,
+  "timestamp": 1
+ },
+ "manifest_sha256": "43ea59946ee4206ac6a445aadb915169551ee4d8b207b0aaaa8a1dc16a83337a",
+ "entries": [
+  {
+   "function_id": "smartbugs_curated/access_control/arbitrary_location_write_simple.sol#fn0",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/arbitrary_location_write_simple/fn0.pt",
+   "label": 0,
+   "model_input_sha256": "8a7983c7028ce04ad63431548b21cf7339a838533febf3c4d18543d6f4077b1e",
+   "graph_file_sha256": "ca5c66e24ee85003018c7e4be05a1fe3ddb67dc7e017e9b89cd0abd49b49cce7",
+   "isomorphic_input": "8a7983c7028ce04ad63431548b21cf7339a838533febf3c4d18543d6f4077b1e",
+   "family_id": "fam:smartbugs_access_control_arbitrary_location_write_simple",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bbbdb5367463fd3d1e11b2c569695d8b4734e3f88fcf937a34469a23121b01ab",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/arbitrary_location_write_simple.sol#fn2",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/arbitrary_location_write_simple/fn2.pt",
+   "label": 0,
+   "model_input_sha256": "6214c48d4624139109235b9d099f6a371968c47741358cfba3e8b2dae4baef05",
+   "graph_file_sha256": "70dd0cd706a37151c6dd8e272706c3395fa1377575da61fd9aae2c314240af9e",
+   "isomorphic_input": "6214c48d4624139109235b9d099f6a371968c47741358cfba3e8b2dae4baef05",
+   "family_id": "fam:smartbugs_access_control_arbitrary_location_write_simple",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bbbdb5367463fd3d1e11b2c569695d8b4734e3f88fcf937a34469a23121b01ab",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/arbitrary_location_write_simple.sol#fn4",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/arbitrary_location_write_simple/fn4.pt",
+   "label": 0,
+   "model_input_sha256": "707d8af6ae22c4991d2ff765b062bc78569f13d77fc19d91607c0c33820c02b6",
+   "graph_file_sha256": "e6256a071dfc4255e877d3bffe81e773cb5e93380e18dd0cf2d09479a7a6f06c",
+   "isomorphic_input": "707d8af6ae22c4991d2ff765b062bc78569f13d77fc19d91607c0c33820c02b6",
+   "family_id": "fam:smartbugs_access_control_arbitrary_location_write_simple",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bbbdb5367463fd3d1e11b2c569695d8b4734e3f88fcf937a34469a23121b01ab",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/arbitrary_location_write_simple.sol#fn5",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/arbitrary_location_write_simple/fn5.pt",
+   "label": 0,
+   "model_input_sha256": "2ad86b919b8f7116ebb73c2ec6e15390387a7ba95702c617ebd023074fc7c200",
+   "graph_file_sha256": "3411bd5d3a5cc0fefc2d0b5f151c903260daec6802efb455da1de33bf9f5ed2f",
+   "isomorphic_input": "2ad86b919b8f7116ebb73c2ec6e15390387a7ba95702c617ebd023074fc7c200",
+   "family_id": "fam:smartbugs_access_control_arbitrary_location_write_simple",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bbbdb5367463fd3d1e11b2c569695d8b4734e3f88fcf937a34469a23121b01ab",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn0",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn0.pt",
+   "label": 0,
+   "model_input_sha256": "edc20ca100100e4c5446d459fda5f58adf066457bc60ce1c6771dd517bfcc8b0",
+   "graph_file_sha256": "0df2b006135a6f269afd3e429867fdc4a8bb18b6227b8c350de8ec7324be516c",
+   "isomorphic_input": "edc20ca100100e4c5446d459fda5f58adf066457bc60ce1c6771dd517bfcc8b0",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 10
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn1",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn1.pt",
+   "label": 0,
+   "model_input_sha256": "85ec07ad1e0107dc259cd1129bc8cc1c2ca4c723d0716264279aebb0623c2291",
+   "graph_file_sha256": "18e10ed9029fe3261d5ad04daa6a5e7ae2365e818a726537e999433648c03ad4",
+   "isomorphic_input": "85ec07ad1e0107dc259cd1129bc8cc1c2ca4c723d0716264279aebb0623c2291",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn10",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn10.pt",
+   "label": 0,
+   "model_input_sha256": "07878c8a4f596bdc5faeea102c6a68d9731da542ab9d5633413454b4f1f3bc20",
+   "graph_file_sha256": "1f131cc5782bedf846b6abf0dc860108ef85c7532bf14d7275a908f6a2ea8179",
+   "isomorphic_input": "07878c8a4f596bdc5faeea102c6a68d9731da542ab9d5633413454b4f1f3bc20",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn11",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn11.pt",
+   "label": 0,
+   "model_input_sha256": "a54bf6d18b95f3939a1b6e1b264df8ddf1f6a085c6cec336cd44a2aabbf13300",
+   "graph_file_sha256": "25a004fe13d56bab048349098704dbee54e5a975733286d61aa2904ad4b0a408",
+   "isomorphic_input": "a54bf6d18b95f3939a1b6e1b264df8ddf1f6a085c6cec336cd44a2aabbf13300",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn12",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn12.pt",
+   "label": 0,
+   "model_input_sha256": "68ba2e569d96a70cdcd1398396d11a4671b3cc48b577d1a93c274d6dddd9422a",
+   "graph_file_sha256": "a9102bf61cf4c140d7332bb722a9fc9443d39007854038c58af7570eb5f7fffa",
+   "isomorphic_input": "68ba2e569d96a70cdcd1398396d11a4671b3cc48b577d1a93c274d6dddd9422a",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn13",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn13.pt",
+   "label": 0,
+   "model_input_sha256": "640f0b9e9f16dfea8f25400cf912833d6e5cb8c5b3b881afc8514ad2b7c7cb1c",
+   "graph_file_sha256": "b1a69679887f595055704423efcb323c9faa917827b7a50be707cd501b5f9de7",
+   "isomorphic_input": "640f0b9e9f16dfea8f25400cf912833d6e5cb8c5b3b881afc8514ad2b7c7cb1c",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn14",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn14.pt",
+   "label": 0,
+   "model_input_sha256": "1e1705f64b3273fdb08a2959d8a06743a4ae407479bae0837caa8ca8b5b42d2d",
+   "graph_file_sha256": "7a62c763dc4e9233a4f89b34b66e98137a9c5aeb5d4adf1c0a9018f4d2334f0e",
+   "isomorphic_input": "1e1705f64b3273fdb08a2959d8a06743a4ae407479bae0837caa8ca8b5b42d2d",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn15",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn15.pt",
+   "label": 0,
+   "model_input_sha256": "5fdf9bd8c718062185bc050271f090e593bfaa948681a86f485b8ca6d088b14a",
+   "graph_file_sha256": "2426de3c7f9166a278cdb3074ccd6cd8ce4e001c2913abd8065d0a19f6703e03",
+   "isomorphic_input": "5fdf9bd8c718062185bc050271f090e593bfaa948681a86f485b8ca6d088b14a",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn16",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn16.pt",
+   "label": 0,
+   "model_input_sha256": "4b132f0f5da927817b8662e09f68107ab6f9eba02952716e845c9862b3fdf09d",
+   "graph_file_sha256": "f8de7647ea0750d4f4958240404e8e2ee0062c8b75e5b4bd087329d425bfae3d",
+   "isomorphic_input": "4b132f0f5da927817b8662e09f68107ab6f9eba02952716e845c9862b3fdf09d",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn17",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn17.pt",
+   "label": 0,
+   "model_input_sha256": "412dc0be15a5175b20ddcbabedc85ca0816be77095f3e36dbb8c4590ad7f184b",
+   "graph_file_sha256": "f4b1ce16df45e97b9a97954af28dd50445b923b929cf58fcf19173338251883f",
+   "isomorphic_input": "412dc0be15a5175b20ddcbabedc85ca0816be77095f3e36dbb8c4590ad7f184b",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn18",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn18.pt",
+   "label": 0,
+   "model_input_sha256": "5747bdd11a29606784f90e232a08393a4f48907da2450ad035e98017d471afdf",
+   "graph_file_sha256": "73d4127998abef73b36afb238c116035da388b9ab901dad7f7fd66b4e45e741d",
+   "isomorphic_input": "5747bdd11a29606784f90e232a08393a4f48907da2450ad035e98017d471afdf",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn19",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn19.pt",
+   "label": 0,
+   "model_input_sha256": "b3a5cad83594685812a3abb3a08daa3770ba752b1a346653b558271afcef548b",
+   "graph_file_sha256": "b30b7bf468f049d39408814d7768aa3a56b964498bb31b2a851b9aba179ce859",
+   "isomorphic_input": "b3a5cad83594685812a3abb3a08daa3770ba752b1a346653b558271afcef548b",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn20",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn20.pt",
+   "label": 0,
+   "model_input_sha256": "8c8a1a01e57ff29a83745706314fd3de9051b998c03757a1f6a7c2b1e1953423",
+   "graph_file_sha256": "395ebe60cbcf3ed317c6600cdca183397992f92595e3e24d9e98f94dfcdb5367",
+   "isomorphic_input": "8c8a1a01e57ff29a83745706314fd3de9051b998c03757a1f6a7c2b1e1953423",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn21",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn21.pt",
+   "label": 0,
+   "model_input_sha256": "8a9df5c44d7be3b431b0c135c0eff67a8d0488336905fa3de9cc99238cb865af",
+   "graph_file_sha256": "d0b1d806fd9968abd6e8c91124e09120fbdfebda1fc664519ae020fcd66e1404",
+   "isomorphic_input": "8a9df5c44d7be3b431b0c135c0eff67a8d0488336905fa3de9cc99238cb865af",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn22",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn22.pt",
+   "label": 0,
+   "model_input_sha256": "aab8be65947fef0dc4426b5d69472897bce4221616112919a9862704587765a4",
+   "graph_file_sha256": "7e0d01649ac2b9cd970d98283c2b26e97dc7cc1542559d999dc47ae22ac5304f",
+   "isomorphic_input": "aab8be65947fef0dc4426b5d69472897bce4221616112919a9862704587765a4",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn23",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn23.pt",
+   "label": 0,
+   "model_input_sha256": "9c8a884cca2d83eaa2a85a6326c6620f6712d8d61eee512825adf2f109d592b6",
+   "graph_file_sha256": "22830b4251a211e6713ec1d493671da028df08576206b73187b4ca6e4f0f9f40",
+   "isomorphic_input": "9c8a884cca2d83eaa2a85a6326c6620f6712d8d61eee512825adf2f109d592b6",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn24",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn24.pt",
+   "label": 0,
+   "model_input_sha256": "842713e7a929e0196b664215b5fbaba9ab05be9aa06e85a3e068dfd600a2b883",
+   "graph_file_sha256": "47fe52058d4a2a55a16bd86cbc69e86f755da2fd6164fed4b88b434ba92c707d",
+   "isomorphic_input": "842713e7a929e0196b664215b5fbaba9ab05be9aa06e85a3e068dfd600a2b883",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn26",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn26.pt",
+   "label": 0,
+   "model_input_sha256": "f8e7f91b27428cd04907fed4c3d617ebfd41f9bea12b41c7d2f6552f6df11228",
+   "graph_file_sha256": "e2f0685b3a9d44473dc4bda2732b36e37418ed92639fffaffa4e82503c22602b",
+   "isomorphic_input": "f8e7f91b27428cd04907fed4c3d617ebfd41f9bea12b41c7d2f6552f6df11228",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn27",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn27.pt",
+   "label": 0,
+   "model_input_sha256": "a9dc0f67a065e8246086e50932d81b84bdca27721a7c95d2be29931efd59c409",
+   "graph_file_sha256": "b66b9b77bfd43df490afcd78f6a5a7835639aee75126f3648719249d34ac6043",
+   "isomorphic_input": "a9dc0f67a065e8246086e50932d81b84bdca27721a7c95d2be29931efd59c409",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn28",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn28.pt",
+   "label": 0,
+   "model_input_sha256": "fe5439c073fec8363179ba7a997dcdf909cba45150feff9424b335a5ca84bd79",
+   "graph_file_sha256": "f8d1329579888f8998d8fdc1f671c3224150adf2d06510ccf8f808a316c77c2d",
+   "isomorphic_input": "fe5439c073fec8363179ba7a997dcdf909cba45150feff9424b335a5ca84bd79",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn29",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn29.pt",
+   "label": 0,
+   "model_input_sha256": "f34c6b30fe5573f6517843e033c3f9d8415a7e3844bc969ba84321e795e6e082",
+   "graph_file_sha256": "1668b07fb94049bb2f85e64c02a86c5e28bc38f09ac16e545df47507199d52e1",
+   "isomorphic_input": "f34c6b30fe5573f6517843e033c3f9d8415a7e3844bc969ba84321e795e6e082",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn30",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn30.pt",
+   "label": 0,
+   "model_input_sha256": "b6b8ba376ef8e757a59cb8a597c253c8ed0775088d8aed090ba376692d39e131",
+   "graph_file_sha256": "ca390f56593ac585932c808a6698a728d0d2298664e5d4a206bf0cdc9081af47",
+   "isomorphic_input": "b6b8ba376ef8e757a59cb8a597c253c8ed0775088d8aed090ba376692d39e131",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn31",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn31.pt",
+   "label": 0,
+   "model_input_sha256": "47766be48576507c39fb7814a13028d76a2f886f9144344ce3928c257c89f6f5",
+   "graph_file_sha256": "e17bdfc277ab1420b0b438836c15f7e3a622ef6372ca7946edfd589b731ec462",
+   "isomorphic_input": "47766be48576507c39fb7814a13028d76a2f886f9144344ce3928c257c89f6f5",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn32",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn32.pt",
+   "label": 0,
+   "model_input_sha256": "df579afc7c0a7d276096bdceeb10b0b5f98f4ae54753ec37904f304e70a36fdc",
+   "graph_file_sha256": "4a073fcde3eac5823db1e7c0cb1f51da8d3267fa103a8884676b8ce127abfcec",
+   "isomorphic_input": "df579afc7c0a7d276096bdceeb10b0b5f98f4ae54753ec37904f304e70a36fdc",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn33",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn33.pt",
+   "label": 0,
+   "model_input_sha256": "514300295cfd5ffd986ce70fac9a58421a00480fab2b7860321ec2240576712e",
+   "graph_file_sha256": "def5b4aa01bbf113bb4f9d84b54e25fd7959bb5e5eaefe60ae0ed5682b207662",
+   "isomorphic_input": "514300295cfd5ffd986ce70fac9a58421a00480fab2b7860321ec2240576712e",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn34",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn34.pt",
+   "label": 0,
+   "model_input_sha256": "69c2b8308e719250d6c3c294857f189d177c3a31b5eef21fe8024868b0dd8b59",
+   "graph_file_sha256": "83a99df3f2fd688fcfdd8688aeb088c92a6fe490065adb27197835c9887e570c",
+   "isomorphic_input": "69c2b8308e719250d6c3c294857f189d177c3a31b5eef21fe8024868b0dd8b59",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn35",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn35.pt",
+   "label": 0,
+   "model_input_sha256": "b9452864020e2540327b84b44f7a48f7cb30cd9d640d41679f6f3cf188139ec9",
+   "graph_file_sha256": "9028e0b45c265521854d77c478f14027bc617c3d3c1f400dcc8348a75f3d5b1d",
+   "isomorphic_input": "b9452864020e2540327b84b44f7a48f7cb30cd9d640d41679f6f3cf188139ec9",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn37",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn37.pt",
+   "label": 0,
+   "model_input_sha256": "8205e5ab880809d8faf4e5cb74e6ae20e12b80cae75711c86a83768158ed4137",
+   "graph_file_sha256": "4bdf34f1d8210eb9495bdae2bb529f97d92cc9c5f168b49edcd2101387931ca2",
+   "isomorphic_input": "8205e5ab880809d8faf4e5cb74e6ae20e12b80cae75711c86a83768158ed4137",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn38",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn38.pt",
+   "label": 0,
+   "model_input_sha256": "18f19f8fbf199beb134cb745481d6746016afab38a1da5dd1238a1934d95e132",
+   "graph_file_sha256": "7b44998e4982acb91b98598bb55caaad33b3722d89aa36f3d80422f673f6d9ce",
+   "isomorphic_input": "18f19f8fbf199beb134cb745481d6746016afab38a1da5dd1238a1934d95e132",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn39",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn39.pt",
+   "label": 0,
+   "model_input_sha256": "deae3fb85112eaac37676f5028404e84f08e3125f00c56d8c7ae42b7e08f3319",
+   "graph_file_sha256": "9056722be52b38c4988ebc3625b47bf1ecda9f979d82362902a1c97476fe00b6",
+   "isomorphic_input": "deae3fb85112eaac37676f5028404e84f08e3125f00c56d8c7ae42b7e08f3319",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn6",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn6.pt",
+   "label": 0,
+   "model_input_sha256": "853e0b8fe02249031a766ba7bea754ea8451944f2b88e2029b330ee5d73d6f2e",
+   "graph_file_sha256": "effbf0cfe66c5718b9a9c086a35a1ab043999e1d172d8c3122132ec35021e39d",
+   "isomorphic_input": "853e0b8fe02249031a766ba7bea754ea8451944f2b88e2029b330ee5d73d6f2e",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn8",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn8.pt",
+   "label": 0,
+   "model_input_sha256": "79c36365aa838139e28ddc0d56ea4c1d0db84f667656049d488e659a7f4a85e6",
+   "graph_file_sha256": "d0894afe9bdbeee15540a16fad724730a46af7166852dd93614beed617c3a728",
+   "isomorphic_input": "79c36365aa838139e28ddc0d56ea4c1d0db84f667656049d488e659a7f4a85e6",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_1.sol#fn9",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_1/fn9.pt",
+   "label": 0,
+   "model_input_sha256": "52efbe4c5f0f2cd546a2f0136e8ed33cbe5e4e091d42d524c690d72cd85efaa5",
+   "graph_file_sha256": "6510643aa18a74c3bcc4fae32d68ecf6fc6a1253121971f7c25e86004288402b",
+   "isomorphic_input": "52efbe4c5f0f2cd546a2f0136e8ed33cbe5e4e091d42d524c690d72cd85efaa5",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ca6d797c809ab8f67d8833e1208a16d7f284307ed0418fdd29a171d0b6e7cec9",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_2.sol#fn13",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_2/fn13.pt",
+   "label": 0,
+   "model_input_sha256": "6ddb12ad031b75b37138e9db95aeb0d6004ed15aa27ebffc84efd675ac3f62ec",
+   "graph_file_sha256": "9ae33ca38c26a89e5207d58fec958200f6fb5c57f0737f28254408db10eb7b81",
+   "isomorphic_input": "6ddb12ad031b75b37138e9db95aeb0d6004ed15aa27ebffc84efd675ac3f62ec",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3026bd9ff80d0a4b7d166c0d4d2aad07063d05a67e3df9267d9580933d1a529e",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_2.sol#fn22",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_2/fn22.pt",
+   "label": 0,
+   "model_input_sha256": "5e13c49f3d2e928923a7586153342a182f1cce84865a3ca1b4b9ad82e052f2c6",
+   "graph_file_sha256": "26a3e7204aac48f22047a6dd295614c7afe612b23fb7b30a92cb6f8921f32067",
+   "isomorphic_input": "5e13c49f3d2e928923a7586153342a182f1cce84865a3ca1b4b9ad82e052f2c6",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3026bd9ff80d0a4b7d166c0d4d2aad07063d05a67e3df9267d9580933d1a529e",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_2.sol#fn25",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_2/fn25.pt",
+   "label": 0,
+   "model_input_sha256": "ae143b2228d7b87b459208e03eb1f8fb9f30a9efcb6abf387411a5f98c56c6a7",
+   "graph_file_sha256": "91c488ceafc729eb748d91da35c6f6969f7e8c093a3d7e524ab5c4623ea6cdd0",
+   "isomorphic_input": "ae143b2228d7b87b459208e03eb1f8fb9f30a9efcb6abf387411a5f98c56c6a7",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3026bd9ff80d0a4b7d166c0d4d2aad07063d05a67e3df9267d9580933d1a529e",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/access_control/parity_wallet_bug_2.sol#fn29",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/access_control/parity_wallet_bug_2/fn29.pt",
+   "label": 0,
+   "model_input_sha256": "7b92808b311bf785f595b65645de3d39352d687b0422fa6b1e4ad77041c51040",
+   "graph_file_sha256": "7d9bd0b46df4b8cbd6f89a756c527bc9f5eaad9e4357487ea3e8466a55af70d4",
+   "isomorphic_input": "7b92808b311bf785f595b65645de3d39352d687b0422fa6b1e4ad77041c51040",
+   "family_id": "fam:smartbugs_access_control_parity_wallet_bug_1",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3026bd9ff80d0a4b7d166c0d4d2aad07063d05a67e3df9267d9580933d1a529e",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/front_running/eth_tx_order_dependence_minimal.sol#fn0",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/front_running/eth_tx_order_dependence_minimal/fn0.pt",
+   "label": 0,
+   "model_input_sha256": "3ff4cc3735ff583fe877b2cadc7be87b14ee6f1c723b333f3342b9c5d5b4764e",
+   "graph_file_sha256": "c1d23a7156f114d2934ecd0b00c197b1c7e164fb845bf1e16b2607c588786457",
+   "isomorphic_input": "3ff4cc3735ff583fe877b2cadc7be87b14ee6f1c723b333f3342b9c5d5b4764e",
+   "family_id": "fam:smartbugs_front_running_eth_tx_order_dependence_minimal",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff02571525b00a0261fa98cc57fc00822124d72ce0039b4e46423523154bf5ed",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol#fn0",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4/fn0.pt",
+   "label": 0,
+   "model_input_sha256": "1cf0dafc3bb01537072a12e622d7d8dbacd90c3b1b63ad5b0efd92df3492b7c4",
+   "graph_file_sha256": "fa824144a6d86cb64f09a26747b817eaa4b17e64b296d40dd15ca8976802c58c",
+   "isomorphic_input": "1cf0dafc3bb01537072a12e622d7d8dbacd90c3b1b63ad5b0efd92df3492b7c4",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bcd0fdfad9f6594fdbc940967321856490ed4bffbe8b6ab9c75c6b85072528a5",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 3
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol#fn1",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4/fn1.pt",
+   "label": 0,
+   "model_input_sha256": "afb7d89c73e91714ae2501bac32721303c26304b484ec5ed24398ed3985fe9a0",
+   "graph_file_sha256": "1d17a9d524ffb2cdf706f9fc1fb95e8447de854f61c99e4f77c0059d69fb2fe5",
+   "isomorphic_input": "afb7d89c73e91714ae2501bac32721303c26304b484ec5ed24398ed3985fe9a0",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bcd0fdfad9f6594fdbc940967321856490ed4bffbe8b6ab9c75c6b85072528a5",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 3
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol#fn0",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782/fn0.pt",
+   "label": 0,
+   "model_input_sha256": "3c75a1f6c99c547d37edaeb16897a42bead4a5f5216ca40980f6d24fc9ca0785",
+   "graph_file_sha256": "c956f9e28f96142b6aaec409af0a3062cb9639989d7b5e593e058cbf25eacfab",
+   "isomorphic_input": "3c75a1f6c99c547d37edaeb16897a42bead4a5f5216ca40980f6d24fc9ca0785",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "abaee44880752eb3217f7744d09edec81cef9f6aa7efc8affbb058a79603b64c",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol#fn1",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782/fn1.pt",
+   "label": 0,
+   "model_input_sha256": "2cb9c0df2f4002789f71b316e5f6be7caf2f168fc938505ce57ef93c4e02d91e",
+   "graph_file_sha256": "9e1c75792e2c6b03f7f1d6ed915f9ba9aed24522cc9ef9d2895aef7ad35fec64",
+   "isomorphic_input": "2cb9c0df2f4002789f71b316e5f6be7caf2f168fc938505ce57ef93c4e02d91e",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "abaee44880752eb3217f7744d09edec81cef9f6aa7efc8affbb058a79603b64c",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol#fn2",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782/fn2.pt",
+   "label": 0,
+   "model_input_sha256": "e65691f431126e643747b1dc95eb0d791fc23949a441e9dc30eaa3e0958a2f58",
+   "graph_file_sha256": "fd1d3dbf39d502594d32969586511150671e959b46c9e930703267c133a3c81e",
+   "isomorphic_input": "e65691f431126e643747b1dc95eb0d791fc23949a441e9dc30eaa3e0958a2f58",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "abaee44880752eb3217f7744d09edec81cef9f6aa7efc8affbb058a79603b64c",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol#fn1",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344/fn1.pt",
+   "label": 0,
+   "model_input_sha256": "5851818a569d8ca8e49a3402a3a21c2b163c2b634a3ff61f6b50b04d4b670402",
+   "graph_file_sha256": "25f1ff0797ec7fe8c6a72ca274abd14df769c5f2225da15c02b7ab043d9f3733",
+   "isomorphic_input": "5851818a569d8ca8e49a3402a3a21c2b163c2b634a3ff61f6b50b04d4b670402",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "14de5808a50fc6b7efcebad0f9d5782e0523bdab13e8bedc1f328912cd4ef036",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 3
+  },
+  {
+   "function_id": "smartbugs_curated/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol#fn1",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e/fn1.pt",
+   "label": 0,
+   "model_input_sha256": "d501d6aa17858d3ce222b4a4b923a6475f1836c00fd61f04ed14513b2f3f0ab4",
+   "graph_file_sha256": "a67a6ed172917777f6eec8e1af2af20a26319c49902cabe54e4547de783807ff",
+   "isomorphic_input": "d501d6aa17858d3ce222b4a4b923a6475f1836c00fd61f04ed14513b2f3f0ab4",
+   "family_id": "fam:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3f826e89f8ac48c86cef51681eb0d3fb05975d4764f38606e6f629dce68ab099",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn10",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn10.pt",
+   "label": 0,
+   "model_input_sha256": "de2a4ecf905d02c6f2172012d713ee11d194971ee2970ca35de248da5be2be85",
+   "graph_file_sha256": "a1bc3350b8e5f04d74ee64818a7fce88c288ec7b0d927d66423df823bdace622",
+   "isomorphic_input": "de2a4ecf905d02c6f2172012d713ee11d194971ee2970ca35de248da5be2be85",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn11",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn11.pt",
+   "label": 0,
+   "model_input_sha256": "92ce93057dd7913d338e4b5b84447baedee44d29a01e4ecc0eb3fce45de3677b",
+   "graph_file_sha256": "423f5f41fecf898fe9977676356869d8ebd4b202232d6588c5f22cac96003bff",
+   "isomorphic_input": "92ce93057dd7913d338e4b5b84447baedee44d29a01e4ecc0eb3fce45de3677b",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn12",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn12.pt",
+   "label": 0,
+   "model_input_sha256": "4ff7d721b86691ff8cea3c0d09f0093c6471652b1a959c6ac4a1e5e4bec61abd",
+   "graph_file_sha256": "16f71dc5791a43ce5d444258f26b8ced9f5d9d43f4ee51c80ef86c6661391756",
+   "isomorphic_input": "4ff7d721b86691ff8cea3c0d09f0093c6471652b1a959c6ac4a1e5e4bec61abd",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn15",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn15.pt",
+   "label": 0,
+   "model_input_sha256": "14a56e3848addb9309b34e748b38f7e35863ba55189f919ea0d182a366059fb5",
+   "graph_file_sha256": "8738385b24eb3ee271ade2f156db73fd6e5e10bf4567002aaaaefaa029971cd4",
+   "isomorphic_input": "14a56e3848addb9309b34e748b38f7e35863ba55189f919ea0d182a366059fb5",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn18",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn18.pt",
+   "label": 0,
+   "model_input_sha256": "a47a958829f4f6a28191e411c61f810f04f8a54cf9e655fe8d1febab139b0496",
+   "graph_file_sha256": "c2eebf8e04c6590d9cb792a273e97ad8f8da7857469cd61c6453676b7f60e5a6",
+   "isomorphic_input": "a47a958829f4f6a28191e411c61f810f04f8a54cf9e655fe8d1febab139b0496",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn19",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn19.pt",
+   "label": 0,
+   "model_input_sha256": "9ddec44ff0278261a659a9fc2e3fb64d83aeee378847e383e56ab154da30af49",
+   "graph_file_sha256": "f248a0ca023c4bf2a5e81649e31ef7431dad16b396fc30f42976eb60c811ca69",
+   "isomorphic_input": "9ddec44ff0278261a659a9fc2e3fb64d83aeee378847e383e56ab154da30af49",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn2",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn2.pt",
+   "label": 0,
+   "model_input_sha256": "f4b2c1f6a8f16081b93ce91f413508c7709f25f8649fe8a990b9ed973b748b4d",
+   "graph_file_sha256": "0d31fd04c676f224a99c6b4fb8efae5078c06408c00edac8f036512134f84b0d",
+   "isomorphic_input": "f4b2c1f6a8f16081b93ce91f413508c7709f25f8649fe8a990b9ed973b748b4d",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn3",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn3.pt",
+   "label": 0,
+   "model_input_sha256": "c84988a0fd42b5731190306e816a6d06e606bb99a3e35deb862866bcd819b34d",
+   "graph_file_sha256": "7e9ee33e67f8c568e3d45583d5a1a17d3ce9b2f98f497a99c9b5672d452064a8",
+   "isomorphic_input": "c84988a0fd42b5731190306e816a6d06e606bb99a3e35deb862866bcd819b34d",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn4",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn4.pt",
+   "label": 0,
+   "model_input_sha256": "154319066ed9e1e142ef94bb90ce39b3748fcc938fa24661ce9a0493401826aa",
+   "graph_file_sha256": "1541dee19815a7bd5c4866277417774fc53903fe125b213f85654e5069f89e21",
+   "isomorphic_input": "154319066ed9e1e142ef94bb90ce39b3748fcc938fa24661ce9a0493401826aa",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn5",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn5.pt",
+   "label": 0,
+   "model_input_sha256": "a7267457fddee577f53faa86e6725f6822e50dc3201769d8cb6a335e0a2fdd96",
+   "graph_file_sha256": "16bd1ed98e3d776946bdc474ded7a9ccd8b526f7f88d1e04372ad390a2a0482d",
+   "isomorphic_input": "a7267457fddee577f53faa86e6725f6822e50dc3201769d8cb6a335e0a2fdd96",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 2
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn6",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn6.pt",
+   "label": 0,
+   "model_input_sha256": "49c67d36b482c72b28a288875d3e901ca533b5ec79876da732568242c53a10cc",
+   "graph_file_sha256": "6b1571e9908e5e33e6c6d2ebff9c0b214656d2fa1fb413da5a2c7d7ffb1d1278",
+   "isomorphic_input": "49c67d36b482c72b28a288875d3e901ca533b5ec79876da732568242c53a10cc",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 4
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#fn9",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e/fn9.pt",
+   "label": 0,
+   "model_input_sha256": "6cfe267985e7cc1cfe216e224f6572052875227916c0c1993d1d9dde9d50f580",
+   "graph_file_sha256": "f953752b5296f9e542bf3561a7baea8a81791d8be7e2e92270bf01bf4771bd30",
+   "isomorphic_input": "6cfe267985e7cc1cfe216e224f6572052875227916c0c1993d1d9dde9d50f580",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "cd990cb200f29075f790bed8d2a7f15e7b01a974c533e6206a28842aaa29f368",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol#fn9",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4/fn9.pt",
+   "label": 0,
+   "model_input_sha256": "37e5a7f9ac592b87f37552004b287088665d7f42997fdf14a1afdeac5fef6b2b",
+   "graph_file_sha256": "28b42a77fb834b8f83c3882bd0d43e66d4698dede88824a6c935858e7cf2ce22",
+   "isomorphic_input": "37e5a7f9ac592b87f37552004b287088665d7f42997fdf14a1afdeac5fef6b2b",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "bbf1dd05a6ff65c4c73313271ec59f58ae60c51ccf7d9dd4debafaab63b0b3cc",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "smartbugs_curated/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol#fn0",
+   "graph_path": "data/function_graphs_v3/graphs/smartbugs_curated/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7/fn0.pt",
+   "label": 0,
+   "model_input_sha256": "089e85ac523eeb4299c18ce9bc332433382749c360cdcdc5c6e9c7db246cafe2",
+   "graph_file_sha256": "0d8c56d68a2f37e56571a825284262af0e4ef09489a61b3c811940b6558f180d",
+   "isomorphic_input": "089e85ac523eeb4299c18ce9bc332433382749c360cdcdc5c6e9c7db246cafe2",
+   "family_id": "fam:smartbugs_unchecked_low_level_calls_0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "649cc3600798f83d8ed12f181472a4b95938996a001e72025e65b57606f3f969",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 1
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_11.sol#fn18",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_11/fn18.pt",
+   "label": 2,
+   "model_input_sha256": "86d97d21d73b0f759a99c6911169e5dfba1cf891e40f2723f6deb1ed47350745",
+   "graph_file_sha256": "a88c00db707498a3143225c0c1b9ccc8c444f9cf41d34e89299f37edf172430a",
+   "isomorphic_input": "86d97d21d73b0f759a99c6911169e5dfba1cf891e40f2723f6deb1ed47350745",
+   "family_id": "fam:solidifi_base_11",
+   "unit": "unit:sb:smartbugs_arithmetic_token",
+   "templates": [
+    "6c69c4d2110e7117"
+   ],
+   "role": "sink",
+   "source_sha256": "e13939d166e335f88d80316e64d2415ba340a35a22dee7844cb6d774585f858c",
+   "caveats": [],
+   "copies_in_split": 49
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_11.sol#fn41",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_11/fn41.pt",
+   "label": 0,
+   "model_input_sha256": "bbf45f7a98d3ba43228db7437d5eabf4a6b6ec06e27850aebff7263acc7e7661",
+   "graph_file_sha256": "6c69f5904cbfedbbafc7661ec3bcd42a040cfef4c6e2b0848ddf4d4cdfff586a",
+   "isomorphic_input": "bbf45f7a98d3ba43228db7437d5eabf4a6b6ec06e27850aebff7263acc7e7661",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "e13939d166e335f88d80316e64d2415ba340a35a22dee7844cb6d774585f858c",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_11.sol#fn43",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_11/fn43.pt",
+   "label": 0,
+   "model_input_sha256": "b9df6e0198c29550eef63e6e15ee8c5e3bf8b672f047f02bd4923df0d2692402",
+   "graph_file_sha256": "a4867004b745cc552a26c477188bb39a0464e4beb56c62297a4857bcfaa93fb8",
+   "isomorphic_input": "b9df6e0198c29550eef63e6e15ee8c5e3bf8b672f047f02bd4923df0d2692402",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "e13939d166e335f88d80316e64d2415ba340a35a22dee7844cb6d774585f858c",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_11.sol#fn47",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_11/fn47.pt",
+   "label": 0,
+   "model_input_sha256": "4783ff393a0fbba785daf90d588e0cec01be8fe01d01af500d0f63ae33280d08",
+   "graph_file_sha256": "a87f205af3696019bc2b5ffb4b6ab6fbce112020e9a5ab385e5489ee3a7d2d46",
+   "isomorphic_input": "4783ff393a0fbba785daf90d588e0cec01be8fe01d01af500d0f63ae33280d08",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "e13939d166e335f88d80316e64d2415ba340a35a22dee7844cb6d774585f858c",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_11.sol#fn51",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_11/fn51.pt",
+   "label": 0,
+   "model_input_sha256": "c83d4572f6f02aa364b693fd2acc211e34cc730f691041533be7f96051f82f01",
+   "graph_file_sha256": "992edfd1a1fc3a5b72b3c4b4cacd3c2e9f31218baf2467ca03e12aa901e9c2f5",
+   "isomorphic_input": "c83d4572f6f02aa364b693fd2acc211e34cc730f691041533be7f96051f82f01",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "e13939d166e335f88d80316e64d2415ba340a35a22dee7844cb6d774585f858c",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn13",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn13.pt",
+   "label": 0,
+   "model_input_sha256": "3be74d32147324e61e59c34c97d3c909fdd0052cea63ee07851391e2e42c2a75",
+   "graph_file_sha256": "5b3a3f8c1203541fe5457e7c52e72e41c0686ed5c7bd468b0f6c73cf4795a3d2",
+   "isomorphic_input": "3be74d32147324e61e59c34c97d3c909fdd0052cea63ee07851391e2e42c2a75",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn15",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn15.pt",
+   "label": 0,
+   "model_input_sha256": "76cde3239b3e88f4bc9cd0049669f7693f00a21a901c0a86cb892a8654ac3f33",
+   "graph_file_sha256": "8cb651fa08e19be5cf7b4bcd2942530979672222b580dfa18f571d699d1adae7",
+   "isomorphic_input": "76cde3239b3e88f4bc9cd0049669f7693f00a21a901c0a86cb892a8654ac3f33",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn17",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn17.pt",
+   "label": 0,
+   "model_input_sha256": "5805242db0b22ef5573f9779ea3ee77c86056d1a4f53a2f7e569ad43be866b4c",
+   "graph_file_sha256": "4e9df2fd0ad73d21241c3efdb84698e68af65d5c0a0a23c9b8053f3f7e1501df",
+   "isomorphic_input": "5805242db0b22ef5573f9779ea3ee77c86056d1a4f53a2f7e569ad43be866b4c",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn19",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn19.pt",
+   "label": 0,
+   "model_input_sha256": "007d68f2e4e806ed9ed8902b2f9f68e993fa821271631c52459cc0dbc38fd981",
+   "graph_file_sha256": "8f20b6fa8fea5d003881525e5e8b2c968c0e05474831529fec4bbaa4c2c81a4c",
+   "isomorphic_input": "007d68f2e4e806ed9ed8902b2f9f68e993fa821271631c52459cc0dbc38fd981",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn23",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn23.pt",
+   "label": 0,
+   "model_input_sha256": "0011d83fce53d586d2debcb750f52ff6090653e5837c5771182c419299247293",
+   "graph_file_sha256": "91ae1b06f3aa9e900416f1cad78b0ecdfc6fa53118472093b6436c341116d575",
+   "isomorphic_input": "0011d83fce53d586d2debcb750f52ff6090653e5837c5771182c419299247293",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn25",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn25.pt",
+   "label": 0,
+   "model_input_sha256": "2bbfd60017e08e43ee83666b28bacb8a3686b496dc13e0ed946eac2dc2989138",
+   "graph_file_sha256": "8a37551f05c7160eaeb36bf27c8391493f9e9bb45979ed12df6239c432a1fd6f",
+   "isomorphic_input": "2bbfd60017e08e43ee83666b28bacb8a3686b496dc13e0ed946eac2dc2989138",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_2.sol#fn27",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_2/fn27.pt",
+   "label": 0,
+   "model_input_sha256": "a8b2c92991009f0f76a4b3eec7aea47c4cda6a168f3d6926b217a7a994f29306",
+   "graph_file_sha256": "77582a5bb283e65c375953fdc98144dbaa5e9b2c012dbb4a3ca791e5df07a4e7",
+   "isomorphic_input": "a8b2c92991009f0f76a4b3eec7aea47c4cda6a168f3d6926b217a7a994f29306",
+   "family_id": "fam:solidifi_base_2",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "99d16be93d081e85cec67a5f55fd3758789770d79a773072ec5944d12331b378",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn20",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn20.pt",
+   "label": 0,
+   "model_input_sha256": "ca30059952ff9ecbaf9014f5d422f988370379ea1226715fc8bb487da047edb8",
+   "graph_file_sha256": "ae7a6013affcefacfbde20e970026aa3aa9062c6850483985f5f0152ee2fba3d",
+   "isomorphic_input": "ca30059952ff9ecbaf9014f5d422f988370379ea1226715fc8bb487da047edb8",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn31",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn31.pt",
+   "label": 0,
+   "model_input_sha256": "5c5792c2d553cf1f9c5dc37d885364e900a70c4f33e6a999cfefa2878f4f75d8",
+   "graph_file_sha256": "315246c66aaa025bfbce0e576302e31019e978326c49ea2c58a0f1091fb75267",
+   "isomorphic_input": "5c5792c2d553cf1f9c5dc37d885364e900a70c4f33e6a999cfefa2878f4f75d8",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn32",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn32.pt",
+   "label": 0,
+   "model_input_sha256": "cbb6b5b5df66458a571192c209b6eca9318c933b771fc85a25a9226b372313a8",
+   "graph_file_sha256": "a0f3426a7991c61a0bf612c8139f647b38ce2e739d5807a2e7bb31d0064c10dc",
+   "isomorphic_input": "cbb6b5b5df66458a571192c209b6eca9318c933b771fc85a25a9226b372313a8",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn34",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn34.pt",
+   "label": 0,
+   "model_input_sha256": "3d20cfcd0e5cc70a0e39244720d32c16eee86812757d4ac6f50db395977025c0",
+   "graph_file_sha256": "021be8cce6d7396c400d28fc82c8e59fadd253fe8d6fa21510ad25bd2129f3fe",
+   "isomorphic_input": "3d20cfcd0e5cc70a0e39244720d32c16eee86812757d4ac6f50db395977025c0",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn36",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn36.pt",
+   "label": 0,
+   "model_input_sha256": "efab0174ea4842c25bbcb87a91637244ce91dbecd2a20806f7c5235beb9d5eee",
+   "graph_file_sha256": "c9258f0dc19fea33af6ae39f4a52d209ed61833ac244b553be9a1f14ef67d03d",
+   "isomorphic_input": "efab0174ea4842c25bbcb87a91637244ce91dbecd2a20806f7c5235beb9d5eee",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn38",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn38.pt",
+   "label": 0,
+   "model_input_sha256": "700709269f7cc671be2742402c2e9da0e04c298cebaa025d3d050df7f37b2d4e",
+   "graph_file_sha256": "7392358d5669bb42793613c090756997955461c496dcbd16f3ff207425812a64",
+   "isomorphic_input": "700709269f7cc671be2742402c2e9da0e04c298cebaa025d3d050df7f37b2d4e",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn40",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn40.pt",
+   "label": 0,
+   "model_input_sha256": "bab7d3e1d90bc8058304de43d449f86399ee4f4f5bf78785642f735b4ad004a6",
+   "graph_file_sha256": "f2baf743ccbfdb0f24c08200ad1b288acf41db3400a2d657d5c4e72b94947078",
+   "isomorphic_input": "bab7d3e1d90bc8058304de43d449f86399ee4f4f5bf78785642f735b4ad004a6",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn42",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn42.pt",
+   "label": 0,
+   "model_input_sha256": "0ba42cccfadcf502ad2073148fa615cf20d23f9f6a584530006fb5a2b374bd03",
+   "graph_file_sha256": "ac29ebb2da9eb776d991cf945646cd20449644b0ad13b8c77f81597a91eb4e48",
+   "isomorphic_input": "0ba42cccfadcf502ad2073148fa615cf20d23f9f6a584530006fb5a2b374bd03",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn44",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn44.pt",
+   "label": 0,
+   "model_input_sha256": "8df65901c27aefdc36ebe4b9eac7f038a67abb57bf699a7efe952843efcf8ccf",
+   "graph_file_sha256": "2d10639925dacdf61096d1185051b83a9d39c762948fd22893a0aefa3dc6383d",
+   "isomorphic_input": "8df65901c27aefdc36ebe4b9eac7f038a67abb57bf699a7efe952843efcf8ccf",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn46",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn46.pt",
+   "label": 0,
+   "model_input_sha256": "f2413c5086ae394bf8b79ab8ec662404523193a25e0f7e1a130cec8e56f019c7",
+   "graph_file_sha256": "07ad1f1c340cf605cedc2c79af611e47bca6f60aa3cd3717b58c4886eae150d2",
+   "isomorphic_input": "f2413c5086ae394bf8b79ab8ec662404523193a25e0f7e1a130cec8e56f019c7",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn47",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn47.pt",
+   "label": 0,
+   "model_input_sha256": "8975a76049520bbc67fe39a22eb7e59babddd8416aa0cf9cd09914cc67532b9b",
+   "graph_file_sha256": "43321f3af4574ba42529cf3a0eb81595c2944581ca5f2cb74940a0fff893ad9d",
+   "isomorphic_input": "8975a76049520bbc67fe39a22eb7e59babddd8416aa0cf9cd09914cc67532b9b",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn49",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn49.pt",
+   "label": 0,
+   "model_input_sha256": "4a02d2a5e48b75c54dfe6d1c95a8bc15447ba372252556d65fe6ad3a88c830b5",
+   "graph_file_sha256": "7d5f2ac589a78d4ccf57034e0a9875d7f8c257fdeaae4726553e3e5dafe7cc59",
+   "isomorphic_input": "4a02d2a5e48b75c54dfe6d1c95a8bc15447ba372252556d65fe6ad3a88c830b5",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn52",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn52.pt",
+   "label": 0,
+   "model_input_sha256": "74a73ac1f5288412aa429c728dc295d44850548e599c89007ad4e31cf32fa0fe",
+   "graph_file_sha256": "a393eedeb607b226924b65d9f36c3951e0f0bf05bdeede2b59c237e5dd59987b",
+   "isomorphic_input": "74a73ac1f5288412aa429c728dc295d44850548e599c89007ad4e31cf32fa0fe",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn54",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn54.pt",
+   "label": 0,
+   "model_input_sha256": "b1207db0d754315c24c731f6c70037cf959ebfc6c92dc07c4c497152e586c920",
+   "graph_file_sha256": "c2db4b0183e3f7c0854e4df87a7742813922926e39ee1a201084bdf12e2addd7",
+   "isomorphic_input": "b1207db0d754315c24c731f6c70037cf959ebfc6c92dc07c4c497152e586c920",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_21.sol#fn6",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_21/fn6.pt",
+   "label": 0,
+   "model_input_sha256": "cffca563d95a884b9650f1450847dceb523fb3d338e05d297ee4f66ed68e924d",
+   "graph_file_sha256": "cfeb64e81161554781d94b0632e65be5d73959d0009256ac13bc64529f082ddc",
+   "isomorphic_input": "cffca563d95a884b9650f1450847dceb523fb3d338e05d297ee4f66ed68e924d",
+   "family_id": "fam:solidifi_base_21",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "3fbfece2cc51505be989b2fa7d6cdfa040b1b3db1d8e42df59e172eb04d75054",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn1",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn1.pt",
+   "label": 0,
+   "model_input_sha256": "26b710946b60ea0684420484164c41d2bb1f7909ae08bc844415808ae1efb1e5",
+   "graph_file_sha256": "464d4c48016fa2b9f0c51bf7e80b2d91360237a9ceeed273f8ecb6e2de9b69df",
+   "isomorphic_input": "26b710946b60ea0684420484164c41d2bb1f7909ae08bc844415808ae1efb1e5",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 21
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn2",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn2.pt",
+   "label": 0,
+   "model_input_sha256": "5b7d6b88d1e78161f65ac7eaee1250d2000fe44e62ddc312bfaeb01d0c7d3364",
+   "graph_file_sha256": "15c660272f073a5b79bbe47433fdb088a0abe9935d8c31541c739156eef04e9b",
+   "isomorphic_input": "5b7d6b88d1e78161f65ac7eaee1250d2000fe44e62ddc312bfaeb01d0c7d3364",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn24",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn24.pt",
+   "label": 0,
+   "model_input_sha256": "4ea4784bb8397c356d2bc9b70d378f585512da2e4d62caa9254418c2daa149b4",
+   "graph_file_sha256": "72a2fd736f1d2fb2d7b318a7d71e854156b7d18961e59ce64ab58f1ac29913e2",
+   "isomorphic_input": "4ea4784bb8397c356d2bc9b70d378f585512da2e4d62caa9254418c2daa149b4",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn26",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn26.pt",
+   "label": 0,
+   "model_input_sha256": "e9b0a5f9dfee758acdfc4433150be55f57fae12989248b1e1e23c9189ea1ba06",
+   "graph_file_sha256": "1a2e2dc285940fd181a0421ef9ee08237945e2cbe4dbeb2f4c385fe997079d95",
+   "isomorphic_input": "e9b0a5f9dfee758acdfc4433150be55f57fae12989248b1e1e23c9189ea1ba06",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn31",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn31.pt",
+   "label": 0,
+   "model_input_sha256": "7c30efa9e5cf1c7a0ccb20549b30fe10c890d1a8a86064bccac293279a3de3a5",
+   "graph_file_sha256": "7fc301af903f8e10b79e2e7049b0009239c5e16e7a3b82b95c2eac688a494324",
+   "isomorphic_input": "7c30efa9e5cf1c7a0ccb20549b30fe10c890d1a8a86064bccac293279a3de3a5",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn33",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn33.pt",
+   "label": 0,
+   "model_input_sha256": "9aaf4972d1e2886e43e4e21b262da4ed5cc8011f5a64803cbbf2174008530837",
+   "graph_file_sha256": "24f57e6c77c339bd2aa03433c96dba0fdac2b234f086a268f3c1418419cd1670",
+   "isomorphic_input": "9aaf4972d1e2886e43e4e21b262da4ed5cc8011f5a64803cbbf2174008530837",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn36",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn36.pt",
+   "label": 0,
+   "model_input_sha256": "1101157eb91d561234f1828f262d91afaea09204ffc51c9faae3344ed16c1abf",
+   "graph_file_sha256": "da784b8b9e662c228142c78dcff2503b43baee308be2993fd1d25568e3974e3b",
+   "isomorphic_input": "1101157eb91d561234f1828f262d91afaea09204ffc51c9faae3344ed16c1abf",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn39",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn39.pt",
+   "label": 0,
+   "model_input_sha256": "6f3207ae85a0a3859ada933c02b061bd18667954f6be0f62522a6d14fecfc115",
+   "graph_file_sha256": "4309b2ef8a3078d2c751089c4d5020ec12f9ace879996ca1782ad51f56f2ecb2",
+   "isomorphic_input": "6f3207ae85a0a3859ada933c02b061bd18667954f6be0f62522a6d14fecfc115",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn41",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn41.pt",
+   "label": 0,
+   "model_input_sha256": "c497bf3c5f41043858c097703cb167549cedec9a2ae0a1b126fc989addbbce3b",
+   "graph_file_sha256": "d1fce26377d1b65f34de88d492f247d481b4bef1e3d0629976d444f4e82e6cd5",
+   "isomorphic_input": "c497bf3c5f41043858c097703cb167549cedec9a2ae0a1b126fc989addbbce3b",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn44",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn44.pt",
+   "label": 0,
+   "model_input_sha256": "4c523d0fb299d75574381ea9c55d9823aa82359f8da08f844bc5a78d304145ef",
+   "graph_file_sha256": "13c4a96fc670a08548ad679ef86e50fd93bd23b6b21ad15765f5ad9696bc80bf",
+   "isomorphic_input": "4c523d0fb299d75574381ea9c55d9823aa82359f8da08f844bc5a78d304145ef",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn47",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn47.pt",
+   "label": 0,
+   "model_input_sha256": "767bf2afcd865b3b743506f22d2af2c643cb34e06a117617cc06beb22adbca9e",
+   "graph_file_sha256": "1d6791ee99744235aa2d5490955547d30f234c851252ce70dcded2404a637a57",
+   "isomorphic_input": "767bf2afcd865b3b743506f22d2af2c643cb34e06a117617cc06beb22adbca9e",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn49",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn49.pt",
+   "label": 0,
+   "model_input_sha256": "c7e23393414b7ff43309b83d08defb7ea8a2839e5b04adaf9db7d910540f2b64",
+   "graph_file_sha256": "a9088e6e5ae3bd019e8be1238899946552f9cfcc54c24ca09803d06288a391cf",
+   "isomorphic_input": "c7e23393414b7ff43309b83d08defb7ea8a2839e5b04adaf9db7d910540f2b64",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn5",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn5.pt",
+   "label": 0,
+   "model_input_sha256": "3ea8ce6d86fb86ba254b3d07f07b8b1b38382596f22f902c078cdf08108e38bd",
+   "graph_file_sha256": "c148a7d8e9c109590cfc54e567689e9909dcce5790f8938b3bbc4eea9b6f4a88",
+   "isomorphic_input": "3ea8ce6d86fb86ba254b3d07f07b8b1b38382596f22f902c078cdf08108e38bd",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn51",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn51.pt",
+   "label": 0,
+   "model_input_sha256": "57c06c15fc7ed1789a12974a182a96547060d7afdd1b1317f97d3fc049ace08f",
+   "graph_file_sha256": "8c78f419786c3f3b1812f2379ae1f5cae20f5e8532c579a369455ee8c13e1ba2",
+   "isomorphic_input": "57c06c15fc7ed1789a12974a182a96547060d7afdd1b1317f97d3fc049ace08f",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn55",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn55.pt",
+   "label": 0,
+   "model_input_sha256": "1f2cd936321f08bc96e6b998b3017c2617d135710993a68f003e9bac3eba68f5",
+   "graph_file_sha256": "4688c1b902e6bc4d8d92ca40f329a7615793418f86bce7443abffe888b382567",
+   "isomorphic_input": "1f2cd936321f08bc96e6b998b3017c2617d135710993a68f003e9bac3eba68f5",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn57",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn57.pt",
+   "label": 0,
+   "model_input_sha256": "c9013887d792c77e283f50afcb475ff3be360c65d2ab071049d3cc79a2b59f0e",
+   "graph_file_sha256": "5785a7d8d0588e0d60aa62f16f23dca7a8d0b0a8bff962e59c5d26bde560f4dd",
+   "isomorphic_input": "c9013887d792c77e283f50afcb475ff3be360c65d2ab071049d3cc79a2b59f0e",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn59",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn59.pt",
+   "label": 0,
+   "model_input_sha256": "1c03dc4a9bb102c897bec390b092400ebc14fe41cd582dcbc1b603ab84c06c17",
+   "graph_file_sha256": "dd4d41791736fe27b46bc3381277b4b7c75d362e7b0b5b941aad551118794b3f",
+   "isomorphic_input": "1c03dc4a9bb102c897bec390b092400ebc14fe41cd582dcbc1b603ab84c06c17",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_block_timestamp_use",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn61",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn61.pt",
+   "label": 0,
+   "model_input_sha256": "58c334cfd518df0e281f4edb275cd27a6da0ad43ec356c53073477485e9290e3",
+   "graph_file_sha256": "b7c9e3ea0b85091f9b5413c77d3973f0c95835a65b595e42372cd38b0635696a",
+   "isomorphic_input": "58c334cfd518df0e281f4edb275cd27a6da0ad43ec356c53073477485e9290e3",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn65",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn65.pt",
+   "label": 0,
+   "model_input_sha256": "353807e8ff650f3818c4262ec8cbb108f97bab4d691dec4bc2b7d494e606f1e6",
+   "graph_file_sha256": "bea5a8f97e9ad5a574d08016aac9be82de8a397fb6da7a6801fa9c631554aed9",
+   "isomorphic_input": "353807e8ff650f3818c4262ec8cbb108f97bab4d691dec4bc2b7d494e606f1e6",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn67",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn67.pt",
+   "label": 0,
+   "model_input_sha256": "9aeefa07def613e2faf1913b50b275f23fcee8b0d46f3cdfcc642a3c7e96233b",
+   "graph_file_sha256": "93370beb6cfd3d7ddbb8d40ea6fb1ea6a6cdcf77c50b6af6cba061da9833c2c2",
+   "isomorphic_input": "9aeefa07def613e2faf1913b50b275f23fcee8b0d46f3cdfcc642a3c7e96233b",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn69",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn69.pt",
+   "label": 0,
+   "model_input_sha256": "9db5a95abef34536142ac7d5187ef2ee9739d43a58ac0ccb659343fca6c7f442",
+   "graph_file_sha256": "afc5ef815af6f97e6f04bd1864bc1a33d534e2e8e7c06dc26ef278fc617e9f44",
+   "isomorphic_input": "9db5a95abef34536142ac7d5187ef2ee9739d43a58ac0ccb659343fca6c7f442",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn7",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn7.pt",
+   "label": 0,
+   "model_input_sha256": "bcc60eccf4167f685b3766f2d1de5ff63e25bdbcd5fccf5ec45710353bd29b3d",
+   "graph_file_sha256": "36081322b8e72a2e88b315cdb6193fb512c6d1e1f6d504ce6a6fde20d8a86903",
+   "isomorphic_input": "bcc60eccf4167f685b3766f2d1de5ff63e25bdbcd5fccf5ec45710353bd29b3d",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn71",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn71.pt",
+   "label": 0,
+   "model_input_sha256": "92be87d2d2111f3d748deee2ed9505dec79b3ba2ab6bfe3644f9f6d59fbaef49",
+   "graph_file_sha256": "c9cca57a6d98aa17822f8dec99cc3baa19ac5dcd414df5fe0dded0b0e4a6864a",
+   "isomorphic_input": "92be87d2d2111f3d748deee2ed9505dec79b3ba2ab6bfe3644f9f6d59fbaef49",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn73",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn73.pt",
+   "label": 0,
+   "model_input_sha256": "71560756b68394cfdc1f17d03b0de36f6a547ae2829758e56df78df144a9e153",
+   "graph_file_sha256": "6c7100a3913b3d05db925577887497f03f8290cc0e17a4f4dcf91d6218602bbf",
+   "isomorphic_input": "71560756b68394cfdc1f17d03b0de36f6a547ae2829758e56df78df144a9e153",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn77",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn77.pt",
+   "label": 0,
+   "model_input_sha256": "2375350953884b2dcc5cca2920036b2bff484c3dfdce1bff97a9abe19ad89b72",
+   "graph_file_sha256": "7fc8a13ee05ed8720526df3fe4e56c0d606ad949a06f43d3551bb959210275bc",
+   "isomorphic_input": "2375350953884b2dcc5cca2920036b2bff484c3dfdce1bff97a9abe19ad89b72",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn80",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn80.pt",
+   "label": 0,
+   "model_input_sha256": "513ed9ed0546e2f4e83d1451f07b6af8874b1aed15f28bb3d0ec7c8e2a2aa015",
+   "graph_file_sha256": "caf3a4331b095cc29e55f87d030cd6d477823f3dbe24bcaf4a6ab4afc633c256",
+   "isomorphic_input": "513ed9ed0546e2f4e83d1451f07b6af8874b1aed15f28bb3d0ec7c8e2a2aa015",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn82",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn82.pt",
+   "label": 0,
+   "model_input_sha256": "5ebd542605a6d47976f7499212f4bf06a2246eac7322657d9600f4f2495e7b9f",
+   "graph_file_sha256": "7fded4ed8845bedc92d0293de44dc2cf40eb83847417c39ee7c56f281c7c2d8d",
+   "isomorphic_input": "5ebd542605a6d47976f7499212f4bf06a2246eac7322657d9600f4f2495e7b9f",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_24.sol#fn84",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_24/fn84.pt",
+   "label": 0,
+   "model_input_sha256": "bbe8daa876232f48761edd867ed39abc1d0b27fc0d82c1db71789c992af0d2eb",
+   "graph_file_sha256": "fbddaab032db88d4ba27c084d6ddea0d703204cb35c9f4709264f97974563121",
+   "isomorphic_input": "bbe8daa876232f48761edd867ed39abc1d0b27fc0d82c1db71789c992af0d2eb",
+   "family_id": "fam:solidifi_base_24",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ff4804a978019918ea4636bc1c707e8709a3494a58d2c12bdd64096c7566af3d",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version",
+    "unlabelled_block_timestamp_use"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn25",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn25.pt",
+   "label": 0,
+   "model_input_sha256": "5de3955d4454b611cd6ea0f181e372d5dc812a9e6319baf0e7d2d347d818967e",
+   "graph_file_sha256": "02f7ae9a8de284edce373edf5b3f67dccae04da71782e5e09959f395ad9e0254",
+   "isomorphic_input": "5de3955d4454b611cd6ea0f181e372d5dc812a9e6319baf0e7d2d347d818967e",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn28",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn28.pt",
+   "label": 0,
+   "model_input_sha256": "1cd947c33eb7fcc02ade7e0e5666c31d3e35377820b845f50fa7e07baaa398fb",
+   "graph_file_sha256": "c74f19421a7005b8e89945d9bce820915d0700c95174aa256bf5ec7cd7c0ec65",
+   "isomorphic_input": "1cd947c33eb7fcc02ade7e0e5666c31d3e35377820b845f50fa7e07baaa398fb",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn29",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn29.pt",
+   "label": 0,
+   "model_input_sha256": "fd9e4fdf3d1778ca84484a21d0f2524ba85387b82a4b7c08dd3a6fcc905025f5",
+   "graph_file_sha256": "20db3b67ff1e97fa47760d8369927ebacde433bf3ebd52dd026293a0b3a1cbce",
+   "isomorphic_input": "fd9e4fdf3d1778ca84484a21d0f2524ba85387b82a4b7c08dd3a6fcc905025f5",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn31",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn31.pt",
+   "label": 0,
+   "model_input_sha256": "4b3b28a1c970c71ba1bb4c7c6b33cacfd1a6bb46fbd0bf96ddb9349920022d7e",
+   "graph_file_sha256": "7ef63a11637fc2bacbfe1534616d556e4a69f35766e13b4fcc4eb069b8f028df",
+   "isomorphic_input": "4b3b28a1c970c71ba1bb4c7c6b33cacfd1a6bb46fbd0bf96ddb9349920022d7e",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn33",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn33.pt",
+   "label": 0,
+   "model_input_sha256": "d280cfd5de14fa356cde6bb08698612001888eba5e6ec7323c014fd816a25f4d",
+   "graph_file_sha256": "d76e1cacf6af57f567caaf82d460f49bc89bbad00f23859a5fb9278778611ac3",
+   "isomorphic_input": "d280cfd5de14fa356cde6bb08698612001888eba5e6ec7323c014fd816a25f4d",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn35",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn35.pt",
+   "label": 0,
+   "model_input_sha256": "7d6651b0d8be043486146cb7aa01ca333c1173082ba4929c3586dc1957b72bed",
+   "graph_file_sha256": "1ce16645764c4bcf43e9d0dc97c44a70d316f525cf819ced99e8e06b2d8735be",
+   "isomorphic_input": "7d6651b0d8be043486146cb7aa01ca333c1173082ba4929c3586dc1957b72bed",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn37",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn37.pt",
+   "label": 0,
+   "model_input_sha256": "74d1077d693b07a683b64044ef0e2ef48c3dacd9d58508fdf824eb58cc707595",
+   "graph_file_sha256": "ebaa0369c5d9e6053a2a00ba2818bfc8b08dbbfed91351ecd56297390f6db454",
+   "isomorphic_input": "74d1077d693b07a683b64044ef0e2ef48c3dacd9d58508fdf824eb58cc707595",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 14
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn41",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn41.pt",
+   "label": 0,
+   "model_input_sha256": "a59746821f8ba18448535396ec85d2d686564bd2f1c165a188b99753506e623e",
+   "graph_file_sha256": "6fd5fe748c6212ac0fd41be94f4cd07c6a872240cdb1bbdf407745540b3bba5f",
+   "isomorphic_input": "a59746821f8ba18448535396ec85d2d686564bd2f1c165a188b99753506e623e",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_arithmetic_under_wrapping_or_unknown_version"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn43",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn43.pt",
+   "label": 0,
+   "model_input_sha256": "c00931129e7f1c17868ff2e77dd4355b359e7eb887ff758ba7117aea9935f609",
+   "graph_file_sha256": "e104648218126a45d24ffa4c4dd84faa347e0c927f605b23100453bd27ee2ec2",
+   "isomorphic_input": "c00931129e7f1c17868ff2e77dd4355b359e7eb887ff758ba7117aea9935f609",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn45",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn45.pt",
+   "label": 0,
+   "model_input_sha256": "5c8557309c4e7f643bd08b67eececde063dd0832ac0d02eb09a80a044ec13b3f",
+   "graph_file_sha256": "778485e68b8987e570cd94d86a0d59b076a12566d36b8ddd4566485d8a103e1f",
+   "isomorphic_input": "5c8557309c4e7f643bd08b67eececde063dd0832ac0d02eb09a80a044ec13b3f",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure",
+    "unlabelled_low_level_or_value_call"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_45.sol#fn47",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_45/fn47.pt",
+   "label": 0,
+   "model_input_sha256": "088e74a4e32d34e063448947e52820525a1ef2c91b5b6c2ffdaf2f597423d19d",
+   "graph_file_sha256": "78f62a69d5b3488a01b0e85af7e3995a0a064e075f9f2fd301633d14a458b4ee",
+   "isomorphic_input": "088e74a4e32d34e063448947e52820525a1ef2c91b5b6c2ffdaf2f597423d19d",
+   "family_id": "fam:solidifi_base_45",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "4320caed7fd5cd6ca7f0d0d3f5b8143dc10b7c247c274e72a7c24e2443806fa4",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_48.sol#fn42",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_48/fn42.pt",
+   "label": 0,
+   "model_input_sha256": "e05b624a1887e491c8da4799b88bb85c400aca7e53833f3f0202916bdc33025e",
+   "graph_file_sha256": "254c9e0f5fdb9dd03b2d92d5956a4b424d7332ddad3b701d2dfc8beaf6fdbe96",
+   "isomorphic_input": "e05b624a1887e491c8da4799b88bb85c400aca7e53833f3f0202916bdc33025e",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "fe3b460f49c5f466fc6a7a1b9fbeb5949b7e8a5bd7b82489ee2578eeb29112f8",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_48.sol#fn50",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_48/fn50.pt",
+   "label": 0,
+   "model_input_sha256": "176e3826efce532ba8cf9beebb7a646cb39816203f497e1dd5584c88413c35fd",
+   "graph_file_sha256": "0efe9a2841abe7f396e105e665b42c76f5248c8f6c91dc1696d06c2314f6d9a9",
+   "isomorphic_input": "176e3826efce532ba8cf9beebb7a646cb39816203f497e1dd5584c88413c35fd",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "fe3b460f49c5f466fc6a7a1b9fbeb5949b7e8a5bd7b82489ee2578eeb29112f8",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_48.sol#fn52",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_48/fn52.pt",
+   "label": 0,
+   "model_input_sha256": "e1293e41d439ef61d56b06d1a4b460146e244158e1acad0ed9d6bc8e4f289dc1",
+   "graph_file_sha256": "1e995751efe9628fa11acfc3b4c1a7e52dfc1bdacdf08d32f6658823008e6b8f",
+   "isomorphic_input": "e1293e41d439ef61d56b06d1a4b460146e244158e1acad0ed9d6bc8e4f289dc1",
+   "family_id": "fam:solidifi_base_11",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "fe3b460f49c5f466fc6a7a1b9fbeb5949b7e8a5bd7b82489ee2578eeb29112f8",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_7.sol#fn53",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_7/fn53.pt",
+   "label": 0,
+   "model_input_sha256": "c5df54d4e815a65d71c8b252258b4bb489d953ea72be2cd77b4c05e5be929aa8",
+   "graph_file_sha256": "2479a9a75be450fcb04a7121205608051769b4adadd5be341e813dcc5c3d1057",
+   "isomorphic_input": "c5df54d4e815a65d71c8b252258b4bb489d953ea72be2cd77b4c05e5be929aa8",
+   "family_id": "fam:solidifi_base_7",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ece59d12ce13bd6aa0210db8415b5b63137465dacca54c8ee0d88533ef90bb84",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_7.sol#fn55",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_7/fn55.pt",
+   "label": 0,
+   "model_input_sha256": "8c1bd6dcc6e4666dde108fb518f4298f05c7141e4617f237857021dcf67ba4fb",
+   "graph_file_sha256": "364b77d313335a280d7bf6cfe11c71610b5ebde6dc6956c72f9682843efdb876",
+   "isomorphic_input": "8c1bd6dcc6e4666dde108fb518f4298f05c7141e4617f237857021dcf67ba4fb",
+   "family_id": "fam:solidifi_base_7",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ece59d12ce13bd6aa0210db8415b5b63137465dacca54c8ee0d88533ef90bb84",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_7.sol#fn57",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_7/fn57.pt",
+   "label": 0,
+   "model_input_sha256": "0170efc6cad2fd1a081e48aa497cab155cd2e38870402395ae294330f6f58aa0",
+   "graph_file_sha256": "1f981326f2dfafbb5f90d6aaa9f8c3e908cb7c6163bf0817f2fc6eaf9f73c0f9",
+   "isomorphic_input": "0170efc6cad2fd1a081e48aa497cab155cd2e38870402395ae294330f6f58aa0",
+   "family_id": "fam:solidifi_base_7",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ece59d12ce13bd6aa0210db8415b5b63137465dacca54c8ee0d88533ef90bb84",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Overflow-Underflow/buggy_7.sol#fn59",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Overflow-Underflow/buggy_7/fn59.pt",
+   "label": 0,
+   "model_input_sha256": "db520e2f755c4634796d76b6073b904d9125a38306a8c6e0b8f305b922a75c03",
+   "graph_file_sha256": "8c18a50fab43121afedc371a0d2228d1cbaf9c79809368c977d1317221b71201",
+   "isomorphic_input": "db520e2f755c4634796d76b6073b904d9125a38306a8c6e0b8f305b922a75c03",
+   "family_id": "fam:solidifi_base_7",
+   "unit": null,
+   "templates": [],
+   "role": "negative",
+   "source_sha256": "ece59d12ce13bd6aa0210db8415b5b63137465dacca54c8ee0d88533ef90bb84",
+   "caveats": [
+    "no_known_bug_not_verified_secure"
+   ],
+   "copies_in_split": 7
+  },
+  {
+   "function_id": "solidifi/Re-entrancy/buggy_11.sol#fn11",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Re-entrancy/buggy_11/fn11.pt",
+   "label": 1,
+   "model_input_sha256": "5386bbeb07cbd32ce7c07eb1bf516cb7a97a873ab397b23ff390b9ced9644974",
+   "graph_file_sha256": "b80218d62bdef0edca9dccce56692f25d6247b23f736d647c86c68f3325817b4",
+   "isomorphic_input": "5386bbeb07cbd32ce7c07eb1bf516cb7a97a873ab397b23ff390b9ced9644974",
+   "family_id": "fam:solidifi_base_11",
+   "unit": "unit:tmpl:1:d63c832fe5f69f59",
+   "templates": [
+    "d63c832fe5f69f59"
+   ],
+   "role": "sink",
+   "source_sha256": "ecad8ee7cc70794da610ae66c76de0fd8f7befe9c606a2c8a33106f9bdd3cba1",
+   "caveats": [
+    "send_transfer_gas_stipend"
+   ],
+   "copies_in_split": 37
+  },
+  {
+   "function_id": "solidifi/Re-entrancy/buggy_11.sol#fn22",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Re-entrancy/buggy_11/fn22.pt",
+   "label": 1,
+   "model_input_sha256": "c2fc1622fc02ba08ba731734fdfc085c1df15a08f9b2a7f2e4a54ad98e33b491",
+   "graph_file_sha256": "9353637bbd299564c7fbfa8dbe958665c5c2edf705aea40512fd5d62f690543c",
+   "isomorphic_input": "c2fc1622fc02ba08ba731734fdfc085c1df15a08f9b2a7f2e4a54ad98e33b491",
+   "family_id": "fam:solidifi_base_11",
+   "unit": "unit:tmpl:1:8e030828eb7cc46e",
+   "templates": [
+    "8e030828eb7cc46e"
+   ],
+   "role": "sink",
+   "source_sha256": "ecad8ee7cc70794da610ae66c76de0fd8f7befe9c606a2c8a33106f9bdd3cba1",
+   "caveats": [],
+   "copies_in_split": 8
+  },
+  {
+   "function_id": "solidifi/Timestamp-Dependency/buggy_11.sol#fn17",
+   "graph_path": "data/function_graphs_v3/graphs/solidifi/Timestamp-Dependency/buggy_11/fn17.pt",
+   "label": 3,
+   "model_input_sha256": "26df7b71ded0057cfcf61aa908fbe22cbcee41b3e9425c863b7632d80698be24",
+   "graph_file_sha256": "e6c27a08618d2537f13a0099312db49dc3e42c320f8ac5235b82f29c9000737b",
+   "isomorphic_input": "26df7b71ded0057cfcf61aa908fbe22cbcee41b3e9425c863b7632d80698be24",
+   "family_id": "fam:solidifi_base_11",
+   "unit": "unit:tmpl:3:782124a949a84e8d",
+   "templates": [
+    "782124a949a84e8d"
+   ],
+   "role": "sink",
+   "source_sha256": "ccf41e7903908bb4f40ce0847e50bb8b3337c48c709066deb3290efc3805b3f3",
+   "caveats": [],
+   "copies_in_split": 64
+  }
+ ]
+}

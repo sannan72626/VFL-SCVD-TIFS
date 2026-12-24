@@ -1,0 +1,18 @@
+contract 0xff984d3A3eA9940d3Cd3316cbE3fe92317E00109 block 2006976
+saved /home/sannan/VFL-SCVD-TIFS/iotj_experiments/results/e8/e8acd_20261208T104107Z.json
+Traceback (most recent call last):
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_fl.py", line 285, in <module>
+    main()
+  File "/home/sannan/VFL-SCVD-TIFS/scripts/iotj_live_fl.py", line 155, in main
+    fl_loop.run(cfg_run)
+  File "/home/sannan/VFL-SCVD-TIFS/src/fl_loop.py", line 633, in run
+    caveats = validate_config(cfg)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/VFL-SCVD-TIFS/src/modes.py", line 295, in validate_config
+    caveats.extend(_validate_v3(cfg, arch, loader, rule, backend, secagg, privacy, attack))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sannan/VFL-SCVD-TIFS/src/modes.py", line 100, in _validate_v3
+    no(f"blockchain.backend={backend!r}; only the mock backend is integrated")
+  File "/home/sannan/VFL-SCVD-TIFS/src/modes.py", line 85, in no
+    raise UnsupportedModeError(f"function_gat_v3 integration: {msg}")
+src.modes.UnsupportedModeError: function_gat_v3 integration: blockchain.backend='purechain'; only the mock backend is integrated

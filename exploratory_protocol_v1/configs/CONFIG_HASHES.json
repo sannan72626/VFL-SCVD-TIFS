@@ -1,0 +1,60 @@
+{
+ "base_config": "v3_integration/runs/v3_smoke_fgat_v3_fedavg_final/config_used.yaml",
+ "base_config_sha256": "5073bbf151a971f5b8c6e70954abc151471c57cb78623eaa74442757e337e43b",
+ "configs": {
+  "centralized": {
+   "path": "exploratory_protocol_v1/configs/centralized.yaml",
+   "file_sha256": "9d0655e4eb6cbd0b824bea8638e2b5c0d94fee4f147946b1d49a8a938f25a6da",
+   "canonical_sha256": "d3dd0602e919d334c63a9ca88893c88ea5d890f6cd734b4ffb8d7c8b2b781b09",
+   "canonical_sha256_without_experiment_name": "48db5f2e0197f30c3fbc939a8a0e478ed471516d80e7cddca39c4dfe54df4c7b"
+  },
+  "local_client_00": {
+   "path": "exploratory_protocol_v1/configs/local_client_00.yaml",
+   "file_sha256": "cb7a7f90b51a305cad2581c7128e82d9136f24c460e7125f66ee7f080f15483e",
+   "canonical_sha256": "bb8461a2f5958f0a16c96fd09913beb5537fc2c7782b086728f352dc27423e02",
+   "canonical_sha256_without_experiment_name": "ede9fb8eb22417c1f9a8bfd20187b8ca7d2d1d9b736e0734c3b4fc30b4c0189e"
+  },
+  "local_client_01": {
+   "path": "exploratory_protocol_v1/configs/local_client_01.yaml",
+   "file_sha256": "c6d64f6d56bb31ea2abf0a1b5ccc2ee5888fdf3ecedd5f8f044afcd98763ec21",
+   "canonical_sha256": "b5f4843f53c120b2bf0a68ad3fb11e283f79f8ec0ffcd5f45af7575cadc95371",
+   "canonical_sha256_without_experiment_name": "826efc028c9f3e24913fa0cf4aa972ec35c2445f12df96e97697bf567be3b919"
+  },
+  "local_client_02": {
+   "path": "exploratory_protocol_v1/configs/local_client_02.yaml",
+   "file_sha256": "3ec5586e5b6c5be91dbd7f61aacfd0ae0f3010ad72aab3bd7710fd5d0303ac3c",
+   "canonical_sha256": "c066ba5606d04d45d95370831f161470d0c1eb55a1d825bc0089ec935f2aaaac",
+   "canonical_sha256_without_experiment_name": "037e5e1ee49c7ab23024b5d6a9aeaa2c5137d5145737629d097b742fb70094b4"
+  },
+  "fedavg": {
+   "path": "exploratory_protocol_v1/configs/fedavg.yaml",
+   "file_sha256": "cbb0ba5964d6881d3fce8133407f851a441ddcfcc87324fb1a330e44fff4f1e5",
+   "canonical_sha256": "852eb10aa768ca1f4da267ee69a52d57bc25b5a44914a7fdaebcd41242cd7597",
+   "canonical_sha256_without_experiment_name": "5841469fb8dc91231157a209602a632c32d7e1c0f2025dc661c2b986ca86fddd"
+  }
+ },
+ "keys_differing_from_fedavg": {
+  "centralized": [
+   "clients.num_clients",
+   "dataset.training_view",
+   "experiment_name"
+  ],
+  "local_client_00": [
+   "clients.num_clients",
+   "dataset.training_view",
+   "experiment_name"
+  ],
+  "local_client_01": [
+   "clients.num_clients",
+   "dataset.training_view",
+   "experiment_name"
+  ],
+  "local_client_02": [
+   "clients.num_clients",
+   "dataset.training_view",
+   "experiment_name"
+  ],
+  "fedavg": []
+ },
+ "canonical_hash_definition": "sha256 of json.dumps(parsed YAML, sort_keys=True, separators=(',', ':'))"
+}

@@ -12,6 +12,7 @@ from src.client import ClientUpdate
 from src.hashing import hash_state_dict
 from src.mock_chain import MockPureChain
 from src.validator import Validator
+from src.evidence_policy import HISTORICAL_EVIDENCE_POLICY
 
 
 def _make_update_and_save(
@@ -46,7 +47,7 @@ def _setup_round(tmpdir: str, dishonest: bool):
     for u in updates:
         chain.submit_update(u.round, u.client_id, u.update_hash)
 
-    aggregator = FedAvgAggregator(dishonest=dishonest)
+    aggregator = FedAvgAggregator(dishonest=dishonest, evidence_policy=HISTORICAL_EVIDENCE_POLICY)
     result = aggregator.aggregate(updates, round_=1)
     aggregator.commit_to_chain(result, chain)
     return chain, artifact_dir, result
@@ -55,7 +56,7 @@ def _setup_round(tmpdir: str, dishonest: bool):
 def test_validator_accepts_honest_aggregation():
     with tempfile.TemporaryDirectory() as tmpdir:
         chain, artifact_dir, result = _setup_round(tmpdir, dishonest=False)
-        v = Validator("v0", artifact_dir=artifact_dir)
+        v = Validator("v0", artifact_dir=artifact_dir, evidence_policy=HISTORICAL_EVIDENCE_POLICY)
         verdict = v.verify_round(1, chain)
         assert verdict.verdict == "OK"
         assert verdict.recomputed_hash == result.actual_hash
@@ -64,7 +65,7 @@ def test_validator_accepts_honest_aggregation():
 def test_validator_rejects_dishonest_aggregator():
     with tempfile.TemporaryDirectory() as tmpdir:
         chain, artifact_dir, result = _setup_round(tmpdir, dishonest=True)
-        v = Validator("v0", artifact_dir=artifact_dir)
+        v = Validator("v0", artifact_dir=artifact_dir, evidence_policy=HISTORICAL_EVIDENCE_POLICY)
         verdict = v.verify_round(1, chain)
         assert verdict.verdict == "REJECT"
         assert verdict.reason == "global_hash_mismatch"
@@ -77,7 +78,7 @@ def test_validator_rejects_tampered_client_artifact():
         # Tamper with client c1's artifact after it was committed.
         path = os.path.join(artifact_dir, "round001_c1.pt")
         torch.save({"weight": torch.full((8,), 99.0)}, path)
-        v = Validator("v0", artifact_dir=artifact_dir)
+        v = Validator("v0", artifact_dir=artifact_dir, evidence_policy=HISTORICAL_EVIDENCE_POLICY)
         verdict = v.verify_round(1, chain)
         assert verdict.verdict == "REJECT"
         assert "client_hash_mismatch" in verdict.reason
@@ -88,7 +89,7 @@ def test_finalize_with_quorum():
         chain, artifact_dir, _ = _setup_round(tmpdir, dishonest=False)
         # 3 OK + 1 REJECT — quorum is 3, so the round finalizes.
         for vid in ["v0", "v1", "v2"]:
-            v = Validator(vid, artifact_dir=artifact_dir)
+            v = Validator(vid, artifact_dir=artifact_dir, evidence_policy=HISTORICAL_EVIDENCE_POLICY)
             verdict = v.verify_round(1, chain)
             v.commit_verdict(verdict, chain)
         # Manually push a REJECT verdict from a hypothetical Byzantine validator.
@@ -103,7 +104,7 @@ def test_finalize_below_quorum_rejects():
     with tempfile.TemporaryDirectory() as tmpdir:
         chain, artifact_dir, _ = _setup_round(tmpdir, dishonest=True)
         for vid in ["v0", "v1", "v2", "v3"]:
-            v = Validator(vid, artifact_dir=artifact_dir)
+            v = Validator(vid, artifact_dir=artifact_dir, evidence_policy=HISTORICAL_EVIDENCE_POLICY)
             verdict = v.verify_round(1, chain)
             v.commit_verdict(verdict, chain)
         outcome = chain.finalize_round(1)

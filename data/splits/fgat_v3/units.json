@@ -1,0 +1,422 @@
+{
+ "unit:sb:smartbugs_arithmetic_BECToken": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_arithmetic_BECToken"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_insecure_transfer": {
+  "class": "arithmetic",
+  "split": "val",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_arithmetic_insecure_transfer"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_integer_overflow_1": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_arithmetic_integer_overflow_1"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_integer_overflow_add": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 6,
+  "members": [
+   "smartbugs_arithmetic_integer_overflow_add",
+   "smartbugs_arithmetic_integer_overflow_benign_1",
+   "smartbugs_arithmetic_integer_overflow_minimal",
+   "smartbugs_arithmetic_integer_overflow_mul",
+   "smartbugs_arithmetic_overflow_simple_add",
+   "smartbugs_arithmetic_overflow_single_tx"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_integer_overflow_mapping_sym_1": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_arithmetic_integer_overflow_mapping_sym_1"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_arithmetic_integer_overflow_multitx_multifunc_feasible"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_arithmetic_integer_overflow_multitx_onefunc_feasible"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_timelock": {
+  "class": "arithmetic",
+  "split": "test",
+  "distinct_inputs": 2,
+  "members": [
+   "3aa6603cbe8144f9",
+   "8705e8a4f42a8d92",
+   "882fe0b76c34bfab",
+   "smartbugs_arithmetic_timelock"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_token": {
+  "class": "arithmetic",
+  "split": "val",
+  "distinct_inputs": 2,
+  "members": [
+   "6c69c4d2110e7117",
+   "70aadbeb73538c4b",
+   "e031a090f234b7f7",
+   "smartbugs_arithmetic_token"
+  ]
+ },
+ "unit:sb:smartbugs_arithmetic_tokensalechallenge": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 2,
+  "members": [
+   "smartbugs_arithmetic_tokensalechallenge"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+   "smartbugs_reentrancy_0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1",
+   "smartbugs_reentrancy_0x4e73b32ed6c35f570686b89848e5f39f20ecc106",
+   "smartbugs_reentrancy_0x561eac93c92360949ab1f1403323e6db345cbf31",
+   "smartbugs_reentrancy_0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4": {
+  "class": "reentrancy",
+  "split": "test",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+   "smartbugs_reentrancy_0x7a8721a9d64c74da899424c1b52acbf58ddc9782",
+   "smartbugs_reentrancy_0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_0x7541b76cb60f4c60af330c208b0623b7f54bf615",
+   "smartbugs_reentrancy_0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3",
+   "smartbugs_reentrancy_0x93c32845fae42c83a70e5f06214c8433665c2ab5",
+   "smartbugs_reentrancy_0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b",
+   "smartbugs_reentrancy_0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888",
+   "smartbugs_reentrancy_0xcead721ef5b11f1a7b530171aab69b16c5e66b6e",
+   "smartbugs_reentrancy_0xf015c35649c82f5467c9c74b7f28ee67665aad68"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_0x8c7777c45481dba411450c228cb692ac3d550344": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_0x8c7777c45481dba411450c228cb692ac3d550344",
+   "smartbugs_reentrancy_0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12",
+   "smartbugs_reentrancy_0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_0x941d225236464a25eb18076df7da6a91d0f95e9e": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_0x941d225236464a25eb18076df7da6a91d0f95e9e"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_etherbank": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_etherbank"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_etherstore": {
+  "class": "reentrancy",
+  "split": "test",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_etherstore"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_modifier_reentrancy": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_modifier_reentrancy"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_reentrance": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_reentrance"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_reentrancy_bonus": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_reentrancy_bonus"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_reentrancy_cross_function": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_reentrancy_cross_function"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_reentrancy_dao": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_reentrancy_dao"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_reentrancy_insecure": {
+  "class": "reentrancy",
+  "split": "val",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_reentrancy_insecure"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_reentrancy_simple": {
+  "class": "reentrancy",
+  "split": "val",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_reentrancy_simple"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_simple_dao": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_simple_dao"
+  ]
+ },
+ "unit:sb:smartbugs_reentrancy_spank_chain_payment": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_reentrancy_spank_chain_payment"
+  ]
+ },
+ "unit:sb:smartbugs_time_manipulation_ether_lotto": {
+  "class": "timestamp",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_time_manipulation_ether_lotto"
+  ]
+ },
+ "unit:sb:smartbugs_time_manipulation_governmental_survey": {
+  "class": "timestamp",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_time_manipulation_governmental_survey"
+  ]
+ },
+ "unit:sb:smartbugs_time_manipulation_lottopollo": {
+  "class": "timestamp",
+  "split": "train",
+  "distinct_inputs": 2,
+  "members": [
+   "smartbugs_time_manipulation_lottopollo"
+  ]
+ },
+ "unit:sb:smartbugs_time_manipulation_roulette": {
+  "class": "timestamp",
+  "split": "train",
+  "distinct_inputs": 1,
+  "members": [
+   "smartbugs_time_manipulation_roulette"
+  ]
+ },
+ "unit:sb:smartbugs_time_manipulation_timed_crowdsale": {
+  "class": "timestamp",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "a1adab497b9a4429",
+   "af68d8f5975e64fb",
+   "smartbugs_time_manipulation_timed_crowdsale"
+  ]
+ },
+ "unit:tmpl:1:0ba53ed891c56c59": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 6,
+  "members": [
+   "0ba53ed891c56c59",
+   "3518ef77ed93c7fc",
+   "51e1e7c0a4e0664a",
+   "63128802e7831b3c",
+   "b79f20e19b9e0c2f",
+   "cd937bd01c1bb0b1",
+   "e04f8ad8ebb0d8d4"
+  ]
+ },
+ "unit:tmpl:1:0e3dd6ad956f30d2": {
+  "class": "reentrancy",
+  "split": "test",
+  "distinct_inputs": 3,
+  "members": [
+   "0e3dd6ad956f30d2",
+   "d6c15419a5cfbe36"
+  ]
+ },
+ "unit:tmpl:1:22c5b7e1fe1c8ec3": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "22c5b7e1fe1c8ec3",
+   "ee8fd099e66e791e"
+  ]
+ },
+ "unit:tmpl:1:36ccae89f47971f4": {
+  "class": "reentrancy",
+  "split": "test",
+  "distinct_inputs": 3,
+  "members": [
+   "36ccae89f47971f4",
+   "786c3fec597629e6"
+  ]
+ },
+ "unit:tmpl:1:6790349d9bf271af": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "6790349d9bf271af",
+   "84fed2b04994c7e1"
+  ]
+ },
+ "unit:tmpl:1:821a8309c817a547": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "821a8309c817a547",
+   "8dd99a8b96aeecdb",
+   "f78f59f5b355e1bf"
+  ]
+ },
+ "unit:tmpl:1:8e030828eb7cc46e": {
+  "class": "reentrancy",
+  "split": "val",
+  "distinct_inputs": 3,
+  "members": [
+   "8e030828eb7cc46e"
+  ]
+ },
+ "unit:tmpl:1:c2c31cc01866fb64": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "c2c31cc01866fb64"
+  ]
+ },
+ "unit:tmpl:1:d63c832fe5f69f59": {
+  "class": "reentrancy",
+  "split": "val",
+  "distinct_inputs": 3,
+  "members": [
+   "d63c832fe5f69f59"
+  ]
+ },
+ "unit:tmpl:1:d972abaaccbc70e3": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "d972abaaccbc70e3"
+  ]
+ },
+ "unit:tmpl:1:f564e5d807791122": {
+  "class": "reentrancy",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "f564e5d807791122"
+  ]
+ },
+ "unit:tmpl:2:202608b74e7d1d98": {
+  "class": "arithmetic",
+  "split": "train",
+  "distinct_inputs": 2,
+  "members": [
+   "202608b74e7d1d98",
+   "87d9b4f9dcdc1eb0"
+  ]
+ },
+ "unit:tmpl:2:77f11e686fac617a": {
+  "class": "arithmetic",
+  "split": "test",
+  "distinct_inputs": 2,
+  "members": [
+   "77f11e686fac617a",
+   "931fa244591efaba"
+  ]
+ },
+ "unit:tmpl:3:74e8aa722fe8bdd0": {
+  "class": "timestamp",
+  "split": "train",
+  "distinct_inputs": 3,
+  "members": [
+   "74e8aa722fe8bdd0",
+   "e79f79954d0e7903"
+  ]
+ },
+ "unit:tmpl:3:782124a949a84e8d": {
+  "class": "timestamp",
+  "split": "val",
+  "distinct_inputs": 3,
+  "members": [
+   "782124a949a84e8d",
+   "a531a6c9371524cf",
+   "c58c086aabf8ccbf"
+  ]
+ },
+ "unit:tmpl:3:f48af57dcc01b00c": {
+  "class": "timestamp",
+  "split": "test",
+  "distinct_inputs": 3,
+  "members": [
+   "f48af57dcc01b00c"
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{"seed": 20261203, "expected_initial_state": {"state_digest": "5d3d29170d9fd9e288710da187c0ad0c04a341755275e3f0a54db6252d2f4a38", "raw_state_sha256": "87587ba3d0a120033a62a6816a116c85b863266ae09938844b4f4cc7a3ae0dae"}, "equals_explv1_pin": false}
+14:52:16 [INFO] Experiment: iotj_seed20261203_fedavg | device: cpu
+14:52:16 [INFO] Mode: {'model': 'function_gat_v3', 'training_evidence': 'unavailable:FunctionGATv3_no_node_attribution', 'aggregation': 'fedavg', 'secure_aggregation': 'off', 'dp_mechanism': 'off', 'chain_backend': 'mock', 'lifecycle_backend': 'mock_json_offchain'}
+14:52:16 [WARNING] CAVEAT: model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.
+14:52:16 [WARNING] CAVEAT: dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.
+14:52:16 [WARNING] CAVEAT: vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked.
+14:52:16 [INFO] Configuration:
+seed: 20261203
+experiment_name: iotj_seed20261203_fedavg
+output_root: iotj_experiments/runs/seeds
+dataset:
+  loader: function_graph_manifest_v3
+  split_dir: data/splits/fgat_v3
+  num_classes: 4
+  class_names:
+  - clean
+  - reentrancy
+  - arithmetic
+  - timestamp
+  class_weights:
+  - 0.29537081531315074
+  - 3.1360544217687076
+  - 8.865384615384615
+  - 5.471810089020772
+  selection_split: null
+  evaluate_test: false
+  population: full_training_v1
+  ownership: source_family
+  allocation_clients: 3
+  allocation_seed: 20261126
+  assignment_sha256: df2c952b22692cf0bc02c51fdc3afa79d772b2a5e5c556392106723cabaf1718
+  training_view: all_clients
+model:
+  architecture: function_gat_v3
+  representation: fgat-v3.0
+  node_feature_dim: 281
+  num_relations: 16
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 4
+  dropout: 0.2
+  norm: groupnorm
+  norm_groups: 8
+clients:
+  num_clients: 3
+  participation_rate: 1.0
+  data_split: source_family
+federated:
+  rounds: 5
+  local_epochs: 1
+  batch_size: 16
+  learning_rate: 0.001
+  max_steps_per_round: 461
+  fedprox_mu: 0.0
+  init_checkpoint: null
+  allow_unverified_init_checkpoint: false
+privacy:
+  dp_enabled: false
+  secagg_enabled: false
+  clip_norm: 1.0
+  noise_sigma: 0.0
+aggregation:
+  rule: fedavg
+  f: 1
+attack:
+  client_attack_enabled: false
+  malicious_ratio: 0.0
+  attack_type: sign_flip
+  aggregator_dishonest: false
+  dishonest_evidence: false
+blockchain:
+  num_validators: 4
+  quorum: 3
+  backend: mock
+  ledger_filename: chain_ledger.json
+  private_key: ''
+
+14:52:28 [INFO] Run provenance: iotj_experiments/runs/seeds/iotj_seed20261203_fedavg/run_provenance.json (confirmatory=False; split not confirmatory-eligible: test has 3 distinct reentrancy inputs from 3 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives; test has 2 distinct arithmetic inputs from 2 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives; test has 1 distinct timestamp inputs from 1 evidence unit(s); a +-0.10 95% CI on recall needs about 97 independent positives; negative class is 'no known bug in the benchmark records', not verified secure; SolidiFI base functions recur in all seven variants of each family; all positives are SolidiFI template injections or SmartBugs-curated annotations; no independent (non-benchmark) evidence source exists in the repository; dataset.population='full_training_v1' (exploratory_protocol_v1): exploratory, not confirmatory)
+14:52:28 [INFO] Malicious clients: none
+14:52:28 [INFO] Model: {'architecture_identity': {'architecture': 'FunctionGATv3', 'architecture_version': '2', 'representation': 'fgat-v3.0', 'node_feature_dim': 281, 'num_relations': 16, 'num_classes': 4, 'hidden_dim': 128, 'num_heads': 4, 'dropout': 0.2, 'num_layers': 4, 'norm': 'groupnorm', 'norm_groups': 8, 'identity_sha256': '92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094'}, 'state_schema': {'num_tensors': 222, 'num_parameters': 1464964, 'dtypes': {'torch.float32': 222}, 'buffers': [], 'state_schema_sha256': 'c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c'}, 'evidence_status': 'unavailable:FunctionGATv3_no_node_attribution', 'evidence_policy': 'function_gat_v3'}
+14:52:28 [INFO] Initial model identity: {'state_digest': '5d3d29170d9fd9e288710da187c0ad0c04a341755275e3f0a54db6252d2f4a38', 'raw_state_sha256': '87587ba3d0a120033a62a6816a116c85b863266ae09938844b4f4cc7a3ae0dae', 'origin': 'init_random', 'accepted_round': None, 'init_checkpoint_sha256': None}
+
+==============================================================================
+  full_training_v1 — iotj_seed20261203_fedavg: 5 stages, 3 client(s), view=all_clients, no evaluation
+==============================================================================
+
+[round 01] training 3 clients ...
+        client_00  update_hash=9643af8d1558  n=2469
+        client_01  update_hash=5269f068e37b  n=2454
+        client_02  update_hash=f87c1acf6984  n=2453
+  AGG  global_hash=4df8c5143e81
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 1/5 INSTALLED  active=4df8c5143e81
+
+[round 02] training 3 clients ...
+        client_00  update_hash=a2b268ff459c  n=2469
+        client_01  update_hash=69a8c181cdf0  n=2454
+        client_02  update_hash=dd5fae2a47fe  n=2453
+  AGG  global_hash=06fd6d9ad9ff
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 2/5 INSTALLED  active=06fd6d9ad9ff
+
+[round 03] training 3 clients ...
+        client_00  update_hash=f4b85b0f3d05  n=2469
+        client_01  update_hash=e17d1568e013  n=2454
+        client_02  update_hash=10037ed2f1dc  n=2453
+  AGG  global_hash=68079d18af6f
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 3/5 INSTALLED  active=68079d18af6f
+
+[round 04] training 3 clients ...
+        client_00  update_hash=d27f0f6cfd45  n=2469
+        client_01  update_hash=d61573172763  n=2454
+        client_02  update_hash=dfb50b2d42b0  n=2453
+  AGG  global_hash=0819a97c31f5
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 4/5 INSTALLED  active=0819a97c31f5
+
+[round 05] training 3 clients ...
+        client_00  update_hash=4a8e2fa740ed  n=2469
+        client_01  update_hash=a06d4bd0c6ff  n=2454
+        client_02  update_hash=7ede2f3347e8  n=2453
+  AGG  global_hash=f6dd56fafeac
+  VAL  validator_00  -> OK  (hash_match, weights=derived)
+  VAL  validator_01  -> OK  (hash_match, weights=derived)
+  VAL  validator_02  -> OK  (hash_match, weights=derived)
+  VAL  validator_03  -> OK  (hash_match, weights=derived)
+  STAGE 5/5 INSTALLED  active=f6dd56fafeac
+  COMPLETED: final-stage model f6dd56fafeac (stage 5), checkpoint iotj_experiments/runs/seeds/iotj_seed20261203_fedavg/results/artifacts/global_model_final_stage.pt

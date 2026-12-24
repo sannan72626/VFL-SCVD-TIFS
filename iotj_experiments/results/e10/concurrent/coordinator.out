@@ -1,0 +1,46 @@
+{"scenario": "honest", "round": 1, "finalized": true, "expected_finalized": true, "num_ok": 4, "num_reject": 0, "refused": [], "round_sec": 0.6380795768927783}
+{"scenario": "honest", "round": 2, "finalized": true, "expected_finalized": true, "num_ok": 4, "num_reject": 0, "refused": [], "round_sec": 0.6454648301005363}
+{"scenario": "honest", "round": 3, "finalized": true, "expected_finalized": true, "num_ok": 4, "num_reject": 0, "refused": [], "round_sec": 0.630408784141764}
+{"scenario": "honest", "round": 4, "finalized": true, "expected_finalized": true, "num_ok": 4, "num_reject": 0, "refused": [], "round_sec": 0.6149877081625164}
+{"scenario": "honest", "round": 5, "finalized": true, "expected_finalized": true, "num_ok": 4, "num_reject": 0, "refused": [], "round_sec": 0.6068559060804546}
+{"scenario": "tampered_candidate", "round": 1, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.6051020449958742}
+{"scenario": "tampered_candidate", "round": 2, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.6085358480922878}
+{"scenario": "tampered_candidate", "round": 3, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.6135402689687908}
+{"scenario": "tampered_candidate", "round": 4, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.623618152923882}
+{"scenario": "tampered_candidate", "round": 5, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.6186988279223442}
+{"scenario": "tampered_client_artifact", "round": 1, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.5578342140652239}
+{"scenario": "tampered_client_artifact", "round": 2, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.5461897498462349}
+{"scenario": "tampered_client_artifact", "round": 3, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.5611563329584897}
+{"scenario": "tampered_client_artifact", "round": 4, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.5529119540005922}
+{"scenario": "tampered_client_artifact", "round": 5, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": [], "round_sec": 0.5648056180216372}
+{"scenario": "byzantine_always_ok_1", "round": 1, "finalized": false, "expected_finalized": false, "num_ok": 1, "num_reject": 3, "refused": [], "round_sec": 0.6174624511040747}
+{"scenario": "byzantine_always_ok_1", "round": 2, "finalized": false, "expected_finalized": false, "num_ok": 1, "num_reject": 3, "refused": [], "round_sec": 0.6100862219464034}
+{"scenario": "byzantine_always_ok_1", "round": 3, "finalized": false, "expected_finalized": false, "num_ok": 1, "num_reject": 3, "refused": [], "round_sec": 0.5977238600607961}
+{"scenario": "byzantine_always_ok_1", "round": 4, "finalized": false, "expected_finalized": false, "num_ok": 1, "num_reject": 3, "refused": [], "round_sec": 0.6226041859481484}
+{"scenario": "byzantine_always_ok_1", "round": 5, "finalized": false, "expected_finalized": false, "num_ok": 1, "num_reject": 3, "refused": [], "round_sec": 0.6313625141046941}
+{"scenario": "byzantine_always_reject_1", "round": 1, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.7274642749689519}
+{"scenario": "byzantine_always_reject_1", "round": 2, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.637713102856651}
+{"scenario": "byzantine_always_reject_1", "round": 3, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6300798859447241}
+{"scenario": "byzantine_always_reject_1", "round": 4, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6492326848674566}
+{"scenario": "byzantine_always_reject_1", "round": 5, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6628351130057126}
+{"scenario": "colluding_always_ok_3", "round": 1, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6573903551325202}
+{"scenario": "colluding_always_ok_3", "round": 2, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6235756650567055}
+{"scenario": "colluding_always_ok_3", "round": 3, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6487723251339048}
+{"scenario": "colluding_always_ok_3", "round": 4, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6399771589785814}
+{"scenario": "colluding_always_ok_3", "round": 5, "finalized": true, "expected_finalized": true, "num_ok": 3, "num_reject": 1, "refused": [], "round_sec": 0.6485607689246535}
+{"scenario": "forged_signature", "round": 1, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["bad_signature", "bad_signature", "bad_signature"], "round_sec": 0.637295245192945}
+{"scenario": "forged_signature", "round": 2, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["bad_signature", "bad_signature", "bad_signature"], "round_sec": 0.6238301799166948}
+{"scenario": "forged_signature", "round": 3, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["bad_signature", "bad_signature", "bad_signature"], "round_sec": 0.7984748459421098}
+{"scenario": "forged_signature", "round": 4, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["bad_signature", "bad_signature", "bad_signature"], "round_sec": 0.6276310400571674}
+{"scenario": "forged_signature", "round": 5, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["bad_signature", "bad_signature", "bad_signature"], "round_sec": 0.6572453540284187}
+{"scenario": "replayed_verdict", "round": 1, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["stale_binding", "stale_binding", "stale_binding", "stale_binding"], "round_sec": 0.6372510930523276}
+{"scenario": "replayed_verdict", "round": 2, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["stale_binding", "stale_binding", "stale_binding", "stale_binding"], "round_sec": 0.6264028169680387}
+{"scenario": "replayed_verdict", "round": 3, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["stale_binding", "stale_binding", "stale_binding", "stale_binding"], "round_sec": 0.6483289650641382}
+{"scenario": "replayed_verdict", "round": 4, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["stale_binding", "stale_binding", "stale_binding", "stale_binding"], "round_sec": 0.6454644759651273}
+{"scenario": "replayed_verdict", "round": 5, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["stale_binding", "stale_binding", "stale_binding", "stale_binding"], "round_sec": 0.6177740748971701}
+{"scenario": "unregistered_key", "round": 1, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["unregistered_key", "unregistered_key", "unregistered_key"], "round_sec": 0.626358242938295}
+{"scenario": "unregistered_key", "round": 2, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["unregistered_key", "unregistered_key", "unregistered_key"], "round_sec": 0.617651031119749}
+{"scenario": "unregistered_key", "round": 3, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["unregistered_key", "unregistered_key", "unregistered_key"], "round_sec": 0.6148878301028162}
+{"scenario": "unregistered_key", "round": 4, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["unregistered_key", "unregistered_key", "unregistered_key"], "round_sec": 0.6309615720529109}
+{"scenario": "unregistered_key", "round": 5, "finalized": false, "expected_finalized": false, "num_ok": 0, "num_reject": 4, "refused": ["unregistered_key", "unregistered_key", "unregistered_key"], "round_sec": 0.634410945000127}
+ALL_AS_EXPECTED

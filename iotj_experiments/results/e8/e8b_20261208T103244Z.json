@@ -1,0 +1,184 @@
+{
+ "protocol": "iotj_experiments/PROTOCOL_E8.md section 4",
+ "chain_id": 900520900520,
+ "rpc": "https://purechainnode.com:8547",
+ "contract_source_sha256": "f93bf37d98356d4b0e6a2ff549953b0fbe5366bff5468c80428d56e92fadab27",
+ "owner": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+ "replayed_run": "iotj_experiments/runs/seeds/iotj_seed20261201_fedavg/results",
+ "round": 1,
+ "real_digest": "efb7f0c111bdc5a8b5dd53c9c4b2e0195b7ac8c850dbfa5dfa6351e57b6479e9",
+ "tampered_digest": "efb7f0c111bdc5a8b5dd53c9c4b2e0195b7ac8c850dbfa5dfa6351e57b6479e8",
+ "validator_processes": [
+  {
+   "validator_id": "validator_00",
+   "pid": 432476
+  },
+  {
+   "validator_id": "validator_01",
+   "pid": 432492
+  },
+  {
+   "validator_id": "validator_02",
+   "pid": 432509
+  },
+  {
+   "validator_id": "validator_03",
+   "pid": 432518
+  }
+ ],
+ "coordinator_pid": 432456,
+ "scenarios": {},
+ "probes": {},
+ "outcome": {
+  "matches": 0,
+  "of": 16,
+  "scenarios_run": 0,
+  "probes_run": 0
+ },
+ "transactions": [
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "deploy",
+   "tx_hash": "466cbcd9356d7b1252e68ec830bb01e9b4f36871169029f6143eacedef31f109",
+   "status": 1,
+   "gas_used": 2542096,
+   "gas_limit": 3224298,
+   "gas_estimated": true,
+   "block": 2006671,
+   "latency_sec": 2.443751118000364,
+   "effective_gas_price": 0,
+   "contract_address": "0x50Ed4992D494196020f8c502f3D7Fb8Cb8B42363"
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "84211d6ccf913e4717c066f7c971d172b28d137ac1f4adcfc70abc7d2f457572",
+   "status": 1,
+   "gas_used": 91940,
+   "gas_limit": 136110,
+   "gas_estimated": true,
+   "block": 2006673,
+   "latency_sec": 1.9719567939901026,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "755a04997dc4d50e07c91cb80e96dc83ecc5de589ac57a25cf23873f97f83ea5",
+   "status": 1,
+   "gas_used": 74840,
+   "gas_limit": 114650,
+   "gas_estimated": true,
+   "block": 2006675,
+   "latency_sec": 2.202098363006371,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "bb1bd0a6ff26a3634b78988a261325fe11de7883c02a7d219fb381210b7c87b1",
+   "status": 1,
+   "gas_used": 74840,
+   "gas_limit": 114650,
+   "gas_estimated": true,
+   "block": 2006677,
+   "latency_sec": 1.9727465100004338,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "b52b1b24cf00749c6282257bb547def6885a142397c9079f94f6a273778ba751",
+   "status": 1,
+   "gas_used": 90666,
+   "gas_limit": 134511,
+   "gas_estimated": true,
+   "block": 2006679,
+   "latency_sec": 1.0569474790099775,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "48a72432594d898f1801beeb1cf9db70ff092ad4db0229ac8b676b48db4578c8",
+   "status": 1,
+   "gas_used": 73566,
+   "gas_limit": 113051,
+   "gas_estimated": true,
+   "block": 2006681,
+   "latency_sec": 1.975230737007223,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "d7655fe45db363f41b3e3418e54f735e94fe88580d64d78d34f06aeedd0278ca",
+   "status": 1,
+   "gas_used": 73566,
+   "gas_limit": 113051,
+   "gas_estimated": true,
+   "block": 2006683,
+   "latency_sec": 2.6614296180050587,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_validator",
+   "tx_hash": "34c509a1d71b76730fac2eef04b460bf3ac60648fb07755f3c758a22077970b0",
+   "status": 1,
+   "gas_used": 73566,
+   "gas_limit": 113051,
+   "gas_estimated": true,
+   "block": 2006685,
+   "latency_sec": 1.5113299929944333,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "set_aggregator",
+   "tx_hash": "5e6c5a8750d84e5b1139b31b2cb868c3a604e6502e15f013e3a93908ba86108c",
+   "status": 1,
+   "gas_used": 44190,
+   "gas_limit": 75710,
+   "gas_estimated": true,
+   "block": 2006687,
+   "latency_sec": 2.536668489992735,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "set_gateway",
+   "tx_hash": "8abd20bbae91c95c3e61f075661dcdd86c87244370f72923dfa928d1971cefbf",
+   "status": 1,
+   "gas_used": 46169,
+   "gas_limit": 78188,
+   "gas_estimated": true,
+   "block": 2006689,
+   "latency_sec": 1.056315095993341,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "seal",
+   "tx_hash": "ffabff9ca15f09580b1965acde8dc5af2f95c7171fa851fe68b9e8c2c27ff927",
+   "status": 1,
+   "gas_used": 35118,
+   "gas_limit": 64347,
+   "gas_estimated": true,
+   "block": 2006691,
+   "latency_sec": 1.9764442379964748,
+   "effective_gas_price": 0
+  }
+ ]
+}

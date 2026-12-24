@@ -1,0 +1,80 @@
+{
+ "protocol": "iotj_experiments/PROTOCOL_E8.md section 4",
+ "chain_id": 900520900520,
+ "rpc": "https://purechainnode.com:8547",
+ "contract_source_sha256": "f93bf37d98356d4b0e6a2ff549953b0fbe5366bff5468c80428d56e92fadab27",
+ "owner": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+ "replayed_run": "iotj_experiments/runs/seeds/iotj_seed20261201_fedavg/results",
+ "round": 1,
+ "real_digest": "efb7f0c111bdc5a8b5dd53c9c4b2e0195b7ac8c850dbfa5dfa6351e57b6479e9",
+ "tampered_digest": "efb7f0c111bdc5a8b5dd53c9c4b2e0195b7ac8c850dbfa5dfa6351e57b6479e8",
+ "validator_processes": [
+  {
+   "validator_id": "validator_00",
+   "pid": 432196
+  },
+  {
+   "validator_id": "validator_01",
+   "pid": 432211
+  },
+  {
+   "validator_id": "validator_02",
+   "pid": 432228
+  },
+  {
+   "validator_id": "validator_03",
+   "pid": 432237
+  }
+ ],
+ "coordinator_pid": 432176,
+ "scenarios": {},
+ "probes": {},
+ "outcome": {
+  "matches": 0,
+  "of": 16,
+  "scenarios_run": 0,
+  "probes_run": 0
+ },
+ "transactions": [
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "deploy",
+   "tx_hash": "f9a8c79e28806898ba2ba97cf0d286e1d87a4fb2989dc35d1915970348a1e3e9",
+   "status": 1,
+   "gas_used": 2542096,
+   "gas_limit": 3224298,
+   "gas_estimated": true,
+   "block": 2006648,
+   "latency_sec": 2.402997236000374,
+   "effective_gas_price": 0,
+   "contract_address": "0x34c4b18e8caa54C00159943DefEeA22db1E56b01"
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "9efacbf06fc65a0bf6efa2d97d7cc28d22dd3ee00b0d372f91802c22baa82ac9",
+   "status": 1,
+   "gas_used": 91940,
+   "gas_limit": 136110,
+   "gas_estimated": true,
+   "block": 2006650,
+   "latency_sec": 1.2783843739889562,
+   "effective_gas_price": 0
+  },
+  {
+   "role": "owner",
+   "from": "0x42E85c3F50670C9943e39194139fd5d17b8FE8a9",
+   "label": "register_client",
+   "tx_hash": "2060c94575614d084659978b24c544d222965b06e2c828728eb5877d014fb5be",
+   "status": 1,
+   "gas_used": 74840,
+   "gas_limit": 114650,
+   "gas_estimated": true,
+   "block": 2006652,
+   "latency_sec": 1.9472672669944586,
+   "effective_gas_price": 0
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# E10 validators: the E9 arm-A versions plus the cryptography version used by E5 on the host.
+torch==2.7.1
+torch_geometric==2.6.1
+numpy==2.2.6
+PyYAML==6.0.2
+cryptography==41.0.7

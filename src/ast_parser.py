@@ -210,6 +210,9 @@ class SolidityASTParser:
             for idx, fn_node in enumerate(fn_nodes):
                 fn_dict = self._extract_function_graph(fn_node, idx)
                 if fn_dict["num_nodes"] > 0:
+                    # Source identity only; the graph itself is unchanged.
+                    fn_dict.update(self._fn_location(fn_node),
+                                   truncated=fn_dict["num_nodes"] >= self._MAX_FN_NODES)
                     results.append(fn_dict)
             return results
         except Exception:
@@ -447,6 +450,34 @@ class SolidityASTParser:
                 except Exception:
                     return "unknown"
         return fn_node.type
+
+    _CONTAINER_TYPES = ("contract_declaration", "library_declaration", "interface_declaration")
+
+    def _fn_location(self, fn_node) -> dict:
+        """Kind, enclosing contract, signature and 1-based source range of a function node."""
+        param_types = []
+        for child in fn_node.children:
+            if child.type == "parameter":
+                t = child.child_by_field_name("type") or (child.children[0] if child.children else None)
+                param_types.append(re.sub(r"\s+", " ", self._node_text(t)).strip() if t else "?")
+        contract, parent = None, fn_node.parent
+        while parent is not None and contract is None:
+            if parent.type in self._CONTAINER_TYPES:
+                ident = parent.child_by_field_name("name") or next(
+                    (c for c in parent.children if c.type == "identifier"), None)
+                contract = self._node_text(ident) if ident is not None else ""
+            parent = parent.parent
+        name = self._get_fn_name(fn_node)
+        return {
+            "kind":        fn_node.type,
+            "contract":    contract,
+            "signature":   f"{name}({','.join(param_types)})",
+            "start_line":  fn_node.start_point[0] + 1,
+            "end_line":    fn_node.end_point[0] + 1,
+            "start_byte":  fn_node.start_byte,
+            "end_byte":    fn_node.end_byte,
+            "has_error":   bool(fn_node.has_error),
+        }
 
     @staticmethod
     def _node_text(node) -> str:

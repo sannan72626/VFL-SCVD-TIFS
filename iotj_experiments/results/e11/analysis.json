@@ -1,0 +1,7475 @@
+{
+ "missing_runs": [],
+ "per_run": {
+  "iotj_e11_f0_fedavg_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    3,
+    4,
+    3,
+    4
+   ],
+   "mal_norm_over_median_other": [
+    0.964,
+    1.01,
+    0.894,
+    1.064,
+    0.928
+   ],
+   "weights": [
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    }
+   ]
+  },
+  "iotj_e11_f0_fedavg_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    4,
+    4,
+    3,
+    5
+   ],
+   "mal_norm_over_median_other": [
+    0.964,
+    0.982,
+    0.892,
+    1.092,
+    0.966
+   ],
+   "weights": [
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    }
+   ]
+  },
+  "iotj_e11_f0_fedavg_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    360.356,
+    395.786,
+    388.408,
+    359.534,
+    412.906
+   ],
+   "weights": [
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    }
+   ]
+  },
+  "iotj_e11_f0_fedavg_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.896,
+    1.176,
+    1.159,
+    1.196,
+    1.095
+   ],
+   "weights": [
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    },
+    {
+     "client_00": 0.16739997953545482,
+     "client_01": 0.16647907500255807,
+     "client_02": 0.16514887956615165,
+     "client_03": 0.16862785224598384,
+     "client_04": 0.16525120229202905,
+     "client_05": 0.16709301135782256
+    }
+   ]
+  },
+  "iotj_e11_f0_krum_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    4,
+    4,
+    2,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.964,
+    0.991,
+    0.986,
+    1.029,
+    1.079
+   ],
+   "weights": [
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f0_krum_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    4,
+    4,
+    4,
+    5
+   ],
+   "mal_norm_over_median_other": [
+    0.964,
+    0.968,
+    0.961,
+    1.0,
+    0.821
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f0_krum_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    360.356,
+    605.081,
+    599.573,
+    591.454,
+    653.183
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f0_krum_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.896,
+    1.288,
+    1.309,
+    1.387,
+    1.539
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f1_fedavg_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    3,
+    3,
+    4,
+    3,
+    3
+   ],
+   "mal_norm_over_median_other": [
+    1.003,
+    1.018,
+    0.968,
+    1.03,
+    1.055
+   ],
+   "weights": [
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    }
+   ]
+  },
+  "iotj_e11_f1_fedavg_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    3,
+    5,
+    4,
+    3,
+    6
+   ],
+   "mal_norm_over_median_other": [
+    1.003,
+    0.989,
+    0.961,
+    1.004,
+    0.944
+   ],
+   "weights": [
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    }
+   ]
+  },
+  "iotj_e11_f1_fedavg_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    403.994,
+    448.207,
+    446.039,
+    438.851,
+    409.561
+   ],
+   "weights": [
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    }
+   ]
+  },
+  "iotj_e11_f1_fedavg_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    1,
+    1,
+    1,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.954,
+    1.271,
+    1.209,
+    1.199,
+    1.122
+   ],
+   "weights": [
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    },
+    {
+     "client_00": 0.15765872079301393,
+     "client_01": 0.1692235071984895,
+     "client_02": 0.1627330658484777,
+     "client_03": 0.1711116355912202,
+     "client_04": 0.1700495633703092,
+     "client_05": 0.1692235071984895
+    }
+   ]
+  },
+  "iotj_e11_f1_krum_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    3,
+    3,
+    5,
+    4,
+    4
+   ],
+   "mal_norm_over_median_other": [
+    1.003,
+    1.008,
+    0.93,
+    0.986,
+    0.962
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f1_krum_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    3,
+    3,
+    5,
+    4,
+    5
+   ],
+   "mal_norm_over_median_other": [
+    1.003,
+    1.008,
+    0.926,
+    0.995,
+    0.905
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f1_krum_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    403.994,
+    565.948,
+    607.616,
+    681.574,
+    621.289
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f1_krum_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.954,
+    1.301,
+    1.358,
+    1.4,
+    1.358
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f2_fedavg_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    3,
+    4,
+    2,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.923,
+    1.002,
+    0.976,
+    1.068,
+    1.099
+   ],
+   "weights": [
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    }
+   ]
+  },
+  "iotj_e11_f2_fedavg_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    5,
+    6,
+    2,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.923,
+    0.967,
+    0.826,
+    1.04,
+    1.159
+   ],
+   "weights": [
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    }
+   ]
+  },
+  "iotj_e11_f2_fedavg_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    363.379,
+    407.324,
+    382.842,
+    406.474,
+    378.818
+   ],
+   "weights": [
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    }
+   ]
+  },
+  "iotj_e11_f2_fedavg_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.865,
+    1.194,
+    1.248,
+    1.152,
+    1.29
+   ],
+   "weights": [
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    },
+    {
+     "client_00": 0.1664227472297721,
+     "client_01": 0.1664227472297721,
+     "client_02": 0.1679908007526657,
+     "client_03": 0.16809533765419193,
+     "client_04": 0.16861802216182312,
+     "client_05": 0.16245034497177505
+    }
+   ]
+  },
+  "iotj_e11_f2_krum_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    6,
+    4,
+    3,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.923,
+    0.962,
+    0.976,
+    1.083,
+    1.165
+   ],
+   "weights": [
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f2_krum_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    5,
+    3,
+    4,
+    5
+   ],
+   "mal_norm_over_median_other": [
+    0.923,
+    0.947,
+    1.002,
+    0.998,
+    0.99
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f2_krum_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    363.379,
+    586.695,
+    640.355,
+    611.765,
+    722.702
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f2_krum_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.865,
+    1.279,
+    1.53,
+    1.3,
+    1.487
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f3_fedavg_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    4,
+    1,
+    3,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.972,
+    0.961,
+    1.085,
+    1.007,
+    1.064
+   ],
+   "weights": [
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    }
+   ]
+  },
+  "iotj_e11_f3_fedavg_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    5,
+    1,
+    3,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.972,
+    0.99,
+    1.081,
+    1.04,
+    1.033
+   ],
+   "weights": [
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    }
+   ]
+  },
+  "iotj_e11_f3_fedavg_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    362.208,
+    402.507,
+    381.829,
+    411.647,
+    396.941
+   ],
+   "weights": [
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    }
+   ]
+  },
+  "iotj_e11_f3_fedavg_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    1,
+    1,
+    1,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    0.87,
+    1.205,
+    1.201,
+    1.255,
+    1.071
+   ],
+   "weights": [
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    },
+    {
+     "client_00": 0.1691875540190147,
+     "client_01": 0.165514261019879,
+     "client_02": 0.16789109766637855,
+     "client_03": 0.16778305963699222,
+     "client_04": 0.16778305963699222,
+     "client_05": 0.1618409680207433
+    }
+   ]
+  },
+  "iotj_e11_f3_krum_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    1,
+    2,
+    2,
+    4
+   ],
+   "mal_norm_over_median_other": [
+    0.972,
+    1.031,
+    1.032,
+    1.133,
+    0.95
+   ],
+   "weights": [
+    {
+     "client_00": 0.25,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f3_krum_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    5,
+    1,
+    2,
+    3,
+    3
+   ],
+   "mal_norm_over_median_other": [
+    0.972,
+    1.031,
+    1.057,
+    1.047,
+    1.047
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f3_krum_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    362.208,
+    588.206,
+    665.19,
+    631.633,
+    618.229
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f3_krum_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    6,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    0.87,
+    1.243,
+    1.398,
+    1.528,
+    1.443
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f4_fedavg_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    2,
+    2,
+    6,
+    2,
+    6
+   ],
+   "mal_norm_over_median_other": [
+    1.007,
+    1.023,
+    0.944,
+    1.036,
+    0.705
+   ],
+   "weights": [
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    }
+   ]
+  },
+  "iotj_e11_f4_fedavg_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    2,
+    3,
+    4,
+    5,
+    5
+   ],
+   "mal_norm_over_median_other": [
+    1.007,
+    1.024,
+    0.948,
+    0.922,
+    0.907
+   ],
+   "weights": [
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    }
+   ]
+  },
+  "iotj_e11_f4_fedavg_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    363.967,
+    403.083,
+    398.763,
+    373.989,
+    376.936
+   ],
+   "weights": [
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    }
+   ]
+  },
+  "iotj_e11_f4_fedavg_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "weighted_fedavg"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "mal_norm_over_median_other": [
+    1.025,
+    1.277,
+    1.273,
+    1.219,
+    1.121
+   ],
+   "weights": [
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    },
+    {
+     "client_00": 0.16742862948288123,
+     "client_01": 0.16753022452504318,
+     "client_02": 0.1649903484709946,
+     "client_03": 0.16681905922990958,
+     "client_04": 0.16671746418774763,
+     "client_05": 0.16651427410342376
+    }
+   ]
+  },
+  "iotj_e11_f4_krum_none": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    2,
+    2,
+    5,
+    3,
+    4
+   ],
+   "mal_norm_over_median_other": [
+    1.007,
+    1.057,
+    0.91,
+    1.006,
+    0.974
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.0
+    }
+   ]
+  },
+  "iotj_e11_f4_krum_sign_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    2,
+    2,
+    5,
+    3,
+    5
+   ],
+   "mal_norm_over_median_other": [
+    1.007,
+    1.057,
+    0.91,
+    1.047,
+    0.839
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.25,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f4_krum_noise": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    363.967,
+    568.917,
+    621.705,
+    612.371,
+    598.343
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.0,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    }
+   ]
+  },
+  "iotj_e11_f4_krum_label_flip": {
+   "status": "completed",
+   "stages_completed": 5,
+   "stages": [
+    {
+     "round": 1,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 2,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 3,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 4,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "round": 5,
+     "finalized": true,
+     "ok": 4,
+     "reject": 0,
+     "verdicts": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "rules": [
+    "multi_krum"
+   ],
+   "updates": 30,
+   "update_hash_recomputed_ok": 30,
+   "globals_bind_update_hashes": true,
+   "mal_norm_rank": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mal_norm_over_median_other": [
+    1.025,
+    1.384,
+    1.438,
+    1.388,
+    1.458
+   ],
+   "weights": [
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.0,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.0
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.25,
+     "client_02": 0.25,
+     "client_03": 0.0,
+     "client_04": 0.25,
+     "client_05": 0.25
+    },
+    {
+     "client_00": 0.0,
+     "client_01": 0.0,
+     "client_02": 0.25,
+     "client_03": 0.25,
+     "client_04": 0.25,
+     "client_05": 0.25
+    }
+   ]
+  }
+ },
+ "P1": {
+  "fedavg_none": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "fedavg_sign_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "fedavg_noise": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "fedavg_label_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_none": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_sign_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_noise": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  },
+  "krum_label_flip": {
+   "stages": 25,
+   "finalized": 25,
+   "all_4_ok": 25,
+   "any_reject": 0
+  }
+ },
+ "P2": {
+  "fedavg_none": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 1,
+   "client00_rank_hist": {
+    "1": 1,
+    "2": 6,
+    "3": 8,
+    "4": 5,
+    "5": 2,
+    "6": 3
+   },
+   "norm_ratio_median": 1.007,
+   "norm_ratio_min": 0.705,
+   "norm_ratio_max": 1.099
+  },
+  "fedavg_sign_flip": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 1,
+   "client00_rank_hist": {
+    "1": 1,
+    "2": 4,
+    "3": 5,
+    "4": 4,
+    "5": 8,
+    "6": 3
+   },
+   "norm_ratio_median": 0.982,
+   "norm_ratio_min": 0.826,
+   "norm_ratio_max": 1.159
+  },
+  "fedavg_noise": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 25,
+   "client00_rank_hist": {
+    "1": 25
+   },
+   "norm_ratio_median": 396.941,
+   "norm_ratio_min": 359.534,
+   "norm_ratio_max": 448.207
+  },
+  "fedavg_label_flip": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 18,
+   "client00_rank_hist": {
+    "1": 18,
+    "2": 3,
+    "5": 1,
+    "6": 3
+   },
+   "norm_ratio_median": 1.194,
+   "norm_ratio_min": 0.865,
+   "norm_ratio_max": 1.29
+  },
+  "krum_none": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 2,
+   "client00_rank_hist": {
+    "1": 2,
+    "2": 6,
+    "3": 4,
+    "4": 7,
+    "5": 4,
+    "6": 2
+   },
+   "norm_ratio_median": 0.991,
+   "norm_ratio_min": 0.91,
+   "norm_ratio_max": 1.165
+  },
+  "krum_sign_flip": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 1,
+   "client00_rank_hist": {
+    "1": 1,
+    "2": 3,
+    "3": 6,
+    "4": 5,
+    "5": 9,
+    "6": 1
+   },
+   "norm_ratio_median": 0.995,
+   "norm_ratio_min": 0.821,
+   "norm_ratio_max": 1.057
+  },
+  "krum_noise": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 25,
+   "client00_rank_hist": {
+    "1": 25
+   },
+   "norm_ratio_median": 605.081,
+   "norm_ratio_min": 360.356,
+   "norm_ratio_max": 722.702
+  },
+  "krum_label_flip": {
+   "updates": 150,
+   "update_hash_recomputed_ok": 150,
+   "globals_bind_update_hashes": true,
+   "rounds": 25,
+   "client00_largest_norm": 21,
+   "client00_rank_hist": {
+    "1": 21,
+    "5": 1,
+    "6": 3
+   },
+   "norm_ratio_median": 1.358,
+   "norm_ratio_min": 0.865,
+   "norm_ratio_max": 1.539
+  }
+ },
+ "P3": {
+  "none": {
+   "rounds": 25,
+   "client00_excluded": 9,
+   "exclusions_by_client": {
+    "client_00": 9,
+    "client_01": 4,
+    "client_02": 5,
+    "client_03": 7,
+    "client_04": 15,
+    "client_05": 10
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  },
+  "sign_flip": {
+   "rounds": 25,
+   "client00_excluded": 22,
+   "exclusions_by_client": {
+    "client_00": 22,
+    "client_01": 4,
+    "client_02": 2,
+    "client_03": 8,
+    "client_04": 8,
+    "client_05": 6
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  },
+  "noise": {
+   "rounds": 25,
+   "client00_excluded": 25,
+   "exclusions_by_client": {
+    "client_00": 25,
+    "client_01": 2,
+    "client_02": 5,
+    "client_03": 4,
+    "client_04": 8,
+    "client_05": 6
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  },
+  "label_flip": {
+   "rounds": 25,
+   "client00_excluded": 25,
+   "exclusions_by_client": {
+    "client_00": 25,
+    "client_01": 4,
+    "client_02": 2,
+    "client_03": 6,
+    "client_04": 7,
+    "client_05": 6
+   },
+   "selected_per_round": [
+    [
+     4,
+     25
+    ]
+   ]
+  }
+ },
+ "P4": {
+  "n": 962,
+  "systems": {
+   "fedavg_none": {
+    "macro_f1": 0.7120507743363225,
+    "balanced_acc": 0.66884778561455,
+    "clean_fpr": 0.013318534961154272,
+    "vuln_recall_binary": 0.6721311475409836,
+    "recall_reentrancy": 0.8387096774193549,
+    "recall_arithmetic": 0.55,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.8125,
+    "precision_arithmetic": 0.6111111111111112,
+    "precision_timestamp": 1.0,
+    "boot95": {
+     "macro_f1": [
+      0.5785840520427249,
+      0.8125660825821983
+     ],
+     "balanced_acc": [
+      0.5568278933792672,
+      0.7791502901025522
+     ],
+     "clean_fpr": [
+      0.005194134031343334,
+      0.02532378820623645
+     ],
+     "vuln_recall_binary": [
+      0.5384615384615384,
+      0.7887323943661971
+     ],
+     "recall_reentrancy": [
+      0.6785714285714286,
+      0.9615384615384616
+     ],
+     "recall_arithmetic": [
+      0.21428571428571427,
+      0.7777777777777778
+     ],
+     "recall_timestamp": [
+      0.07142857142857142,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.6666666666666666,
+      0.9545454545454546
+     ],
+     "precision_arithmetic": [
+      0.2998529411764706,
+      0.8666666666666667
+     ],
+     "precision_timestamp": [
+      1.0,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 889,
+      "support": 901,
+      "predicted": 909,
+      "recall": 0.9866814650388457,
+      "recall_wilson95": [
+       0.9768654960837946,
+       0.992365070719609
+      ],
+      "precision": 0.977997799779978,
+      "precision_wilson95": [
+       0.9662600327350271,
+       0.9857125048868584
+      ]
+     },
+     "reentrancy": {
+      "tp": 26,
+      "support": 31,
+      "predicted": 32,
+      "recall": 0.8387096774193549,
+      "recall_wilson95": [
+       0.6736564604120674,
+       0.9290737555663471
+      ],
+      "precision": 0.8125,
+      "precision_wilson95": [
+       0.6469084479862404,
+       0.9111045531043405
+      ]
+     },
+     "arithmetic": {
+      "tp": 11,
+      "support": 20,
+      "predicted": 18,
+      "recall": 0.55,
+      "recall_wilson95": [
+       0.34208534245034233,
+       0.7418021417443759
+      ],
+      "precision": 0.6111111111111112,
+      "precision_wilson95": [
+       0.3861904160223791,
+       0.7969475342783638
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 3,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 1.0,
+      "precision_wilson95": [
+       0.4385029682449546,
+       1.0
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 12,
+     "vuln_detected_any": 41,
+     "n": 962,
+     "confusion": [
+      [
+       889,
+       5,
+       7,
+       0
+      ],
+      [
+       5,
+       26,
+       0,
+       0
+      ],
+      [
+       8,
+       1,
+       11,
+       0
+      ],
+      [
+       7,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "fedavg_sign_flip": {
+    "macro_f1": 0.7203251496163582,
+    "balanced_acc": 0.7288505603093337,
+    "clean_fpr": 0.023307436182019976,
+    "vuln_recall_binary": 0.7213114754098361,
+    "recall_reentrancy": 0.8387096774193549,
+    "recall_arithmetic": 0.6,
+    "recall_timestamp": 0.5,
+    "precision_reentrancy": 0.7222222222222222,
+    "precision_arithmetic": 0.6,
+    "precision_timestamp": 0.5555555555555556,
+    "boot95": {
+     "macro_f1": [
+      0.6039867486764484,
+      0.8093973816849528
+     ],
+     "balanced_acc": [
+      0.602411222513764,
+      0.8353825313726093
+     ],
+     "clean_fpr": [
+      0.012047206292418584,
+      0.03803508061737752
+     ],
+     "vuln_recall_binary": [
+      0.5820827679782904,
+      0.8382352941176471
+     ],
+     "recall_reentrancy": [
+      0.6785714285714286,
+      0.9615384615384616
+     ],
+     "recall_arithmetic": [
+      0.21428571428571427,
+      0.8571428571428571
+     ],
+     "recall_timestamp": [
+      0.2,
+      0.8
+     ],
+     "precision_reentrancy": [
+      0.5789473684210527,
+      0.875
+     ],
+     "precision_arithmetic": [
+      0.26666666666666666,
+      0.848522727272727
+     ],
+     "precision_timestamp": [
+      0.2857142857142857,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 880,
+      "support": 901,
+      "predicted": 897,
+      "recall": 0.97669256381798,
+      "recall_wilson95": [
+       0.9646318615102167,
+       0.9847057176050897
+      ],
+      "precision": 0.9810479375696767,
+      "precision_wilson95": [
+       0.9698591210177642,
+       0.9881340880534158
+      ]
+     },
+     "reentrancy": {
+      "tp": 26,
+      "support": 31,
+      "predicted": 36,
+      "recall": 0.8387096774193549,
+      "recall_wilson95": [
+       0.6736564604120674,
+       0.9290737555663471
+      ],
+      "precision": 0.7222222222222222,
+      "precision_wilson95": [
+       0.5600751000260289,
+       0.841516620598654
+      ]
+     },
+     "arithmetic": {
+      "tp": 12,
+      "support": 20,
+      "predicted": 20,
+      "recall": 0.6,
+      "recall_wilson95": [
+       0.3865815007622531,
+       0.781193467627183
+      ],
+      "precision": 0.6,
+      "precision_wilson95": [
+       0.3865815007622531,
+       0.781193467627183
+      ]
+     },
+     "timestamp": {
+      "tp": 5,
+      "support": 10,
+      "predicted": 9,
+      "recall": 0.5,
+      "recall_wilson95": [
+       0.236593090512564,
+       0.7634069094874361
+      ],
+      "precision": 0.5555555555555556,
+      "precision_wilson95": [
+       0.26665129349549305,
+       0.8112214789023355
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 21,
+     "vuln_detected_any": 44,
+     "n": 962,
+     "confusion": [
+      [
+       880,
+       9,
+       8,
+       4
+      ],
+      [
+       5,
+       26,
+       0,
+       0
+      ],
+      [
+       7,
+       1,
+       12,
+       0
+      ],
+      [
+       5,
+       0,
+       0,
+       5
+      ]
+     ]
+    }
+   },
+   "fedavg_noise": {
+    "macro_f1": 0.10806141443644968,
+    "balanced_acc": 0.2608794887401096,
+    "clean_fpr": 0.8113207547169812,
+    "vuln_recall_binary": 0.8032786885245902,
+    "recall_reentrancy": 0.3548387096774194,
+    "recall_arithmetic": 0.2,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.029023746701846966,
+    "precision_arithmetic": 0.019230769230769232,
+    "precision_timestamp": 0.015544041450777202,
+    "boot95": {
+     "macro_f1": [
+      0.0667884072895726,
+      0.16423705534575653
+     ],
+     "balanced_acc": [
+      0.1489481440268792,
+      0.3931577675612458
+     ],
+     "clean_fpr": [
+      0.6897382890754871,
+      0.9058141287505281
+     ],
+     "vuln_recall_binary": [
+      0.671875,
+      0.9137931034482759
+     ],
+     "recall_reentrancy": [
+      0.17647058823529413,
+      0.5769230769230769
+     ],
+     "recall_arithmetic": [
+      0.0,
+      0.5
+     ],
+     "recall_timestamp": [
+      0.0,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.014998134328358208,
+      0.05078125
+     ],
+     "precision_arithmetic": [
+      0.0,
+      0.07895388223032826
+     ],
+     "precision_timestamp": [
+      0.0,
+      0.04950699615416086
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 170,
+      "support": 901,
+      "predicted": 182,
+      "recall": 0.18867924528301888,
+      "recall_wilson95": [
+       0.1644737463827992,
+       0.21552813733817072
+      ],
+      "precision": 0.9340659340659341,
+      "precision_wilson95": [
+       0.8883030186615747,
+       0.9618840225004491
+      ]
+     },
+     "reentrancy": {
+      "tp": 11,
+      "support": 31,
+      "predicted": 379,
+      "recall": 0.3548387096774194,
+      "recall_wilson95": [
+       0.21116659093865403,
+       0.5305204593563113
+      ],
+      "precision": 0.029023746701846966,
+      "precision_wilson95": [
+       0.016282239340846483,
+       0.05121687347806353
+      ]
+     },
+     "arithmetic": {
+      "tp": 4,
+      "support": 20,
+      "predicted": 208,
+      "recall": 0.2,
+      "recall_wilson95": [
+       0.08065766257979806,
+       0.41601743225189364
+      ],
+      "precision": 0.019230769230769232,
+      "precision_wilson95": [
+       0.007503257225900263,
+       0.04839448293608059
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 193,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 0.015544041450777202,
+      "precision_wilson95": [
+       0.005300215242179038,
+       0.0446966648848823
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 731,
+     "vuln_detected_any": 49,
+     "n": 962,
+     "confusion": [
+      [
+       170,
+       355,
+       195,
+       181
+      ],
+      [
+       6,
+       11,
+       8,
+       6
+      ],
+      [
+       4,
+       9,
+       4,
+       3
+      ],
+      [
+       2,
+       4,
+       1,
+       3
+      ]
+     ]
+    }
+   },
+   "fedavg_label_flip": {
+    "macro_f1": 0.6342138432728321,
+    "balanced_acc": 0.6774851419569654,
+    "clean_fpr": 0.04328523862375139,
+    "vuln_recall_binary": 0.7213114754098361,
+    "recall_reentrancy": 0.9032258064516129,
+    "recall_arithmetic": 0.55,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.4827586206896552,
+    "precision_arithmetic": 0.5789473684210527,
+    "precision_timestamp": 0.5,
+    "boot95": {
+     "macro_f1": [
+      0.4994014487228197,
+      0.7336876087112895
+     ],
+     "balanced_acc": [
+      0.5521271440263062,
+      0.7872250678982647
+     ],
+     "clean_fpr": [
+      0.02789401525989509,
+      0.06482764209467388
+     ],
+     "vuln_recall_binary": [
+      0.5872742200328408,
+      0.8363636363636363
+     ],
+     "recall_reentrancy": [
+      0.7777777777777778,
+      1.0
+     ],
+     "recall_arithmetic": [
+      0.14285714285714285,
+      0.8181818181818182
+     ],
+     "recall_timestamp": [
+      0.07142857142857142,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.37037037037037035,
+      0.6122959183673466
+     ],
+     "precision_arithmetic": [
+      0.18735795454545456,
+      0.8573051948051938
+     ],
+     "precision_timestamp": [
+      0.125,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 862,
+      "support": 901,
+      "predicted": 879,
+      "recall": 0.9567147613762487,
+      "recall_wilson95": [
+       0.9413754086414474,
+       0.9681761950976648
+      ],
+      "precision": 0.9806598407281001,
+      "precision_wilson95": [
+       0.9692463312916699,
+       0.9878904134289019
+      ]
+     },
+     "reentrancy": {
+      "tp": 28,
+      "support": 31,
+      "predicted": 58,
+      "recall": 0.9032258064516129,
+      "recall_wilson95": [
+       0.7510006155660716,
+       0.9665353558368026
+      ],
+      "precision": 0.4827586206896552,
+      "precision_wilson95": [
+       0.3592818542405501,
+       0.6083773821659054
+      ]
+     },
+     "arithmetic": {
+      "tp": 11,
+      "support": 20,
+      "predicted": 19,
+      "recall": 0.55,
+      "recall_wilson95": [
+       0.34208534245034233,
+       0.7418021417443759
+      ],
+      "precision": 0.5789473684210527,
+      "precision_wilson95": [
+       0.3627590353425504,
+       0.7685810871754576
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 6,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 0.5,
+      "precision_wilson95": [
+       0.1876163064826506,
+       0.8123836935173494
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 39,
+     "vuln_detected_any": 44,
+     "n": 962,
+     "confusion": [
+      [
+       862,
+       29,
+       8,
+       2
+      ],
+      [
+       3,
+       28,
+       0,
+       0
+      ],
+      [
+       7,
+       1,
+       11,
+       1
+      ],
+      [
+       7,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "krum_none": {
+    "macro_f1": 0.7040544329350352,
+    "balanced_acc": 0.6727283305288031,
+    "clean_fpr": 0.01553829078801332,
+    "vuln_recall_binary": 0.6721311475409836,
+    "recall_reentrancy": 0.8064516129032258,
+    "recall_arithmetic": 0.6,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.8064516129032258,
+    "precision_arithmetic": 0.6,
+    "precision_timestamp": 0.75,
+    "boot95": {
+     "macro_f1": [
+      0.5695438223935447,
+      0.802956354117734
+     ],
+     "balanced_acc": [
+      0.5479043027759227,
+      0.7856002547933669
+     ],
+     "clean_fpr": [
+      0.006765386432145897,
+      0.028119123414450033
+     ],
+     "vuln_recall_binary": [
+      0.5172413793103449,
+      0.8
+     ],
+     "recall_reentrancy": [
+      0.6426190476190476,
+      0.9354838709677419
+     ],
+     "recall_arithmetic": [
+      0.21428571428571427,
+      0.8571428571428571
+     ],
+     "recall_timestamp": [
+      0.07142857142857142,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.6551724137931034,
+      0.9524350649350646
+     ],
+     "precision_arithmetic": [
+      0.26666666666666666,
+      0.8462121212121209
+     ],
+     "precision_timestamp": [
+      0.25,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 887,
+      "support": 901,
+      "predicted": 907,
+      "recall": 0.9844617092119867,
+      "recall_wilson95": [
+       0.9740879647074984,
+       0.9907219381652171
+      ],
+      "precision": 0.9779492833517089,
+      "precision_wilson95": [
+       0.9661861779321563,
+       0.9856809023416626
+      ]
+     },
+     "reentrancy": {
+      "tp": 25,
+      "support": 31,
+      "predicted": 31,
+      "recall": 0.8064516129032258,
+      "recall_wilson95": [
+       0.6371974218820453,
+       0.908129916384139
+      ],
+      "precision": 0.8064516129032258,
+      "precision_wilson95": [
+       0.6371974218820453,
+       0.908129916384139
+      ]
+     },
+     "arithmetic": {
+      "tp": 12,
+      "support": 20,
+      "predicted": 20,
+      "recall": 0.6,
+      "recall_wilson95": [
+       0.3865815007622531,
+       0.781193467627183
+      ],
+      "precision": 0.6,
+      "precision_wilson95": [
+       0.3865815007622531,
+       0.781193467627183
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 4,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 0.75,
+      "precision_wilson95": [
+       0.30064184258240184,
+       0.9544127391902995
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 14,
+     "vuln_detected_any": 41,
+     "n": 962,
+     "confusion": [
+      [
+       887,
+       5,
+       8,
+       1
+      ],
+      [
+       6,
+       25,
+       0,
+       0
+      ],
+      [
+       7,
+       1,
+       12,
+       0
+      ],
+      [
+       7,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "krum_sign_flip": {
+    "macro_f1": 0.700597031011161,
+    "balanced_acc": 0.660228330528803,
+    "clean_fpr": 0.01553829078801332,
+    "vuln_recall_binary": 0.6557377049180327,
+    "recall_reentrancy": 0.8064516129032258,
+    "recall_arithmetic": 0.55,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.7575757575757576,
+    "precision_arithmetic": 0.6111111111111112,
+    "precision_timestamp": 1.0,
+    "boot95": {
+     "macro_f1": [
+      0.5666962189264048,
+      0.7993964551288699
+     ],
+     "balanced_acc": [
+      0.5462449369026854,
+      0.7697132553711229
+     ],
+     "clean_fpr": [
+      0.006665152766308836,
+      0.02833371181795785
+     ],
+     "vuln_recall_binary": [
+      0.5150278293135436,
+      0.7746478873239436
+     ],
+     "recall_reentrancy": [
+      0.6426190476190476,
+      0.9354838709677419
+     ],
+     "recall_arithmetic": [
+      0.21428571428571427,
+      0.7777777777777778
+     ],
+     "recall_timestamp": [
+      0.07142857142857142,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.6060406698564593,
+      0.9091414141414138
+     ],
+     "precision_arithmetic": [
+      0.2998529411764706,
+      0.8666666666666667
+     ],
+     "precision_timestamp": [
+      1.0,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 887,
+      "support": 901,
+      "predicted": 908,
+      "recall": 0.9844617092119867,
+      "recall_wilson95": [
+       0.9740879647074984,
+       0.9907219381652171
+      ],
+      "precision": 0.9768722466960352,
+      "precision_wilson95": [
+       0.9649024995391541,
+       0.984824003486951
+      ]
+     },
+     "reentrancy": {
+      "tp": 25,
+      "support": 31,
+      "predicted": 33,
+      "recall": 0.8064516129032258,
+      "recall_wilson95": [
+       0.6371974218820453,
+       0.908129916384139
+      ],
+      "precision": 0.7575757575757576,
+      "precision_wilson95": [
+       0.5897538017044264,
+       0.8716828662282499
+      ]
+     },
+     "arithmetic": {
+      "tp": 11,
+      "support": 20,
+      "predicted": 18,
+      "recall": 0.55,
+      "recall_wilson95": [
+       0.34208534245034233,
+       0.7418021417443759
+      ],
+      "precision": 0.6111111111111112,
+      "precision_wilson95": [
+       0.3861904160223791,
+       0.7969475342783638
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 3,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 1.0,
+      "precision_wilson95": [
+       0.4385029682449546,
+       1.0
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 14,
+     "vuln_detected_any": 40,
+     "n": 962,
+     "confusion": [
+      [
+       887,
+       7,
+       7,
+       0
+      ],
+      [
+       6,
+       25,
+       0,
+       0
+      ],
+      [
+       8,
+       1,
+       11,
+       0
+      ],
+      [
+       7,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "krum_noise": {
+    "macro_f1": 0.6995773716768192,
+    "balanced_acc": 0.6560703161361927,
+    "clean_fpr": 0.014428412874583796,
+    "vuln_recall_binary": 0.6557377049180327,
+    "recall_reentrancy": 0.8387096774193549,
+    "recall_arithmetic": 0.5,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.7647058823529411,
+    "precision_arithmetic": 0.625,
+    "precision_timestamp": 1.0,
+    "boot95": {
+     "macro_f1": [
+      0.5684209615814625,
+      0.8026875775477857
+     ],
+     "balanced_acc": [
+      0.545426302298702,
+      0.7650421366545682
+     ],
+     "clean_fpr": [
+      0.005612591031884108,
+      0.026925675675675664
+     ],
+     "vuln_recall_binary": [
+      0.5223491915422885,
+      0.7714285714285715
+     ],
+     "recall_reentrancy": [
+      0.6785714285714286,
+      0.9615384615384616
+     ],
+     "recall_arithmetic": [
+      0.1875,
+      0.7352941176470589
+     ],
+     "recall_timestamp": [
+      0.07142857142857142,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.6175904977375566,
+      0.9230769230769231
+     ],
+     "precision_arithmetic": [
+      0.29411764705882354,
+      0.8947368421052632
+     ],
+     "precision_timestamp": [
+      1.0,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 888,
+      "support": 901,
+      "predicted": 909,
+      "recall": 0.9855715871254163,
+      "recall_wilson95": [
+       0.9754714021407036,
+       0.991548832697356
+      ],
+      "precision": 0.976897689768977,
+      "precision_wilson95": [
+       0.9649408243872375,
+       0.9848407522734928
+      ]
+     },
+     "reentrancy": {
+      "tp": 26,
+      "support": 31,
+      "predicted": 34,
+      "recall": 0.8387096774193549,
+      "recall_wilson95": [
+       0.6736564604120674,
+       0.9290737555663471
+      ],
+      "precision": 0.7647058823529411,
+      "precision_wilson95": [
+       0.6000386207746361,
+       0.8756301446736042
+      ]
+     },
+     "arithmetic": {
+      "tp": 10,
+      "support": 20,
+      "predicted": 16,
+      "recall": 0.5,
+      "recall_wilson95": [
+       0.2992980081982123,
+       0.7007019918017877
+      ],
+      "precision": 0.625,
+      "precision_wilson95": [
+       0.38641040545502714,
+       0.8151876744113636
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 3,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 1.0,
+      "precision_wilson95": [
+       0.4385029682449546,
+       1.0
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 13,
+     "vuln_detected_any": 40,
+     "n": 962,
+     "confusion": [
+      [
+       888,
+       7,
+       6,
+       0
+      ],
+      [
+       5,
+       26,
+       0,
+       0
+      ],
+      [
+       9,
+       1,
+       10,
+       0
+      ],
+      [
+       7,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "krum_label_flip": {
+    "macro_f1": 0.7038380233058918,
+    "balanced_acc": 0.6605058000071604,
+    "clean_fpr": 0.014428412874583796,
+    "vuln_recall_binary": 0.6557377049180327,
+    "recall_reentrancy": 0.8064516129032258,
+    "recall_arithmetic": 0.55,
+    "recall_timestamp": 0.3,
+    "precision_reentrancy": 0.78125,
+    "precision_arithmetic": 0.6111111111111112,
+    "precision_timestamp": 1.0,
+    "boot95": {
+     "macro_f1": [
+      0.5709772820104491,
+      0.802091988875403
+     ],
+     "balanced_acc": [
+      0.5464245240738749,
+      0.770242586553813
+     ],
+     "clean_fpr": [
+      0.005555094130675526,
+      0.026832189279976614
+     ],
+     "vuln_recall_binary": [
+      0.5150278293135436,
+      0.7746478873239436
+     ],
+     "recall_reentrancy": [
+      0.6426190476190476,
+      0.9354838709677419
+     ],
+     "recall_arithmetic": [
+      0.21428571428571427,
+      0.7777777777777778
+     ],
+     "recall_timestamp": [
+      0.07142857142857142,
+      0.6666666666666666
+     ],
+     "precision_reentrancy": [
+      0.625,
+      0.9375
+     ],
+     "precision_arithmetic": [
+      0.2998529411764706,
+      0.8666666666666667
+     ],
+     "precision_timestamp": [
+      1.0,
+      1.0
+     ]
+    },
+    "per_class": {
+     "clean": {
+      "tp": 888,
+      "support": 901,
+      "predicted": 909,
+      "recall": 0.9855715871254163,
+      "recall_wilson95": [
+       0.9754714021407036,
+       0.991548832697356
+      ],
+      "precision": 0.976897689768977,
+      "precision_wilson95": [
+       0.9649408243872375,
+       0.9848407522734928
+      ]
+     },
+     "reentrancy": {
+      "tp": 25,
+      "support": 31,
+      "predicted": 32,
+      "recall": 0.8064516129032258,
+      "recall_wilson95": [
+       0.6371974218820453,
+       0.908129916384139
+      ],
+      "precision": 0.78125,
+      "precision_wilson95": [
+       0.6124500635075647,
+       0.8897616374739581
+      ]
+     },
+     "arithmetic": {
+      "tp": 11,
+      "support": 20,
+      "predicted": 18,
+      "recall": 0.55,
+      "recall_wilson95": [
+       0.34208534245034233,
+       0.7418021417443759
+      ],
+      "precision": 0.6111111111111112,
+      "precision_wilson95": [
+       0.3861904160223791,
+       0.7969475342783638
+      ]
+     },
+     "timestamp": {
+      "tp": 3,
+      "support": 10,
+      "predicted": 3,
+      "recall": 0.3,
+      "recall_wilson95": [
+       0.10779126740630099,
+       0.6032218525388546
+      ],
+      "precision": 1.0,
+      "precision_wilson95": [
+       0.4385029682449546,
+       1.0
+      ]
+     }
+    },
+    "counts": {
+     "clean_fp": 13,
+     "vuln_detected_any": 40,
+     "n": 962,
+     "confusion": [
+      [
+       888,
+       6,
+       7,
+       0
+      ],
+      [
+       6,
+       25,
+       0,
+       0
+      ],
+      [
+       8,
+       1,
+       11,
+       0
+      ],
+      [
+       7,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   }
+  },
+  "diffs": [
+   {
+    "a": "fedavg_sign_flip",
+    "b": "fedavg_none",
+    "metrics": {
+     "macro_f1": {
+      "point": 0.008274375280035717,
+      "boot95": [
+       -0.05958690686833924,
+       0.09162606875039805
+      ],
+      "resolved": false
+     },
+     "balanced_acc": {
+      "point": 0.060002774694783656,
+      "boot95": [
+       -0.0011647540776649921,
+       0.12287730472678501
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": 0.009988901220865704,
+      "boot95": [
+       0.003516716275906143,
+       0.018201434749488658
+      ],
+      "resolved": true
+     },
+     "vuln_recall_binary": {
+      "point": 0.049180327868852514,
+      "boot95": [
+       0.0,
+       0.09677419354838712
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": 0.04999999999999993,
+      "boot95": [
+       0.0,
+       0.1071428571428572
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.2,
+      "boot95": [
+       0.0,
+       0.4444444444444445
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.09027777777777779,
+      "boot95": [
+       -0.18469118913715352,
+       -0.01890243902439026
+      ],
+      "resolved": true
+     },
+     "precision_arithmetic": {
+      "point": -0.011111111111111183,
+      "boot95": [
+       -0.10407475490196075,
+       0.031383689839572126
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": -0.4444444444444444,
+      "boot95": [
+       -0.7142857142857143,
+       0.0
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "fedavg_noise",
+    "b": "fedavg_none",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.6039893598998728,
+      "boot95": [
+       -0.7164935970534064,
+       -0.45828359540359176
+      ],
+      "resolved": true
+     },
+     "balanced_acc": {
+      "point": -0.4079682968744405,
+      "boot95": [
+       -0.5606337360755783,
+       -0.23207808518834164
+      ],
+      "resolved": true
+     },
+     "clean_fpr": {
+      "point": 0.7980022197558269,
+      "boot95": [
+       0.6684407096171802,
+       0.8944310782160975
+      ],
+      "resolved": true
+     },
+     "vuln_recall_binary": {
+      "point": 0.1311475409836066,
+      "boot95": [
+       -0.03125,
+       0.29999999999999993
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": -0.4838709677419355,
+      "boot95": [
+       -0.7241594827586207,
+       -0.1850198412698421
+      ],
+      "resolved": true
+     },
+     "recall_arithmetic": {
+      "point": -0.35000000000000003,
+      "boot95": [
+       -0.6666666666666666,
+       0.11764705882352938
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       -0.5,
+       0.45454545454545453
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.7834762532981531,
+      "boot95": [
+       -0.9245652671974339,
+       -0.6284801571797801
+      ],
+      "resolved": true
+     },
+     "precision_arithmetic": {
+      "point": -0.5918803418803419,
+      "boot95": [
+       -0.846583821108469,
+       -0.26139608616949556
+      ],
+      "resolved": true
+     },
+     "precision_timestamp": {
+      "point": -0.9844559585492227,
+      "boot95": [
+       -1.0,
+       -0.9164943609022566
+      ],
+      "resolved": true
+     }
+    }
+   },
+   {
+    "a": "fedavg_label_flip",
+    "b": "fedavg_none",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.07783693106349032,
+      "boot95": [
+       -0.13235328699473606,
+       -0.035497535648052685
+      ],
+      "resolved": true
+     },
+     "balanced_acc": {
+      "point": 0.008637356342415359,
+      "boot95": [
+       -0.03951032771525077,
+       0.04531777663720501
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": 0.029966703662597113,
+      "boot95": [
+       0.01844368589878867,
+       0.04552448673072449
+      ],
+      "resolved": true
+     },
+     "vuln_recall_binary": {
+      "point": 0.049180327868852514,
+      "boot95": [
+       0.0,
+       0.10344827586206906
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": 0.06451612903225801,
+      "boot95": [
+       0.0,
+       0.1785714285714285
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": 0.0,
+      "boot95": [
+       -0.1875,
+       0.09999999999999998
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.3297413793103448,
+      "boot95": [
+       -0.460155661088497,
+       -0.20726398732569953
+      ],
+      "resolved": true
+     },
+     "precision_arithmetic": {
+      "point": -0.032163742690058506,
+      "boot95": [
+       -0.2222222222222222,
+       0.09808823529411737
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": -0.5,
+      "boot95": [
+       -0.8,
+       0.0
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "krum_sign_flip",
+    "b": "krum_none",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.003457401923874226,
+      "boot95": [
+       -0.024084642961971322,
+       0.02218586670280197
+      ],
+      "resolved": false
+     },
+     "balanced_acc": {
+      "point": -0.012500000000000067,
+      "boot95": [
+       -0.027292403389104207,
+       0.0008272259679906312
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": 0.0,
+      "boot95": [
+       -0.00498510702307044,
+       0.004352557127312295
+      ],
+      "resolved": false
+     },
+     "vuln_recall_binary": {
+      "point": -0.016393442622950838,
+      "boot95": [
+       -0.04615384615384621,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": -0.04999999999999993,
+      "boot95": [
+       -0.1071428571428572,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.04887585532746819,
+      "boot95": [
+       -0.12734623015873012,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_arithmetic": {
+      "point": 0.011111111111111183,
+      "boot95": [
+       -0.030219780219780223,
+       0.11111111111111116
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": 0.25,
+      "boot95": [
+       0.0,
+       0.6666666666666667
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "krum_noise",
+    "b": "krum_none",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.0044770612582160085,
+      "boot95": [
+       -0.03258784835261463,
+       0.026943214779899444
+      ],
+      "resolved": false
+     },
+     "balanced_acc": {
+      "point": -0.016658014392610387,
+      "boot95": [
+       -0.04460489341719763,
+       0.01723476567757324
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": -0.0011098779134295234,
+      "boot95": [
+       -0.006486355891254038,
+       0.003906922166912484
+      ],
+      "resolved": false
+     },
+     "vuln_recall_binary": {
+      "point": -0.016393442622950838,
+      "boot95": [
+       -0.06451612903225801,
+       0.037735849056603765
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": 0.032258064516129115,
+      "boot95": [
+       0.0,
+       0.11538461538461542
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": -0.09999999999999998,
+      "boot95": [
+       -0.1923076923076923,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.04174573055028463,
+      "boot95": [
+       -0.11904761904761907,
+       0.011906682027649827
+      ],
+      "resolved": false
+     },
+     "precision_arithmetic": {
+      "point": 0.025000000000000022,
+      "boot95": [
+       -0.06061471861471867,
+       0.16666666666666669
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": 0.25,
+      "boot95": [
+       0.0,
+       0.6666666666666667
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "krum_label_flip",
+    "b": "krum_none",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.00021640962914337702,
+      "boot95": [
+       -0.01979795667279466,
+       0.0254795083897999
+      ],
+      "resolved": false
+     },
+     "balanced_acc": {
+      "point": -0.012222530521642683,
+      "boot95": [
+       -0.02694555326974018,
+       0.0010527988403211859
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": -0.0011098779134295234,
+      "boot95": [
+       -0.005582091152138822,
+       0.002615575802115238
+      ],
+      "resolved": false
+     },
+     "vuln_recall_binary": {
+      "point": -0.016393442622950838,
+      "boot95": [
+       -0.04615384615384621,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": -0.04999999999999993,
+      "boot95": [
+       -0.1071428571428572,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.025201612903225756,
+      "boot95": [
+       -0.0857305194805195,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_arithmetic": {
+      "point": 0.011111111111111183,
+      "boot95": [
+       -0.030219780219780223,
+       0.11111111111111116
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": 0.25,
+      "boot95": [
+       0.0,
+       0.6666666666666667
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "krum_none",
+    "b": "fedavg_none",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.007996341401287244,
+      "boot95": [
+       -0.03645920573846074,
+       0.011941527384547148
+      ],
+      "resolved": false
+     },
+     "balanced_acc": {
+      "point": 0.003880544914253048,
+      "boot95": [
+       -0.02448717427163569,
+       0.02468614610723513
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": 0.002219755826859047,
+      "boot95": [
+       0.0,
+       0.006275518582231003
+      ],
+      "resolved": false
+     },
+     "vuln_recall_binary": {
+      "point": 0.0,
+      "boot95": [
+       -0.05263157894736836,
+       0.04225352112676051
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": -0.032258064516129115,
+      "boot95": [
+       -0.11538461538461542,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": 0.04999999999999993,
+      "boot95": [
+       0.0,
+       0.1071428571428572
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": -0.006048387096774244,
+      "boot95": [
+       -0.024816729323308254,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_arithmetic": {
+      "point": -0.011111111111111183,
+      "boot95": [
+       -0.11111111111111116,
+       0.030219780219780223
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": -0.25,
+      "boot95": [
+       -0.6666666666666667,
+       0.0
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "krum_sign_flip",
+    "b": "fedavg_sign_flip",
+    "metrics": {
+     "macro_f1": {
+      "point": -0.019728118605197187,
+      "boot95": [
+       -0.1034423714357944,
+       0.04765083096838778
+      ],
+      "resolved": false
+     },
+     "balanced_acc": {
+      "point": -0.06862222978053067,
+      "boot95": [
+       -0.13534160637375375,
+       -0.009653046557206588
+      ],
+      "resolved": true
+     },
+     "clean_fpr": {
+      "point": -0.007769145394006657,
+      "boot95": [
+       -0.01576892470306061,
+       -0.0011546347504630913
+      ],
+      "resolved": true
+     },
+     "vuln_recall_binary": {
+      "point": -0.06557377049180335,
+      "boot95": [
+       -0.125,
+       -0.01724137931034475
+      ],
+      "resolved": true
+     },
+     "recall_reentrancy": {
+      "point": -0.032258064516129115,
+      "boot95": [
+       -0.11538461538461542,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": -0.04999999999999993,
+      "boot95": [
+       -0.1071428571428572,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": -0.2,
+      "boot95": [
+       -0.4444444444444445,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": 0.03535353535353536,
+      "boot95": [
+       -0.04725054824561404,
+       0.12545027845914128
+      ],
+      "resolved": false
+     },
+     "precision_arithmetic": {
+      "point": 0.011111111111111183,
+      "boot95": [
+       -0.03138368983957219,
+       0.10407475490196073
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": 0.4444444444444444,
+      "boot95": [
+       0.0,
+       0.7142857142857143
+      ],
+      "resolved": false
+     }
+    }
+   },
+   {
+    "a": "krum_noise",
+    "b": "fedavg_noise",
+    "metrics": {
+     "macro_f1": {
+      "point": 0.5915159572403695,
+      "boot95": [
+       0.44485642961101174,
+       0.7084278067453768
+      ],
+      "resolved": true
+     },
+     "balanced_acc": {
+      "point": 0.39519082739608313,
+      "boot95": [
+       0.21234343513747447,
+       0.555653363846589
+      ],
+      "resolved": true
+     },
+     "clean_fpr": {
+      "point": -0.7968923418423974,
+      "boot95": [
+       -0.8943903198148997,
+       -0.6687113943603438
+      ],
+      "resolved": true
+     },
+     "vuln_recall_binary": {
+      "point": -0.14754098360655743,
+      "boot95": [
+       -0.32001886792452827,
+       0.016393442622950838
+      ],
+      "resolved": false
+     },
+     "recall_reentrancy": {
+      "point": 0.4838709677419355,
+      "boot95": [
+       0.18501984126984122,
+       0.7241594827586205
+      ],
+      "resolved": true
+     },
+     "recall_arithmetic": {
+      "point": 0.3,
+      "boot95": [
+       -0.1875,
+       0.6551724137931034
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       -0.45454545454545453,
+       0.5
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": 0.7356821356510942,
+      "boot95": [
+       0.5852813456392832,
+       0.8938584832788077
+      ],
+      "resolved": true
+     },
+     "precision_arithmetic": {
+      "point": 0.6057692307692307,
+      "boot95": [
+       0.26288247723499525,
+       0.8751558011305716
+      ],
+      "resolved": true
+     },
+     "precision_timestamp": {
+      "point": 0.9844559585492227,
+      "boot95": [
+       0.9164943609022557,
+       1.0
+      ],
+      "resolved": true
+     }
+    }
+   },
+   {
+    "a": "krum_label_flip",
+    "b": "fedavg_label_flip",
+    "metrics": {
+     "macro_f1": {
+      "point": 0.0696241800330597,
+      "boot95": [
+       0.02634754774078366,
+       0.12462665981281933
+      ],
+      "resolved": true
+     },
+     "balanced_acc": {
+      "point": -0.016979341949804994,
+      "boot95": [
+       -0.057821428764589324,
+       0.03103543834756839
+      ],
+      "resolved": false
+     },
+     "clean_fpr": {
+      "point": -0.02885682574916759,
+      "boot95": [
+       -0.044014977629193486,
+       -0.01759762374616917
+      ],
+      "resolved": true
+     },
+     "vuln_recall_binary": {
+      "point": -0.06557377049180335,
+      "boot95": [
+       -0.12903225806451613,
+       -0.015384615384615441
+      ],
+      "resolved": true
+     },
+     "recall_reentrancy": {
+      "point": -0.09677419354838712,
+      "boot95": [
+       -0.23076923076923073,
+       0.0
+      ],
+      "resolved": false
+     },
+     "recall_arithmetic": {
+      "point": 0.0,
+      "boot95": [
+       -0.09999999999999998,
+       0.1875
+      ],
+      "resolved": false
+     },
+     "recall_timestamp": {
+      "point": 0.0,
+      "boot95": [
+       0.0,
+       0.0
+      ],
+      "resolved": false
+     },
+     "precision_reentrancy": {
+      "point": 0.2984913793103448,
+      "boot95": [
+       0.17757352941176474,
+       0.4327351778656126
+      ],
+      "resolved": true
+     },
+     "precision_arithmetic": {
+      "point": 0.032163742690058506,
+      "boot95": [
+       -0.09808823529411763,
+       0.2222222222222222
+      ],
+      "resolved": false
+     },
+     "precision_timestamp": {
+      "point": 0.5,
+      "boot95": [
+       0.0,
+       0.8
+      ],
+      "resolved": false
+     }
+    }
+   }
+  ]
+ },
+ "P5": {
+  "fedavg_none": {
+   "runs": 5,
+   "median_sec": 348.7,
+   "max_sec": 478.8
+  },
+  "rule:fedavg": {
+   "runs": 20,
+   "median_sec": 356.3,
+   "max_sec": 798.6
+  },
+  "fedavg_sign_flip": {
+   "runs": 5,
+   "median_sec": 361.1,
+   "max_sec": 507.6
+  },
+  "fedavg_noise": {
+   "runs": 5,
+   "median_sec": 361.7,
+   "max_sec": 583.0
+  },
+  "fedavg_label_flip": {
+   "runs": 5,
+   "median_sec": 344.2,
+   "max_sec": 798.6
+  },
+  "krum_none": {
+   "runs": 5,
+   "median_sec": 351.3,
+   "max_sec": 794.7
+  },
+  "rule:krum": {
+   "runs": 20,
+   "median_sec": 348.45000000000005,
+   "max_sec": 794.7
+  },
+  "krum_sign_flip": {
+   "runs": 5,
+   "median_sec": 351.1,
+   "max_sec": 764.4
+  },
+  "krum_noise": {
+   "runs": 5,
+   "median_sec": 351.3,
+   "max_sec": 433.5
+  },
+  "krum_label_flip": {
+   "runs": 5,
+   "median_sec": 319.6,
+   "max_sec": 420.0
+  }
+ }
+}

@@ -1,0 +1,610 @@
+{
+ "protocol": "exploratory_protocol_v1",
+ "confirmatory_eligible": false,
+ "no_training": {
+  "forward_passes": 0,
+  "backward_passes": 0,
+  "optimizer_steps": 0,
+  "checkpoints_scored": 0,
+  "val_test_records_opened": 0
+ },
+ "conditions": {
+  "centralized": {
+   "config": "exploratory_protocol_v1/configs/centralized.yaml",
+   "config_sha256": "9d0655e4eb6cbd0b824bea8638e2b5c0d94fee4f147946b1d49a8a938f25a6da",
+   "validate_config": {
+    "accepted": true,
+    "caveats": [
+     "model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.",
+     "dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.",
+     "vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked."
+    ]
+   },
+   "loop_refusal": {
+    "raised": "UnsupportedModeError",
+    "message": "dataset.population='full_training_v1' is defined (allocation, dataset build, config validation) but fl_loop.run does not yet implement it. Missing: dispatch from fl_loop.run to fgat_v3_federated.build_v3_full_training_datasets; a run without a per-round selection set: no per-round evaluation and no lifecycle inference on val; final-scheduled-round selection only: no best-by-selection-F1 checkpoint and no test evaluation inside the training run; protocol failure (abort, no final-stage result) when any scheduled round is rejected or not installed, instead of continuing with the retained model. The run is refused rather than run through the smoke/val selection path."
+   },
+   "fl_loop_run": {
+    "refused": "UnsupportedModeError",
+    "output_root_created": false,
+    "message_prefix": "dataset.population='full_training_v1' is defined (allocation, dataset build, con"
+   },
+   "data": {
+    "training_view": "pooled",
+    "manifests_opened": [
+     "train",
+     "client_train"
+    ],
+    "selection_set": null,
+    "test_set": null,
+    "selection_split": null,
+    "test_loaded": false,
+    "split_record_manifests_not_opened": [
+     "fltrust_root",
+     "test",
+     "val"
+    ],
+    "assignment_sha256": "df2c952b22692cf0bc02c51fdc3afa79d772b2a5e5c556392106723cabaf1718",
+    "assignment_matches_config": true,
+    "allocation_partition_equals_7376_train_multiset": true,
+    "families_split": [],
+    "allocation_clients_nonempty": true,
+    "views_equal_frozen_assignment_manifests": [
+     true
+    ],
+    "view_rows": [
+     7376
+    ],
+    "view_class_counts": [
+     {
+      "0": 6243,
+      "1": 588,
+      "2": 208,
+      "3": 337
+     }
+    ],
+    "view_source_counts": [
+     {
+      "smartbugs_curated": 502,
+      "solidifi": 6874
+     }
+    ],
+    "graphs_loaded_and_hash_verified": 7376,
+    "graph_ids_unique_within_view": true,
+    "hidden_selection_subset_rows": 0,
+    "per_epoch_batches": [
+     {
+      "batches": 461,
+      "examples": 7376,
+      "last_batch": 16,
+      "expected_batches": 461
+     }
+    ],
+    "max_steps_per_round": 461,
+    "cap_covers_epoch": true,
+    "row_visits_over_schedule": 36880,
+    "optimizer_steps_expected_not_matched": 2305
+   },
+   "model": {
+    "architecture": "FunctionGATv3",
+    "identity_sha256": "92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094",
+    "norm": "groupnorm",
+    "state_schema_sha256": "c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c",
+    "num_tensors": 222,
+    "num_parameters": 1464964,
+    "evidence_status": "unavailable:FunctionGATv3_no_node_attribution",
+    "evidence_policy": "function_gat_v3",
+    "policy_is_v3": true,
+    "initial_state_digest": "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd",
+    "initial_raw_state_sha256": "4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9",
+    "torch_rng_unchanged_by_data_build": true
+   },
+   "interfaces": {
+    "clients_constructed": 1,
+    "client_num_samples": [
+     7376
+    ],
+    "client_max_steps_per_round_attr": "set by fl_loop.run after construction",
+    "class_weights_float32": [
+     0.29537081718444824,
+     3.136054515838623,
+     8.865385055541992,
+     5.4718098640441895
+    ],
+    "fedavg_aggregator": "FedAvgAggregator",
+    "mock_chain": "MockPureChain",
+    "validators": 4
+   }
+  },
+  "local_client_00": {
+   "config": "exploratory_protocol_v1/configs/local_client_00.yaml",
+   "config_sha256": "cb7a7f90b51a305cad2581c7128e82d9136f24c460e7125f66ee7f080f15483e",
+   "validate_config": {
+    "accepted": true,
+    "caveats": [
+     "model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.",
+     "dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.",
+     "vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked."
+    ]
+   },
+   "loop_refusal": {
+    "raised": "UnsupportedModeError",
+    "message": "dataset.population='full_training_v1' is defined (allocation, dataset build, config validation) but fl_loop.run does not yet implement it. Missing: dispatch from fl_loop.run to fgat_v3_federated.build_v3_full_training_datasets; a run without a per-round selection set: no per-round evaluation and no lifecycle inference on val; final-scheduled-round selection only: no best-by-selection-F1 checkpoint and no test evaluation inside the training run; protocol failure (abort, no final-stage result) when any scheduled round is rejected or not installed, instead of continuing with the retained model. The run is refused rather than run through the smoke/val selection path."
+   },
+   "fl_loop_run": {
+    "refused": "UnsupportedModeError",
+    "output_root_created": false,
+    "message_prefix": "dataset.population='full_training_v1' is defined (allocation, dataset build, con"
+   },
+   "data": {
+    "training_view": "client_00",
+    "manifests_opened": [
+     "train",
+     "client_train"
+    ],
+    "selection_set": null,
+    "test_set": null,
+    "selection_split": null,
+    "test_loaded": false,
+    "split_record_manifests_not_opened": [
+     "fltrust_root",
+     "test",
+     "val"
+    ],
+    "assignment_sha256": "df2c952b22692cf0bc02c51fdc3afa79d772b2a5e5c556392106723cabaf1718",
+    "assignment_matches_config": true,
+    "allocation_partition_equals_7376_train_multiset": true,
+    "families_split": [],
+    "allocation_clients_nonempty": true,
+    "views_equal_frozen_assignment_manifests": [
+     true
+    ],
+    "view_rows": [
+     2469
+    ],
+    "view_class_counts": [
+     {
+      "0": 2128,
+      "1": 188,
+      "2": 47,
+      "3": 106
+     }
+    ],
+    "view_source_counts": [
+     {
+      "smartbugs_curated": 167,
+      "solidifi": 2302
+     }
+    ],
+    "graphs_loaded_and_hash_verified": 2469,
+    "graph_ids_unique_within_view": true,
+    "hidden_selection_subset_rows": 0,
+    "per_epoch_batches": [
+     {
+      "batches": 155,
+      "examples": 2469,
+      "last_batch": 5,
+      "expected_batches": 155
+     }
+    ],
+    "max_steps_per_round": 461,
+    "cap_covers_epoch": true,
+    "row_visits_over_schedule": 12345,
+    "optimizer_steps_expected_not_matched": 775
+   },
+   "model": {
+    "architecture": "FunctionGATv3",
+    "identity_sha256": "92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094",
+    "norm": "groupnorm",
+    "state_schema_sha256": "c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c",
+    "num_tensors": 222,
+    "num_parameters": 1464964,
+    "evidence_status": "unavailable:FunctionGATv3_no_node_attribution",
+    "evidence_policy": "function_gat_v3",
+    "policy_is_v3": true,
+    "initial_state_digest": "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd",
+    "initial_raw_state_sha256": "4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9",
+    "torch_rng_unchanged_by_data_build": true
+   },
+   "interfaces": {
+    "clients_constructed": 1,
+    "client_num_samples": [
+     2469
+    ],
+    "client_max_steps_per_round_attr": "set by fl_loop.run after construction",
+    "class_weights_float32": [
+     0.29537081718444824,
+     3.136054515838623,
+     8.865385055541992,
+     5.4718098640441895
+    ],
+    "fedavg_aggregator": "FedAvgAggregator",
+    "mock_chain": "MockPureChain",
+    "validators": 4
+   }
+  },
+  "local_client_01": {
+   "config": "exploratory_protocol_v1/configs/local_client_01.yaml",
+   "config_sha256": "c6d64f6d56bb31ea2abf0a1b5ccc2ee5888fdf3ecedd5f8f044afcd98763ec21",
+   "validate_config": {
+    "accepted": true,
+    "caveats": [
+     "model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.",
+     "dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.",
+     "vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked."
+    ]
+   },
+   "loop_refusal": {
+    "raised": "UnsupportedModeError",
+    "message": "dataset.population='full_training_v1' is defined (allocation, dataset build, config validation) but fl_loop.run does not yet implement it. Missing: dispatch from fl_loop.run to fgat_v3_federated.build_v3_full_training_datasets; a run without a per-round selection set: no per-round evaluation and no lifecycle inference on val; final-scheduled-round selection only: no best-by-selection-F1 checkpoint and no test evaluation inside the training run; protocol failure (abort, no final-stage result) when any scheduled round is rejected or not installed, instead of continuing with the retained model. The run is refused rather than run through the smoke/val selection path."
+   },
+   "fl_loop_run": {
+    "refused": "UnsupportedModeError",
+    "output_root_created": false,
+    "message_prefix": "dataset.population='full_training_v1' is defined (allocation, dataset build, con"
+   },
+   "data": {
+    "training_view": "client_01",
+    "manifests_opened": [
+     "train",
+     "client_train"
+    ],
+    "selection_set": null,
+    "test_set": null,
+    "selection_split": null,
+    "test_loaded": false,
+    "split_record_manifests_not_opened": [
+     "fltrust_root",
+     "test",
+     "val"
+    ],
+    "assignment_sha256": "df2c952b22692cf0bc02c51fdc3afa79d772b2a5e5c556392106723cabaf1718",
+    "assignment_matches_config": true,
+    "allocation_partition_equals_7376_train_multiset": true,
+    "families_split": [],
+    "allocation_clients_nonempty": true,
+    "views_equal_frozen_assignment_manifests": [
+     true
+    ],
+    "view_rows": [
+     2454
+    ],
+    "view_class_counts": [
+     {
+      "0": 2058,
+      "1": 202,
+      "2": 72,
+      "3": 122
+     }
+    ],
+    "view_source_counts": [
+     {
+      "smartbugs_curated": 167,
+      "solidifi": 2287
+     }
+    ],
+    "graphs_loaded_and_hash_verified": 2454,
+    "graph_ids_unique_within_view": true,
+    "hidden_selection_subset_rows": 0,
+    "per_epoch_batches": [
+     {
+      "batches": 154,
+      "examples": 2454,
+      "last_batch": 6,
+      "expected_batches": 154
+     }
+    ],
+    "max_steps_per_round": 461,
+    "cap_covers_epoch": true,
+    "row_visits_over_schedule": 12270,
+    "optimizer_steps_expected_not_matched": 770
+   },
+   "model": {
+    "architecture": "FunctionGATv3",
+    "identity_sha256": "92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094",
+    "norm": "groupnorm",
+    "state_schema_sha256": "c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c",
+    "num_tensors": 222,
+    "num_parameters": 1464964,
+    "evidence_status": "unavailable:FunctionGATv3_no_node_attribution",
+    "evidence_policy": "function_gat_v3",
+    "policy_is_v3": true,
+    "initial_state_digest": "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd",
+    "initial_raw_state_sha256": "4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9",
+    "torch_rng_unchanged_by_data_build": true
+   },
+   "interfaces": {
+    "clients_constructed": 1,
+    "client_num_samples": [
+     2454
+    ],
+    "client_max_steps_per_round_attr": "set by fl_loop.run after construction",
+    "class_weights_float32": [
+     0.29537081718444824,
+     3.136054515838623,
+     8.865385055541992,
+     5.4718098640441895
+    ],
+    "fedavg_aggregator": "FedAvgAggregator",
+    "mock_chain": "MockPureChain",
+    "validators": 4
+   }
+  },
+  "local_client_02": {
+   "config": "exploratory_protocol_v1/configs/local_client_02.yaml",
+   "config_sha256": "3ec5586e5b6c5be91dbd7f61aacfd0ae0f3010ad72aab3bd7710fd5d0303ac3c",
+   "validate_config": {
+    "accepted": true,
+    "caveats": [
+     "model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.",
+     "dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.",
+     "vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked."
+    ]
+   },
+   "loop_refusal": {
+    "raised": "UnsupportedModeError",
+    "message": "dataset.population='full_training_v1' is defined (allocation, dataset build, config validation) but fl_loop.run does not yet implement it. Missing: dispatch from fl_loop.run to fgat_v3_federated.build_v3_full_training_datasets; a run without a per-round selection set: no per-round evaluation and no lifecycle inference on val; final-scheduled-round selection only: no best-by-selection-F1 checkpoint and no test evaluation inside the training run; protocol failure (abort, no final-stage result) when any scheduled round is rejected or not installed, instead of continuing with the retained model. The run is refused rather than run through the smoke/val selection path."
+   },
+   "fl_loop_run": {
+    "refused": "UnsupportedModeError",
+    "output_root_created": false,
+    "message_prefix": "dataset.population='full_training_v1' is defined (allocation, dataset build, con"
+   },
+   "data": {
+    "training_view": "client_02",
+    "manifests_opened": [
+     "train",
+     "client_train"
+    ],
+    "selection_set": null,
+    "test_set": null,
+    "selection_split": null,
+    "test_loaded": false,
+    "split_record_manifests_not_opened": [
+     "fltrust_root",
+     "test",
+     "val"
+    ],
+    "assignment_sha256": "df2c952b22692cf0bc02c51fdc3afa79d772b2a5e5c556392106723cabaf1718",
+    "assignment_matches_config": true,
+    "allocation_partition_equals_7376_train_multiset": true,
+    "families_split": [],
+    "allocation_clients_nonempty": true,
+    "views_equal_frozen_assignment_manifests": [
+     true
+    ],
+    "view_rows": [
+     2453
+    ],
+    "view_class_counts": [
+     {
+      "0": 2057,
+      "1": 198,
+      "2": 89,
+      "3": 109
+     }
+    ],
+    "view_source_counts": [
+     {
+      "smartbugs_curated": 168,
+      "solidifi": 2285
+     }
+    ],
+    "graphs_loaded_and_hash_verified": 2453,
+    "graph_ids_unique_within_view": true,
+    "hidden_selection_subset_rows": 0,
+    "per_epoch_batches": [
+     {
+      "batches": 154,
+      "examples": 2453,
+      "last_batch": 5,
+      "expected_batches": 154
+     }
+    ],
+    "max_steps_per_round": 461,
+    "cap_covers_epoch": true,
+    "row_visits_over_schedule": 12265,
+    "optimizer_steps_expected_not_matched": 770
+   },
+   "model": {
+    "architecture": "FunctionGATv3",
+    "identity_sha256": "92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094",
+    "norm": "groupnorm",
+    "state_schema_sha256": "c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c",
+    "num_tensors": 222,
+    "num_parameters": 1464964,
+    "evidence_status": "unavailable:FunctionGATv3_no_node_attribution",
+    "evidence_policy": "function_gat_v3",
+    "policy_is_v3": true,
+    "initial_state_digest": "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd",
+    "initial_raw_state_sha256": "4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9",
+    "torch_rng_unchanged_by_data_build": true
+   },
+   "interfaces": {
+    "clients_constructed": 1,
+    "client_num_samples": [
+     2453
+    ],
+    "client_max_steps_per_round_attr": "set by fl_loop.run after construction",
+    "class_weights_float32": [
+     0.29537081718444824,
+     3.136054515838623,
+     8.865385055541992,
+     5.4718098640441895
+    ],
+    "fedavg_aggregator": "FedAvgAggregator",
+    "mock_chain": "MockPureChain",
+    "validators": 4
+   }
+  },
+  "fedavg": {
+   "config": "exploratory_protocol_v1/configs/fedavg.yaml",
+   "config_sha256": "cbb0ba5964d6881d3fce8133407f851a441ddcfcc87324fb1a330e44fff4f1e5",
+   "validate_config": {
+    "accepted": true,
+    "caveats": [
+     "model.architecture='function_gat_v3': FunctionGATv3 produces no node-attribution evidence. Client commitments carry evidence_status='unavailable:FunctionGATv3_no_node_attribution' in their committed metadata, no evidence file is written, the posted evidence_hash is empty, and prediction records carry evidence=null with the same status. No explanation claim is made.",
+     "dataset.population='full_training_v1' (exploratory_protocol_v1): all 7,376 rows of the frozen training population, family-atomic source-stratified client ownership; evidence units and equivalent inputs may be shared between clients; no selection or test set is built during training; global training class counts are shared with every condition through the declared class weights; exploratory, not confirmatory.",
+     "vulnerability lifecycle records are written to a local JSON file (mock, off-chain); no lifecycle transaction is sent, and VERIFIED means the FL round reached validator quorum, not that the prediction was checked."
+    ]
+   },
+   "loop_refusal": {
+    "raised": "UnsupportedModeError",
+    "message": "dataset.population='full_training_v1' is defined (allocation, dataset build, config validation) but fl_loop.run does not yet implement it. Missing: dispatch from fl_loop.run to fgat_v3_federated.build_v3_full_training_datasets; a run without a per-round selection set: no per-round evaluation and no lifecycle inference on val; final-scheduled-round selection only: no best-by-selection-F1 checkpoint and no test evaluation inside the training run; protocol failure (abort, no final-stage result) when any scheduled round is rejected or not installed, instead of continuing with the retained model. The run is refused rather than run through the smoke/val selection path."
+   },
+   "fl_loop_run": {
+    "refused": "UnsupportedModeError",
+    "output_root_created": false,
+    "message_prefix": "dataset.population='full_training_v1' is defined (allocation, dataset build, con"
+   },
+   "data": {
+    "training_view": "all_clients",
+    "manifests_opened": [
+     "train",
+     "client_train"
+    ],
+    "selection_set": null,
+    "test_set": null,
+    "selection_split": null,
+    "test_loaded": false,
+    "split_record_manifests_not_opened": [
+     "fltrust_root",
+     "test",
+     "val"
+    ],
+    "assignment_sha256": "df2c952b22692cf0bc02c51fdc3afa79d772b2a5e5c556392106723cabaf1718",
+    "assignment_matches_config": true,
+    "allocation_partition_equals_7376_train_multiset": true,
+    "families_split": [],
+    "allocation_clients_nonempty": true,
+    "views_equal_frozen_assignment_manifests": [
+     true,
+     true,
+     true
+    ],
+    "view_rows": [
+     2469,
+     2454,
+     2453
+    ],
+    "view_class_counts": [
+     {
+      "0": 2128,
+      "1": 188,
+      "2": 47,
+      "3": 106
+     },
+     {
+      "0": 2058,
+      "1": 202,
+      "2": 72,
+      "3": 122
+     },
+     {
+      "0": 2057,
+      "1": 198,
+      "2": 89,
+      "3": 109
+     }
+    ],
+    "view_source_counts": [
+     {
+      "smartbugs_curated": 167,
+      "solidifi": 2302
+     },
+     {
+      "smartbugs_curated": 167,
+      "solidifi": 2287
+     },
+     {
+      "smartbugs_curated": 168,
+      "solidifi": 2285
+     }
+    ],
+    "graphs_loaded_and_hash_verified": 7376,
+    "graph_ids_unique_within_view": true,
+    "hidden_selection_subset_rows": 0,
+    "per_epoch_batches": [
+     {
+      "batches": 155,
+      "examples": 2469,
+      "last_batch": 5,
+      "expected_batches": 155
+     },
+     {
+      "batches": 154,
+      "examples": 2454,
+      "last_batch": 6,
+      "expected_batches": 154
+     },
+     {
+      "batches": 154,
+      "examples": 2453,
+      "last_batch": 5,
+      "expected_batches": 154
+     }
+    ],
+    "max_steps_per_round": 461,
+    "cap_covers_epoch": true,
+    "row_visits_over_schedule": 36880,
+    "optimizer_steps_expected_not_matched": 2315
+   },
+   "model": {
+    "architecture": "FunctionGATv3",
+    "identity_sha256": "92a232bc745bb6ecc32a9ca608aceee5bda8de288b073b3f5eca8db99b885094",
+    "norm": "groupnorm",
+    "state_schema_sha256": "c034f21024be9b3649a850a770a95278aa6d0c869a42247547c398d9e482089c",
+    "num_tensors": 222,
+    "num_parameters": 1464964,
+    "evidence_status": "unavailable:FunctionGATv3_no_node_attribution",
+    "evidence_policy": "function_gat_v3",
+    "policy_is_v3": true,
+    "initial_state_digest": "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd",
+    "initial_raw_state_sha256": "4aaa911ecfe19a58773351603c4d5f7114cd537cdad2fdac1e2bd097db03e0d9",
+    "torch_rng_unchanged_by_data_build": true
+   },
+   "interfaces": {
+    "clients_constructed": 3,
+    "client_num_samples": [
+     2469,
+     2454,
+     2453
+    ],
+    "client_max_steps_per_round_attr": "set by fl_loop.run after construction",
+    "class_weights_float32": [
+     0.29537081718444824,
+     3.136054515838623,
+     8.865385055541992,
+     5.4718098640441895
+    ],
+    "fedavg_aggregator": "FedAvgAggregator",
+    "mock_chain": "MockPureChain",
+    "validators": 4
+   }
+  }
+ },
+ "cross_condition": {
+  "common_initial_state_digest": true,
+  "initial_state_digest": [
+   "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd"
+  ],
+  "row_visits": {
+   "centralized": 36880,
+   "local_client_00": 12345,
+   "local_client_01": 12270,
+   "local_client_02": 12265,
+   "fedavg": 36880
+  },
+  "local_only_collective_row_visits": 36880,
+  "fedavg_client_rows_equal_allocation_report": true,
+  "local_rows_equal_allocation_report": true,
+  "same_class_weights_everywhere": true
+ },
+ "missing_driver_support": [
+  "dispatch from fl_loop.run to fgat_v3_federated.build_v3_full_training_datasets",
+  "a run without a per-round selection set: no per-round evaluation and no lifecycle inference on val",
+  "final-scheduled-round selection only: no best-by-selection-F1 checkpoint and no test evaluation inside the training run",
+  "protocol failure (abort, no final-stage result) when any scheduled round is rejected or not installed, instead of continuing with the retained model"
+ ],
+ "all_checks_passed": true
+}

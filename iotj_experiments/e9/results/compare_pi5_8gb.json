@@ -1,0 +1,105 @@
+{
+ "reference": "/home/sannan/VFL-SCVD-TIFS/iotj_experiments/e9/reference/x86_host_cpu_t1_records.json",
+ "tolerance": 0.0001,
+ "runs": [
+  {
+   "file": "iotj_experiments/e9/results/results_e9/pi5_8gb/cpu_t1.json",
+   "label": "pi5_8gb_cpu_t1",
+   "device": "cpu",
+   "threads": 1,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 87.98192200003996,
+   "p95_ms": 237.47922000003427,
+   "infer_bound_median_ms": 66.10837900007027,
+   "throughput_fn_per_sec": 9.974835019390554,
+   "model_load_sec": 0.3307168129999809,
+   "peak_rss_mb": 376.234375,
+   "replay_median_ms": 142.41316000016013,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": [
+    "0x0"
+   ]
+  },
+  {
+   "file": "iotj_experiments/e9/results/results_e9/pi5_8gb/cpu_t2.json",
+   "label": "pi5_8gb_cpu_t2",
+   "device": "cpu",
+   "threads": 2,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 91.33801049983958,
+   "p95_ms": 239.12557045001674,
+   "infer_bound_median_ms": 68.76333550007985,
+   "throughput_fn_per_sec": 9.70166669316289,
+   "model_load_sec": 0.322617087000026,
+   "peak_rss_mb": 375.859375,
+   "replay_median_ms": 144.56822900001498,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": [
+    "0x0"
+   ]
+  },
+  {
+   "file": "iotj_experiments/e9/results/results_e9/pi5_8gb/cpu_t4.json",
+   "label": "pi5_8gb_cpu_t4",
+   "device": "cpu",
+   "threads": 4,
+   "machine": "aarch64",
+   "torch": "2.7.1+cpu",
+   "python": "3.12.16",
+   "O1_no_input_mismatch": true,
+   "O2_predictions_match": true,
+   "O3_replay_ok": true,
+   "records": {
+    "n": 200,
+    "n_ref": 200,
+    "same_pred": 200,
+    "same_record_sha256": 195,
+    "max_abs_dprob": 9.999999999177334e-07,
+    "pred_differences": []
+   },
+   "median_ms": 87.5024445000463,
+   "p95_ms": 236.54804984993234,
+   "infer_bound_median_ms": 65.92330349997155,
+   "throughput_fn_per_sec": 10.061971901778222,
+   "model_load_sec": 0.32038092199991297,
+   "peak_rss_mb": 375.078125,
+   "replay_median_ms": 146.59544200003438,
+   "replay_verdicts": [
+    "OK:hash_match"
+   ],
+   "throttled_values": [
+    "0x0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "generated_by": "scripts/iotj_build_cv_folds.py",
+ "fold": 3,
+ "num_folds": 5,
+ "fold_seed": 20261208,
+ "protocol": "iotj_experiments/PROTOCOL.md",
+ "readiness": {
+  "confirmatory_eligible": false,
+  "status": "exploratory_only",
+  "blockers": [
+   "grouped CV fold of benchmark-derived labels; negatives are 'no known bug', not verified secure"
+  ]
+ },
+ "test_families": [
+  "fam:smartbugs_access_control_incorrect_constructor_name1",
+  "fam:smartbugs_access_control_proxy",
+  "fam:smartbugs_bad_randomness_lucky_doubler",
+  "fam:smartbugs_denial_of_service_dos_number",
+  "fam:smartbugs_other_open_address_lottery",
+  "fam:smartbugs_reentrancy_0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+  "fam:smartbugs_reentrancy_0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839",
+  "fam:smartbugs_reentrancy_simple_dao",
+  "fam:smartbugs_short_addresses_short_address_example",
+  "fam:smartbugs_time_manipulation_governmental_survey",
+  "fam:smartbugs_time_manipulation_roulette",
+  "fam:smartbugs_unchecked_low_level_calls_0x19cf8481ea15427a98ba3cdd6d9e14690011ab10",
+  "fam:smartbugs_unchecked_low_level_calls_0x610495793564aed0f9c7fc48dc4c7c9151d34fd6",
+  "fam:smartbugs_unchecked_low_level_calls_0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7",
+  "fam:solidifi_base_10",
+  "fam:solidifi_base_12",
+  "fam:solidifi_base_21",
+  "fam:solidifi_base_22",
+  "fam:solidifi_base_27",
+  "fam:solidifi_base_29",
+  "fam:solidifi_base_32",
+  "fam:solidifi_base_35",
+  "fam:solidifi_base_9"
+ ],
+ "test_units": [
+  "unit:sb:smartbugs_arithmetic_token",
+  "unit:sb:smartbugs_arithmetic_tokensalechallenge",
+  "unit:sb:smartbugs_reentrancy_0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+  "unit:sb:smartbugs_reentrancy_0x8c7777c45481dba411450c228cb692ac3d550344",
+  "unit:sb:smartbugs_reentrancy_reentrancy_insecure",
+  "unit:sb:smartbugs_reentrancy_simple_dao",
+  "unit:sb:smartbugs_time_manipulation_governmental_survey",
+  "unit:tmpl:1:6790349d9bf271af",
+  "unit:tmpl:1:821a8309c817a547",
+  "unit:tmpl:3:782124a949a84e8d"
+ ],
+ "rows": {
+  "train": 9256,
+  "test_before_dedup": 2661,
+  "test": 182,
+  "unused_positive_family_in_fold": 537
+ },
+ "class_distribution": {
+  "train": {
+   "no_known_bug": 7010,
+   "reentrancy": 889,
+   "arithmetic": 753,
+   "timestamp": 604
+  },
+  "test": {
+   "no_known_bug": 170,
+   "reentrancy": 6,
+   "arithmetic": 4,
+   "timestamp": 2
+  }
+ },
+ "test_exclusions": {
+  "isomorphic_input_in_train": 851,
+  "duplicate_isomorphic_input_within_test": 1132,
+  "function_text_in_train": 29,
+  "duplicate_function_text_within_test": 467
+ },
+ "test_positive_strictly_family_disjoint": {
+  "reentrancy": 2,
+  "timestamp": 1
+ },
+ "test_positive_units": {
+  "reentrancy": 5,
+  "arithmetic": 2,
+  "timestamp": 2
+ }
+}

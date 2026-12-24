@@ -1,0 +1,20 @@
+{
+ "all_checks_passed": true,
+ "results_sha256": "4970263b4157a84b9219d4dde3f373393387603322f41a1f28b35c08e216edb1",
+ "common_initial_state_digest": true,
+ "initial_state_digest": [
+  "61b58318ce73f28fa806f2608a8fece318b54cd0b2fb7a3b90130675d2aeb4dd"
+ ],
+ "row_visits": {
+  "centralized": 36880,
+  "local_client_00": 12345,
+  "local_client_01": 12270,
+  "local_client_02": 12265,
+  "fedavg": 36880
+ },
+ "local_only_collective_row_visits": 36880,
+ "fedavg_client_rows_equal_allocation_report": true,
+ "local_rows_equal_allocation_report": true,
+ "same_class_weights_everywhere": true
+}
+exit 0

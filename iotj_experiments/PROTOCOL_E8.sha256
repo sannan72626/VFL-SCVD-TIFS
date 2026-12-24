@@ -1,0 +1,5 @@
+811908e1b961747fab41fd11f61b86bf88dd35e146355e0528f71fa1ff45ec03  iotj_experiments/PROTOCOL_E8.md
+f93bf37d98356d4b0e6a2ff549953b0fbe5366bff5468c80428d56e92fadab27  iotj_experiments/purechain/contracts/FLAuditRegistry.sol
+c455c1b58e1e4337ca45d0da3e00feff43b16da048b4d948b08f846f9eaaee00  scripts/iotj_live_e8_patches.py
+4386bfa7048f53d761302a0c87e95f331ce3d7bb8f1a62959a2dd10a4e89c287  iotj_experiments/e8/patches/manifest.json
+# recorded 2026-12-08T10:29:46Z, before any E8 deployment

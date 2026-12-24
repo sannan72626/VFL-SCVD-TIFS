@@ -216,6 +216,174 @@ def _non_iid_split(
 
 
 # ------------------------------------------------------------------
+# Fixed split manifests (scripts/build_split_manifests.py)
+# ------------------------------------------------------------------
+
+class ManifestGraphDataset(SmartBugsGraphDataset):
+    """Graphs listed in a fixed split manifest.
+
+    Every graph is preloaded and its content hash (all tensors except y) is
+    checked against the manifest, so a modified .pt file cannot enter a run
+    unnoticed. The manifest label overrides the stored y, which differs for
+    3,888 graphs (see data/splits/*/split_report.json).
+    """
+
+    def __init__(self, entries: list[dict], verify: bool = True):
+        super().__init__([{**e, "path": str(ROOT / e["graph_id"])} for e in entries],
+                         preload=True)
+        if verify:
+            from .splits import graph_content_hash
+            for e, data in zip(self.entries, self._cache):
+                if graph_content_hash(data) != e["content_sha256"]:
+                    raise ValueError(f"{e['graph_id']}: content does not match the manifest")
+
+    @property
+    def graph_ids(self) -> list[str]:
+        return [e["graph_id"] for e in self.entries]
+
+
+def split_record(split_dir: str | Path) -> dict:
+    """Verified hashes of the fixed manifests in split_dir (no graphs loaded)."""
+    from .splits import load_split, manifest_hash
+    split_dir = Path(split_dir)
+    with open(split_dir / "train.json") as f:
+        representation = json.load(f).get("representation")
+    if representation == "fgat-v3.0":
+        raise ValueError(f"{split_dir} holds fgat-v3.0 manifests; use dataset.loader="
+                         "'function_graph_manifest_v3' with model.architecture='function_gat_v3'")
+    manifests = {}
+    for name in ("train", "val", "test", "client_train", "fltrust_root"):
+        manifests[name] = manifest_hash(load_split(split_dir, name, verify=True))
+    report = split_dir / "split_report.json"
+    from .provenance import sha256_file
+    # A split is confirmatory-eligible only if its report says so explicitly;
+    # fgat_v1 predates the flag and stays ineligible (PHASE2B_DATA_AND_LEARNABILITY.md).
+    readiness = (json.loads(report.read_text()).get("readiness")
+                 if report.is_file() else None) or {}
+    return {"split_dir": str(split_dir), "manifests": manifests,
+            "split_report_sha256": sha256_file(report) if report.is_file() else None,
+            "confirmatory_eligible": readiness.get("confirmatory_eligible") is True,
+            "readiness_blockers": readiness.get("blockers", ["split report declares no readiness"])}
+
+
+def _class_counts(entries: list[dict]) -> dict[int, int]:
+    counts: dict[int, int] = defaultdict(int)
+    for e in entries:
+        counts[int(e["label"])] += 1
+    return dict(sorted(counts.items()))
+
+
+def _smoke_subset(entries: list[dict], subset: dict) -> tuple[list[dict], list[dict], dict]:
+    """Small training pool and held-out selection set, both from `entries`.
+
+    Whole families are held out for selection; held-out graphs whose content
+    also occurs in the training pool are dropped (the same rule the split
+    builder applies to validation).
+    """
+    rng = np.random.default_rng(subset["seed"])
+    families = sorted({e["family_id"] for e in entries})
+    held = {str(f) for f in rng.choice(families, size=subset.get("holdout_families", 2),
+                                        replace=False)}
+    pool = [e for e in entries if e["family_id"] not in held]
+    train = [pool[i] for i in sorted(rng.choice(len(pool), size=min(len(pool),
+                                                 subset["max_train_graphs"]), replace=False))]
+    train_contents = {e["content_sha256"] for e in train}
+    held_rows = [e for e in entries if e["family_id"] in held]
+    kept = [e for e in held_rows if e["content_sha256"] not in train_contents]
+    if len(kept) > subset.get("max_holdout_graphs", len(kept)):
+        kept = [kept[i] for i in sorted(rng.choice(len(kept), size=subset["max_holdout_graphs"],
+                                                   replace=False))]
+    meta = {"holdout_families": sorted(held),
+            "holdout_dropped_as_duplicate_of_train": len(held_rows) - len(
+                [e for e in held_rows if e["content_sha256"] not in train_contents])}
+    return train, kept, meta
+
+
+def _partition(entries: list[dict], num_clients: int, split: str, rng: np.random.Generator,
+               alpha: float, size_fractions: list[float] | None) -> list[list[dict]]:
+    if split == "iid":
+        entries = [entries[i] for i in rng.permutation(len(entries))]
+        if size_fractions is None:
+            return [list(ds.entries) for ds in _iid_split(entries, num_clients)]
+        if len(size_fractions) != num_clients:
+            raise ValueError("clients.size_fractions must have one entry per client")
+        total = float(sum(size_fractions))
+        cuts = np.round(np.cumsum(size_fractions) / total * len(entries)).astype(int)
+        cuts[-1] = len(entries)
+        starts = np.concatenate([[0], cuts[:-1]])
+        parts = [entries[a:b] for a, b in zip(starts, cuts)]
+        if any(len(p) == 0 for p in parts):
+            raise ValueError("clients.size_fractions leaves a client without data")
+        return parts
+    if split == "non_iid":
+        if size_fractions is not None:
+            raise ValueError("clients.size_fractions applies to the iid split only")
+        return [list(ds.entries) for ds in _non_iid_split(list(entries), num_clients, alpha, rng)]
+    raise ValueError(f"Unknown split mode: {split!r}")
+
+
+def build_manifest_federated_datasets(
+    split_dir: str | Path,
+    num_clients: int,
+    split: str = "iid",
+    partition_seed: int = 0,
+    alpha: float = 0.5,
+    size_fractions: list[float] | None = None,
+    selection_split: str = "val",
+    load_test: bool = True,
+    subset: dict | None = None,
+) -> dict:
+    """Per-client training sets, a selection set and (optionally) the test set.
+
+    Client data comes only from the client_train manifest (train minus the
+    reserved FLTrust root pool). Only the client partition depends on
+    partition_seed; the selection and test manifests are fixed by split_dir.
+    With `subset` (smoke runs) the selection set is held out from
+    client_train as well, and the val and test graphs are never loaded.
+    """
+    from .splits import load_split
+    from .provenance import ids_sha256
+    record = split_record(split_dir)
+    pool = load_split(split_dir, "client_train")
+    subset_meta = None
+    if subset:
+        pool, selection_entries, subset_meta = _smoke_subset(pool, subset)
+        selection_split = "smoke_holdout_from_client_train"
+        load_test = False
+    else:
+        if selection_split != "val":
+            raise ValueError("selection_split must be 'val' outside smoke runs")
+        selection_entries = load_split(split_dir, "val")
+
+    rng = np.random.default_rng(partition_seed)
+    parts = _partition(pool, num_clients, split, rng, alpha, size_fractions)
+    clients = [ManifestGraphDataset(p) for p in parts]
+    selection = ManifestGraphDataset(selection_entries)
+    test = ManifestGraphDataset(load_split(split_dir, "test")) if load_test else None
+
+    training_ids = [gid for ds in clients for gid in ds.graph_ids]
+    info = {
+        **record,
+        "client_split": "client_train",
+        "partition_seed": partition_seed,
+        "partition": split,
+        "size_fractions": size_fractions,
+        "subset": subset,
+        "subset_meta": subset_meta,
+        "clients": [{"num_graphs": len(ds), "class_counts": _class_counts(ds.entries),
+                     "graph_ids_sha256": ids_sha256(ds.graph_ids)} for ds in clients],
+        "training_graph_ids_sha256": ids_sha256(training_ids),
+        "selection_split": selection_split,
+        "selection_num_graphs": len(selection),
+        "selection_class_counts": _class_counts(selection.entries),
+        "selection_graph_ids_sha256": ids_sha256(selection.graph_ids),
+        "test_loaded": test is not None,
+    }
+    return {"clients": clients, "selection": selection, "test": test,
+            "training_graph_ids": training_ids, "info": info}
+
+
+# ------------------------------------------------------------------
 # DataLoader factory
 # ------------------------------------------------------------------
 

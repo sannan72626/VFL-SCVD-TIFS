@@ -1,0 +1,87 @@
+{
+ "fold0": {
+  "assignment_sha256": "ba644a09e88b29534fe75be2d99cc837e6f2b7624c8903fab34a1d17468e6828",
+  "client_rows": [
+   1636,
+   1627,
+   1614,
+   1648,
+   1615,
+   1633
+  ],
+  "client_00_class_counts": [
+   1291,
+   116,
+   126,
+   103
+  ]
+ },
+ "fold1": {
+  "assignment_sha256": "9836c953ebbc244d0548919f7682dc6d1b8c4ad2a2156ac86e33bd21b0392c6a",
+  "client_rows": [
+   1336,
+   1434,
+   1379,
+   1450,
+   1441,
+   1434
+  ],
+  "client_00_class_counts": [
+   1056,
+   109,
+   78,
+   93
+  ]
+ },
+ "fold2": {
+  "assignment_sha256": "eac4b1dfba03ea767256ef232f39799b6f81e954e7eadd588ce90a58efc16ea6",
+  "client_rows": [
+   1592,
+   1592,
+   1607,
+   1608,
+   1613,
+   1554
+  ],
+  "client_00_class_counts": [
+   1274,
+   98,
+   119,
+   101
+  ]
+ },
+ "fold3": {
+  "assignment_sha256": "0351c24e731e0a44334d07f82271c7de8a15dc34e27e9410496ce0c125c663de",
+  "client_rows": [
+   1566,
+   1532,
+   1554,
+   1553,
+   1553,
+   1498
+  ],
+  "client_00_class_counts": [
+   1265,
+   117,
+   110,
+   74
+  ]
+ },
+ "fold4": {
+  "assignment_sha256": "970c285b84be97e7b6c704faceda36ea806496e96609dec17caaef79cb3c8a64",
+  "client_rows": [
+   1648,
+   1649,
+   1624,
+   1642,
+   1641,
+   1639
+  ],
+  "client_00_class_counts": [
+   1302,
+   137,
+   109,
+   100
+  ]
+ }
+}

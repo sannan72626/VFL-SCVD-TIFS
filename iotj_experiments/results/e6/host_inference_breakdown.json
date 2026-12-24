@@ -1,0 +1,7 @@
+{
+ "threads": 1,
+ "n": 200,
+ "identity_check_median_ms": 10.05,
+ "forward_no_grad_median_ms": 6.29,
+ "bound_inference_median_ms": 27.19
+}

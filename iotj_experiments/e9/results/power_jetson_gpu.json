@@ -1,0 +1,16 @@
+{
+ "idle_mw_cooldowns": null,
+ "n_idle_samples": 0,
+ "runs": {
+  "gpu_t6": {
+   "n": 105,
+   "mean_vdd_in_mw": 7700,
+   "max_vdd_in_mw": 8146,
+   "thr_fn_s": 4.3249873628278,
+   "energy_mJ_per_fn": 1780.4,
+   "incr_energy_mJ_per_fn": null,
+   "max_tj_C": 49.562,
+   "mean_gr3d_pct": 1.9
+  }
+ }
+}

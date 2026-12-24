@@ -1,0 +1,2703 @@
+{
+ "iotj_experiments/e12/corpus/Thegaram__device-rental-platform/src/truffle/contracts/DeviceContract.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": true,
+    "sec": 1.32
+   }
+  ],
+  "solc": "0.4.26",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     8617,
+     8666,
+     10288,
+     8736
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     8886,
+     8955,
+     10288,
+     9045
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     6605,
+     7392,
+     10288,
+     7558,
+     4381,
+     7591,
+     7558,
+     4481
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     4524,
+     4745
+    ]
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/DoorEndPoint.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.42
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/Employee.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.33
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.34
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/EmployeeManagment.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.47
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/EndPointBase.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.59
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.62
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.95
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/LightsController.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.36
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/NetEndPoint.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.56
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.58
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/yaronhb__smartcontract_iot_mng-org_poc/smart-contracts/contracts/Ticket.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.37
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/Authentication.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.58
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.7.6",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.7.6",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/SuperChat.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.43
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/tiwariadarsh__Secure-IoT-Data-Access-Management-System-using-Blockchain/FIoT code/contracts/VideoUpload.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.62
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/chronicled__open-registry-ethereum/contracts/Registrar.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.61
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.51
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.41
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/chronicled__open-registry-ethereum/contracts/Registry.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.35
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/ssimunic__iot-device-management/contracts/DeviceManager.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.62
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.52
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/song-guo__sharemud/shareMUD.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.78
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     5680,
+     6936,
+     6993
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     5680,
+     6519,
+     6576,
+     6637
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     7062,
+     7993,
+     8041
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     9372,
+     9970,
+     10199
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     7062,
+     7287,
+     7759
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     8107,
+     8320,
+     8899
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     4663,
+     4895,
+     5092
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     3755,
+     4105
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     5680,
+     6356
+    ]
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/AbstractAmbix.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.39
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/DutchAuction.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 1.04
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.4
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/KycAmbix.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.59
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.56
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.6
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.56
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/PublicAmbix.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.64
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.39
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/SharedCode.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.45
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/misc/SingletonHash.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.43
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Factory.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.58
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.38
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Liability.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.51
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.5
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/Lighthouse.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.62
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.36
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/XRT.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.66
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.58
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.45
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Robonomics__robonomics_contracts/contracts/robonomics/validator/CancellationValidator.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.43
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/AccessControl.sol": {
+  "attempts": [
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 1.05
+   },
+   {
+    "solc": "0.7.6",
+    "ok": true,
+    "sec": 0.92
+   }
+  ],
+  "solc": "0.7.6",
+  "findings": [
+   {
+    "check": "reentrancy-events",
+    "impact": "Low",
+    "offsets": [
+     10427,
+     10577,
+     14465,
+     14530
+    ]
+   },
+   {
+    "check": "reentrancy-events",
+    "impact": "Low",
+    "offsets": [
+     10427,
+     10577,
+     11618
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     10427,
+     11149
+    ]
+   },
+   {
+    "check": "reentrancy-benign",
+    "impact": "Low",
+    "offsets": [
+     10427,
+     10577,
+     10577,
+     11230,
+     11401,
+     11449
+    ]
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/Management.sol": {
+  "attempts": [
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.7.6",
+    "ok": true,
+    "sec": 0.75
+   }
+  ],
+  "solc": "0.7.6",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/shuzang__BBRAC/contracts/Reputation.sol": {
+  "attempts": [
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.37
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/SiddharthJoy__blockchain-based-access-control-with-two-factor-authentication/access_control.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.56
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/Project.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.49
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ProjectRegistry.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.56
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.58
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/UniversalFactory.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.43
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/UniversalFactoryV2.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.69
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.44
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/examples/DeviceNFT.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.56
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.47
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/examples/DummyDeviceGauge.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.37
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioID.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.4
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioIDRegistry.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.62
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.37
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/ioIDStore.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.48
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/libraries/LinkedAddressList.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.64
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.85
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.6
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.35
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/proxies/VerifyingProxy.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.61
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.48
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/proxies/VerifyingProxyV2.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.32
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.59
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/BaseResolver.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.47
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/ProfileResolver.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.59
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.55
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/iotexproject__ioID-contracts/contracts/resolvers/PublicResolver.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.38
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Rolable.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.47
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Consumer.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.39
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Designer.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.58
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Distributor.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.6
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.55
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Manufacturer.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.5
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Regulator.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.88
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.39
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/sandrasprasad__IoT-driven-blockchain-platform-for-drug-supply-chain-transparency/contracts/AccessControl/Roles/Retailer.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.58
+   },
+   {
+    "solc": "0.8.12",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.59
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/buraqkhan__Medical-IOT-SmartContract/contracts/MedicalIOT.sol": {
+  "attempts": [
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.59
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.48
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.49
+   },
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.54
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/rokibulroni__IoTSecurityBlockchain/contracts/IoTSecurity.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.5
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/iagotd__edge-chain/edge-chain/contracts/EdgeChain.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.46
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     1390,
+     2821,
+     2770,
+     3080,
+     2941
+    ]
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Clearing.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.44
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.43
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Double-sidedAuction.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.42
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.47
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/GodwinOkwuibe__Smart-Contract-for-P2P-Energy-Trading-in-a-Blockchain-platform/Peer-to-peerEnergy.sol": {
+  "attempts": [
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.56
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.36
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/BEC2020__GridMix/gridmix-sol/gridMix.sol": {
+  "attempts": [
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.47
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.45
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.44
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Yassin-MT__EETP/EETP.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.67
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.52
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/changchaishi__et-smart-contract-truffle/contracts/EnergyTrading.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 1.46
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/changchaishi__et-smart-contract-truffle/contracts/EnergyTradingLite.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": true,
+    "sec": 0.53
+   }
+  ],
+  "solc": "0.5.17",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/aalaoui12__energy-trading/contracts/marketplace.sol": {
+  "attempts": [
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.69
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.55
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.51
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.5
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.53
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.41
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.38
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/aalaoui12__energy-trading/contracts/registeruser.sol": {
+  "attempts": [
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.91
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.43
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.54
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.57
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.52
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.46
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/tzi21__p2p-energy-trading-smart-contracts/buyer.sol": {
+  "attempts": [
+   {
+    "solc": "0.7.6",
+    "ok": true,
+    "sec": 0.49
+   }
+  ],
+  "solc": "0.7.6",
+  "findings": [
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     6418,
+     7335,
+     7392
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     5554,
+     6045,
+     6101
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     6418,
+     7723,
+     7781
+    ]
+   },
+   {
+    "check": "reentrancy-unlimited-gas",
+    "impact": "Informational",
+    "offsets": [
+     5160,
+     5373,
+     5420
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     6418,
+     6568
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     3400,
+     3865,
+     3948
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     6160,
+     6193
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     2963,
+     3017
+    ]
+   },
+   {
+    "check": "timestamp",
+    "impact": "Low",
+    "offsets": [
+     5554,
+     5768
+    ]
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/tzi21__p2p-energy-trading-smart-contracts/seller.sol": {
+  "attempts": [
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.32
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.38
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/BlockInfinity__SmartMeterSignatureVerification/Verify.sol": {
+  "attempts": [
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.33
+   },
+   {
+    "solc": "0.5.16",
+    "ok": false,
+    "sec": 0.33
+   },
+   {
+    "solc": "0.5.15",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.8",
+    "ok": false,
+    "sec": 0.36
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.34
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.4
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.39
+   },
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.37
+   }
+  ]
+ },
+ "iotj_experiments/e12/corpus/Ellops__solargrid-p2p/contracts/SolarDAO.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": true,
+    "sec": 0.37
+   }
+  ],
+  "solc": "0.8.35",
+  "findings": []
+ },
+ "iotj_experiments/e12/corpus/Ellops__solargrid-p2p/contracts/SolarStaking.sol": {
+  "attempts": [
+   {
+    "solc": "0.8.35",
+    "ok": false,
+    "sec": 0.38
+   },
+   {
+    "solc": "0.4.26",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.4.24",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.5.17",
+    "ok": false,
+    "sec": 0.37
+   },
+   {
+    "solc": "0.6.12",
+    "ok": false,
+    "sec": 0.35
+   },
+   {
+    "solc": "0.7.6",
+    "ok": false,
+    "sec": 0.44
+   }
+  ]
+ }
+}

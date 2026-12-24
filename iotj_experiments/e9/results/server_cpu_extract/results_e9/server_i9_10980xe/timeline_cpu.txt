@@ -1,0 +1,8 @@
+05:32:07 start cpu_t1
+05:32:29 end cpu_t1 rc=0
+05:33:29 start cpu_t2
+05:33:52 end cpu_t2 rc=0
+05:34:52 start cpu_t4
+05:35:14 end cpu_t4 rc=0
+05:36:14 start cpu_t6
+05:36:37 end cpu_t6 rc=0
